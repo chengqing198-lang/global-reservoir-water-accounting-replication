@@ -1,0 +1,832 @@
+{
+  "status": "PASS",
+  "pdfs_passed": 12,
+  "pdfs_checked": 12,
+  "summary": "12/12 PASS",
+  "all_files_inherited_acl": true,
+  "warnings": [],
+  "audit_engine": "PyMuPDF 2.2",
+  "matplotlib": "3.10.9",
+  "pdfs": [
+    {
+      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_A.pdf",
+      "width_mm": 159.2,
+      "height_mm": 122.0,
+      "embedded_bitmaps": 0,
+      "painted_images": 0,
+      "cjk_chars": 0,
+      "clipped_text": [],
+      "overlapping_text": [],
+      "embedded_TrueType_fonts": true,
+      "fonts": [
+        {
+          "name": "HIQOUK+ArialMT",
+          "type": "Type0",
+          "bytes": 51332,
+          "true_type_program": true
+        },
+        {
+          "name": "HIQOUK+Arial-BoldMT",
+          "type": "Type0",
+          "bytes": 28428,
+          "true_type_program": true
+        }
+      ],
+      "font_sizes_pt": [
+        7.5,
+        7.6,
+        7.8,
+        8.0,
+        8.5,
+        9.5,
+        11.75
+      ],
+      "word_boxes_checked": 130,
+      "artist_boxes_checked": 57,
+      "vector_paths": 2675,
+      "missing_printable_glyphs": {},
+      "unexpected_printable_glyphs": {},
+      "status": "PASS"
+    },
+    {
+      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_B.pdf",
+      "width_mm": 159.2,
+      "height_mm": 122.0,
+      "embedded_bitmaps": 0,
+      "painted_images": 0,
+      "cjk_chars": 0,
+      "clipped_text": [],
+      "overlapping_text": [],
+      "embedded_TrueType_fonts": true,
+      "fonts": [
+        {
+          "name": "HIQOUK+ArialMT",
+          "type": "Type0",
+          "bytes": 51332,
+          "true_type_program": true
+        },
+        {
+          "name": "HIQOUK+Arial-BoldMT",
+          "type": "Type0",
+          "bytes": 28428,
+          "true_type_program": true
+        }
+      ],
+      "font_sizes_pt": [
+        7.5,
+        7.6,
+        7.8,
+        8.0,
+        8.5,
+        9.5,
+        11.75
+      ],
+      "word_boxes_checked": 130,
+      "artist_boxes_checked": 57,
+      "vector_paths": 2675,
+      "missing_printable_glyphs": {},
+      "unexpected_printable_glyphs": {},
+      "status": "PASS"
+    },
+    {
+      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_C.pdf",
+      "width_mm": 159.2,
+      "height_mm": 122.0,
+      "embedded_bitmaps": 0,
+      "painted_images": 0,
+      "cjk_chars": 0,
+      "clipped_text": [],
+      "overlapping_text": [],
+      "embedded_TrueType_fonts": true,
+      "fonts": [
+        {
+          "name": "HIQOUK+ArialMT",
+          "type": "Type0",
+          "bytes": 55328,
+          "true_type_program": true
+        },
+        {
+          "name": "HIQOUK+Arial-BoldMT",
+          "type": "Type0",
+          "bytes": 23096,
+          "true_type_program": true
+        }
+      ],
+      "font_sizes_pt": [
+        7.5,
+        7.6,
+        7.8,
+        8.0,
+        8.5,
+        9.5,
+        11.75
+      ],
+      "word_boxes_checked": 130,
+      "artist_boxes_checked": 57,
+      "vector_paths": 2687,
+      "missing_printable_glyphs": {},
+      "unexpected_printable_glyphs": {},
+      "status": "PASS"
+    },
+    {
+      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_A.pdf",
+      "width_mm": 159.2,
+      "height_mm": 80.0,
+      "embedded_bitmaps": 0,
+      "painted_images": 0,
+      "cjk_chars": 0,
+      "clipped_text": [],
+      "overlapping_text": [],
+      "embedded_TrueType_fonts": true,
+      "fonts": [
+        {
+          "name": "HIQOUK+ArialMT",
+          "type": "Type0",
+          "bytes": 48824,
+          "true_type_program": true
+        },
+        {
+          "name": "HIQOUK+Arial-BoldMT",
+          "type": "Type0",
+          "bytes": 26104,
+          "true_type_program": true
+        }
+      ],
+      "font_sizes_pt": [
+        7.6,
+        7.8,
+        8.0,
+        9.0,
+        9.8,
+        11.75
+      ],
+      "word_boxes_checked": 179,
+      "artist_boxes_checked": 101,
+      "vector_paths": 194,
+      "missing_printable_glyphs": {},
+      "unexpected_printable_glyphs": {},
+      "status": "PASS"
+    },
+    {
+      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_B.pdf",
+      "width_mm": 159.2,
+      "height_mm": 80.0,
+      "embedded_bitmaps": 0,
+      "painted_images": 0,
+      "cjk_chars": 0,
+      "clipped_text": [],
+      "overlapping_text": [],
+      "embedded_TrueType_fonts": true,
+      "fonts": [
+        {
+          "name": "HIQOUK+ArialMT",
+          "type": "Type0",
+          "bytes": 48824,
+          "true_type_program": true
+        },
+        {
+          "name": "HIQOUK+Arial-BoldMT",
+          "type": "Type0",
+          "bytes": 26104,
+          "true_type_program": true
+        }
+      ],
+      "font_sizes_pt": [
+        7.6,
+        7.8,
+        8.0,
+        9.0,
+        9.8,
+        11.75
+      ],
+      "word_boxes_checked": 179,
+      "artist_boxes_checked": 101,
+      "vector_paths": 195,
+      "missing_printable_glyphs": {},
+      "unexpected_printable_glyphs": {},
+      "status": "PASS"
+    },
+    {
+      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_C.pdf",
+      "width_mm": 159.2,
+      "height_mm": 80.0,
+      "embedded_bitmaps": 0,
+      "painted_images": 0,
+      "cjk_chars": 0,
+      "clipped_text": [],
+      "overlapping_text": [],
+      "embedded_TrueType_fonts": true,
+      "fonts": [
+        {
+          "name": "HIQOUK+ArialMT",
+          "type": "Type0",
+          "bytes": 49132,
+          "true_type_program": true
+        },
+        {
+          "name": "HIQOUK+Arial-BoldMT",
+          "type": "Type0",
+          "bytes": 21832,
+          "true_type_program": true
+        }
+      ],
+      "font_sizes_pt": [
+        7.6,
+        7.8,
+        8.0,
+        9.0,
+        9.8,
+        11.75
+      ],
+      "word_boxes_checked": 179,
+      "artist_boxes_checked": 101,
+      "vector_paths": 194,
+      "missing_printable_glyphs": {},
+      "unexpected_printable_glyphs": {},
+      "status": "PASS"
+    },
+    {
+      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_A.pdf",
+      "width_mm": 159.2,
+      "height_mm": 120.0,
+      "embedded_bitmaps": 0,
+      "painted_images": 0,
+      "cjk_chars": 0,
+      "clipped_text": [],
+      "overlapping_text": [],
+      "embedded_TrueType_fonts": true,
+      "fonts": [
+        {
+          "name": "HIQOUK+ArialMT",
+          "type": "Type0",
+          "bytes": 54760,
+          "true_type_program": true
+        },
+        {
+          "name": "HIQOUK+Arial-BoldMT",
+          "type": "Type0",
+          "bytes": 24312,
+          "true_type_program": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "type": "Type0",
+          "bytes": 3912,
+          "true_type_program": true
+        }
+      ],
+      "font_sizes_pt": [
+        7.5,
+        7.6,
+        7.8,
+        8.3,
+        9.5,
+        11.75
+      ],
+      "word_boxes_checked": 170,
+      "artist_boxes_checked": 70,
+      "vector_paths": 975,
+      "missing_printable_glyphs": {},
+      "unexpected_printable_glyphs": {},
+      "status": "PASS"
+    },
+    {
+      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_B.pdf",
+      "width_mm": 159.2,
+      "height_mm": 120.0,
+      "embedded_bitmaps": 0,
+      "painted_images": 0,
+      "cjk_chars": 0,
+      "clipped_text": [],
+      "overlapping_text": [],
+      "embedded_TrueType_fonts": true,
+      "fonts": [
+        {
+          "name": "HIQOUK+ArialMT",
+          "type": "Type0",
+          "bytes": 54760,
+          "true_type_program": true
+        },
+        {
+          "name": "HIQOUK+Arial-BoldMT",
+          "type": "Type0",
+          "bytes": 24312,
+          "true_type_program": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "type": "Type0",
+          "bytes": 3912,
+          "true_type_program": true
+        }
+      ],
+      "font_sizes_pt": [
+        7.5,
+        7.6,
+        7.8,
+        8.3,
+        9.5,
+        11.75
+      ],
+      "word_boxes_checked": 170,
+      "artist_boxes_checked": 70,
+      "vector_paths": 975,
+      "missing_printable_glyphs": {},
+      "unexpected_printable_glyphs": {},
+      "status": "PASS"
+    },
+    {
+      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_C.pdf",
+      "width_mm": 159.2,
+      "height_mm": 120.0,
+      "embedded_bitmaps": 0,
+      "painted_images": 0,
+      "cjk_chars": 0,
+      "clipped_text": [],
+      "overlapping_text": [],
+      "embedded_TrueType_fonts": true,
+      "fonts": [
+        {
+          "name": "HIQOUK+ArialMT",
+          "type": "Type0",
+          "bytes": 54760,
+          "true_type_program": true
+        },
+        {
+          "name": "HIQOUK+Arial-BoldMT",
+          "type": "Type0",
+          "bytes": 16188,
+          "true_type_program": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "type": "Type0",
+          "bytes": 3912,
+          "true_type_program": true
+        }
+      ],
+      "font_sizes_pt": [
+        7.5,
+        7.6,
+        7.8,
+        8.3,
+        9.5,
+        11.75
+      ],
+      "word_boxes_checked": 170,
+      "artist_boxes_checked": 70,
+      "vector_paths": 983,
+      "missing_printable_glyphs": {},
+      "unexpected_printable_glyphs": {},
+      "status": "PASS"
+    },
+    {
+      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_A.pdf",
+      "width_mm": 159.2,
+      "height_mm": 86.0,
+      "embedded_bitmaps": 0,
+      "painted_images": 0,
+      "cjk_chars": 0,
+      "clipped_text": [],
+      "overlapping_text": [],
+      "embedded_TrueType_fonts": true,
+      "fonts": [
+        {
+          "name": "HIQOUK+ArialMT",
+          "type": "Type0",
+          "bytes": 54932,
+          "true_type_program": true
+        },
+        {
+          "name": "HIQOUK+Arial-BoldMT",
+          "type": "Type0",
+          "bytes": 30452,
+          "true_type_program": true
+        }
+      ],
+      "font_sizes_pt": [
+        7.55,
+        7.6,
+        7.65,
+        7.7,
+        7.8,
+        8.0,
+        8.5,
+        9.0,
+        9.8,
+        11.75
+      ],
+      "word_boxes_checked": 160,
+      "artist_boxes_checked": 60,
+      "vector_paths": 45,
+      "missing_printable_glyphs": {},
+      "unexpected_printable_glyphs": {},
+      "status": "PASS"
+    },
+    {
+      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_B.pdf",
+      "width_mm": 159.2,
+      "height_mm": 86.0,
+      "embedded_bitmaps": 0,
+      "painted_images": 0,
+      "cjk_chars": 0,
+      "clipped_text": [],
+      "overlapping_text": [],
+      "embedded_TrueType_fonts": true,
+      "fonts": [
+        {
+          "name": "HIQOUK+ArialMT",
+          "type": "Type0",
+          "bytes": 54932,
+          "true_type_program": true
+        },
+        {
+          "name": "HIQOUK+Arial-BoldMT",
+          "type": "Type0",
+          "bytes": 30452,
+          "true_type_program": true
+        }
+      ],
+      "font_sizes_pt": [
+        7.55,
+        7.6,
+        7.65,
+        7.7,
+        7.8,
+        8.0,
+        8.5,
+        9.0,
+        9.8,
+        11.75
+      ],
+      "word_boxes_checked": 160,
+      "artist_boxes_checked": 60,
+      "vector_paths": 76,
+      "missing_printable_glyphs": {},
+      "unexpected_printable_glyphs": {},
+      "status": "PASS"
+    },
+    {
+      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_C.pdf",
+      "width_mm": 159.2,
+      "height_mm": 86.0,
+      "embedded_bitmaps": 0,
+      "painted_images": 0,
+      "cjk_chars": 0,
+      "clipped_text": [],
+      "overlapping_text": [],
+      "embedded_TrueType_fonts": true,
+      "fonts": [
+        {
+          "name": "HIQOUK+ArialMT",
+          "type": "Type0",
+          "bytes": 54932,
+          "true_type_program": true
+        },
+        {
+          "name": "HIQOUK+Arial-BoldMT",
+          "type": "Type0",
+          "bytes": 29208,
+          "true_type_program": true
+        }
+      ],
+      "font_sizes_pt": [
+        7.55,
+        7.6,
+        7.65,
+        7.7,
+        7.8,
+        8.0,
+        8.5,
+        9.0,
+        9.8,
+        11.75
+      ],
+      "word_boxes_checked": 160,
+      "artist_boxes_checked": 60,
+      "vector_paths": 76,
+      "missing_printable_glyphs": {},
+      "unexpected_printable_glyphs": {},
+      "status": "PASS"
+    }
+  ],
+  "raster_exports": [
+    {
+      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_A.png",
+      "dpi": 600,
+      "pixels": [
+        3761,
+        2882
+      ]
+    },
+    {
+      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_B.png",
+      "dpi": 600,
+      "pixels": [
+        3761,
+        2882
+      ]
+    },
+    {
+      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_C.png",
+      "dpi": 600,
+      "pixels": [
+        3761,
+        2882
+      ]
+    },
+    {
+      "file": "JURY_SHEET_Fig1.png",
+      "dpi": 300,
+      "pixels": [
+        5781,
+        1580
+      ]
+    },
+    {
+      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_A.png",
+      "dpi": 600,
+      "pixels": [
+        3761,
+        1890
+      ]
+    },
+    {
+      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_B.png",
+      "dpi": 600,
+      "pixels": [
+        3761,
+        1890
+      ]
+    },
+    {
+      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_C.png",
+      "dpi": 600,
+      "pixels": [
+        3761,
+        1890
+      ]
+    },
+    {
+      "file": "JURY_SHEET_Fig2.png",
+      "dpi": 300,
+      "pixels": [
+        5781,
+        1084
+      ]
+    },
+    {
+      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_A.png",
+      "dpi": 600,
+      "pixels": [
+        3761,
+        2835
+      ]
+    },
+    {
+      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_B.png",
+      "dpi": 600,
+      "pixels": [
+        3761,
+        2835
+      ]
+    },
+    {
+      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_C.png",
+      "dpi": 600,
+      "pixels": [
+        3761,
+        2835
+      ]
+    },
+    {
+      "file": "JURY_SHEET_Fig3.png",
+      "dpi": 300,
+      "pixels": [
+        5781,
+        1557
+      ]
+    },
+    {
+      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_A.png",
+      "dpi": 600,
+      "pixels": [
+        3761,
+        2032
+      ]
+    },
+    {
+      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_B.png",
+      "dpi": 600,
+      "pixels": [
+        3761,
+        2032
+      ]
+    },
+    {
+      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_C.png",
+      "dpi": 600,
+      "pixels": [
+        3761,
+        2032
+      ]
+    },
+    {
+      "file": "JURY_SHEET_Fig4.png",
+      "dpi": 300,
+      "pixels": [
+        5781,
+        1155
+      ]
+    }
+  ],
+  "windows_dacls": [
+    {
+      "file": "01_generate_global_4fig_3variants.py",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_A.pdf",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_A.png",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_B.pdf",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_B.png",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_C.pdf",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_C.png",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_A.pdf",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_A.png",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_B.pdf",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_B.png",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_C.pdf",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_C.png",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_A.pdf",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_A.png",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_B.pdf",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_B.png",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_C.pdf",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_C.png",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_A.pdf",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_A.png",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_B.pdf",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_B.png",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_C.pdf",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_C.png",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "JURY_SHEET_Fig1.png",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "JURY_SHEET_Fig2.png",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "JURY_SHEET_Fig3.png",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "JURY_SHEET_Fig4.png",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "STYLE_PROVENANCE.md",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    },
+    {
+      "file": "VECTOR_AUDIT_REPORT.json",
+      "protected": false,
+      "inherited": 9,
+      "explicit": 0
+    }
+  ],
+  "text_geometry": "All unclipped PDF word pairs and all visible source-label pairs; intersection tolerance 0.04 pt per axis. Glyph and whole-label page-edge tolerance 0.01 pt."
+}
