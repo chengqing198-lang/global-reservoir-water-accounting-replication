@@ -1,0 +1,179 @@
+{
+  "package": "06_zenodo_github_release_pack",
+  "file_count": 34,
+  "total_bytes": 13909166,
+  "total_mb": 13.265,
+  "merged_preprint_pages": 51,
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 1292,
+      "sha256": "BB9064F6011910953623252B118EFE9E36043E58F458B5BA722A459663096316"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 875,
+      "sha256": "BFF635D2843A56605FBA700983F7852F74F7AA41EC4EA000249E9F1A3656A80D"
+    },
+    {
+      "path": "code/01_analyze_observed_reservoirs.py",
+      "bytes": 35101,
+      "sha256": "962AFBF8959A888C8CE6356D827443F73CCEA5AB9125E66898639199E3139EE1"
+    },
+    {
+      "path": "code/01_generate_global_4fig_3variants.py",
+      "bytes": 53933,
+      "sha256": "2958DFB5D07F1826E8775460558B89C6EF506B0CAA9A1B004CA1BCA9E1CFFC74"
+    },
+    {
+      "path": "code/01_run_global_caravan_benchmark.py",
+      "bytes": 37623,
+      "sha256": "2228F0651119102121D0FCA5FDB546C8DD32321C5A3E5AD096B437A08E5361CC"
+    },
+    {
+      "path": "code/build_nature_water_package.py",
+      "bytes": 95514,
+      "sha256": "310480A9922F8982B308068E951E6FB7E5F175A759C1F2E7B450E98BDC22069F"
+    },
+    {
+      "path": "data/CARAVAN_FOREST_BUFFERING_REGRESSIONS.csv",
+      "bytes": 559995,
+      "sha256": "BBC787D00238B6954AB3E07B1B92BAFF3109FBDC9D9EAC4505AC01C8465438A1"
+    },
+    {
+      "path": "data/CARAVAN_GLOBAL_PHASE_DIAGRAM.csv",
+      "bytes": 580825,
+      "sha256": "FA8C6E7E2CF3A1406BD8E6478900F8692E817B66A0C59125A468DFB5CE5F4E53"
+    },
+    {
+      "path": "data/CARAVAN_GLOBAL_SUMMARY.json",
+      "bytes": 307620,
+      "sha256": "392CE891EF229E5EAB8BB84A8E71976798A34865354CC92EBBDB975F61864C90"
+    },
+    {
+      "path": "data/CLEAN_PEER_REVIEWED_BIB_HTTP200.json",
+      "bytes": 26763,
+      "sha256": "0BEC6414B4732B60573782369440988E6A03F11B2751D2BC595F9891EEC62CD5"
+    },
+    {
+      "path": "data/EXP1_SUMMARY.json",
+      "bytes": 121396,
+      "sha256": "CCF272636EC53737854A367F7C2922C71A9A3DBFFE5CB2C7FE3C99AA88BC4019"
+    },
+    {
+      "path": "data/MULTISCALE_BENCHMARK_SUMMARY.json",
+      "bytes": 57075,
+      "sha256": "1C1D2052096CDCABD5A8544229657B1C44902223B30F0F39F25E75BABB8CD123"
+    },
+    {
+      "path": "data/OBSERVED_RESERVOIRS_SUMMARY.json",
+      "bytes": 202237,
+      "sha256": "CA492248332EBDEAA605893BB62E2933C0B7B08D372BBCB9652FFCA365B88ED6"
+    },
+    {
+      "path": "data/RESOPSUS_OBSERVED_DAM_METRICS.csv",
+      "bytes": 224196,
+      "sha256": "D48A4313369B595E61C0D8A23AB0B0D3F619E829E15937D45280E80C986247E6"
+    },
+    {
+      "path": "data/RESOPSUS_PHASE_VALIDATION_GRID.csv",
+      "bytes": 14212,
+      "sha256": "AE5F50FB349AF53F34B9645038FAF2F574A1A517F5E6DF6F92EB744CF4EDDFD4"
+    },
+    {
+      "path": "data/VECTOR_AUDIT_REPORT.json",
+      "bytes": 20175,
+      "sha256": "BB6FB9B74D94B1CD17F156CAB258217224DC9368CB82E13A2517F2B3202D552F"
+    },
+    {
+      "path": "figures/Fig1_Global_Coverage_and_Scale_Collapse_WINNER.pdf",
+      "bytes": 153778,
+      "sha256": "96198849D386E53EFAAB690F29519F38CD1F046F5F66AAE5FDBFDA32EBC6ED87"
+    },
+    {
+      "path": "figures/Fig1_Global_Coverage_and_Scale_Collapse_WINNER.png",
+      "bytes": 943505,
+      "sha256": "A9E5890D659D0D6FCB5CDBD973D6FE1A6A39ADCC0F36084DBEBD1D98BED7B58E"
+    },
+    {
+      "path": "figures/Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_WINNER.pdf",
+      "bytes": 58953,
+      "sha256": "CCFAD425FB435FA56B77BDC25D590F59C39F8F6DD0111541E5268ABC28A0C94F"
+    },
+    {
+      "path": "figures/Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_WINNER.png",
+      "bytes": 451822,
+      "sha256": "4ADC7F5BEF22E3A3E2DF94328D3136A28D45351C9E17EB22BD45390936FE3F8E"
+    },
+    {
+      "path": "figures/Fig3_Observed_ResOpsUS_and_Global_GRS_WINNER.pdf",
+      "bytes": 261264,
+      "sha256": "1236A5B671F738400BF40EA479E1C96FD17D85DB607781E219720D4C53D6A319"
+    },
+    {
+      "path": "figures/Fig3_Observed_ResOpsUS_and_Global_GRS_WINNER.png",
+      "bytes": 1307209,
+      "sha256": "65092F6B1D2312C893639C173C0B31D826D2FE57EB685468197A07F3D17E5A1C"
+    },
+    {
+      "path": "figures/Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_WINNER.pdf",
+      "bytes": 62122,
+      "sha256": "32D00D2AA72E9A85E69EDDFBB846DCBAC16508ABF3D7959CBE67E764563B54EE"
+    },
+    {
+      "path": "figures/Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_WINNER.png",
+      "bytes": 529633,
+      "sha256": "665A155F2505B1104D111A785D94671109051D4BF4876B0258F1EC7A0E93AFC9"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1419,
+      "sha256": "9DFA4C3924917B7DB2CB6A8B3666BD5EE26AC8FA7DF804900E83A33941C0D261"
+    },
+    {
+      "path": "manuscript/01_NatureWater_Main_Manuscript.docx",
+      "bytes": 3176077,
+      "sha256": "CD3857223E9F08C26D56FAA80790CF46CFAC5FD33E7012F482043A642CA0E7ED"
+    },
+    {
+      "path": "manuscript/01_NatureWater_Main_Manuscript.md",
+      "bytes": 54769,
+      "sha256": "C5641C9C3301524EEB80355EE39A5007E12CC3048A67A4A0AD8B5D2C6BE430C2"
+    },
+    {
+      "path": "manuscript/01_NatureWater_Main_Manuscript.pdf",
+      "bytes": 1390188,
+      "sha256": "EC034A93416DA553ED1A9BD56D6F05E6778999B05D490AA1F56C20151C88A02C"
+    },
+    {
+      "path": "manuscript/02_Supplementary_Information.docx",
+      "bytes": 99859,
+      "sha256": "7AD59035620D3EF0888F1A6E6699EECB1EE9F85A6459C03FAD6FDACB08B4012C"
+    },
+    {
+      "path": "manuscript/02_Supplementary_Information.md",
+      "bytes": 133319,
+      "sha256": "4B6D245378F1EED63AC924F22C0C6D5A8C75312570057E32D22322E9F42F4297"
+    },
+    {
+      "path": "manuscript/02_Supplementary_Information.pdf",
+      "bytes": 1058146,
+      "sha256": "A5149E9DF5380B7DFEBCE267D53941469536E174063AE6CF7611AAAE27907AA9"
+    },
+    {
+      "path": "manuscript/04_References_Verified_HTTP200.bib",
+      "bytes": 17415,
+      "sha256": "866858DC712E7465B8996030D0F2AAB1A71EE46D39ABEBB0B701A3CA94AD4B9E"
+    },
+    {
+      "path": "PREPRINT_COMPLETE_WITH_SI.pdf",
+      "bytes": 1866308,
+      "sha256": "2188E815C8EDF0CAC165ECECA3B888D67114E64DB437FD541EBAB0ADA874CF1B"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4548,
+      "sha256": "938B6D1D2FC5C8B4C8D73E98C01CB5A5C0BEF8C55EE3392CC70C047AE8F4733E"
+    }
+  ]
+}

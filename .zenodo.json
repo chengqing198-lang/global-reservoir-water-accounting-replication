@@ -1,0 +1,27 @@
+{
+  "title": "Global annual water accounting can misattribute engineered reservoir storage to nature: replication software",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-06",
+  "creators": [
+    {
+      "name": "Wang, Chenchen",
+      "orcid": "0009-0005-4884-3861",
+      "affiliation": "Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China; Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China; University of Chinese Academy of Sciences, Beijing 100049, China"
+    }
+  ],
+  "description": "Reproducible analysis scripts, camera-ready pure-vector figures, and derived multi-continent benchmark tables evaluating annual versus daily water-supply attribution across 2,478 Caravan catchments, 205 observed US dams (ResOpsUS v2), and 7,115 global satellite reservoirs (GRS).",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "water yield",
+    "reservoir storage",
+    "ecosystem accounting",
+    "SEEA-EA",
+    "gross ecosystem product",
+    "InVEST",
+    "Caravan",
+    "ResOpsUS",
+    "Global Reservoir Storage"
+  ]
+}

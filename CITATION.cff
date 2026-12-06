@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying study when using these benchmark data or scripts."
+title: "Global annual water accounting can misattribute engineered reservoir storage to nature: replication software"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Chenchen
+    orcid: "https://orcid.org/0009-0005-4884-3861"
+    email: "wangchengzhi22@mails.ucas.ac.cn"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/chengqing198-lang/global-reservoir-water-accounting-replication"
+preferred-citation:
+  type: unpublished
+  title: "Global annual water accounting can misattribute engineered reservoir storage to nature"
+  year: 2026
+  doi: "10.5281/zenodo.24886112"
+  authors:
+    - family-names: Wang
+      given-names: Chenchen
+      orcid: "https://orcid.org/0009-0005-4884-3861"
