@@ -1,22 +1,36 @@
 cff-version: 1.2.0
-message: "Please cite this software and the accompanying study when using these benchmark data or scripts."
-title: "Global annual water accounting can misattribute engineered reservoir storage to nature: replication software"
+message: "If you use this preprint, derived data, figures, or analysis code, please cite it as below."
+title: "Annual Water Accounts Misattribute Engineered Reservoir Carryover to Watershed Ecosystems Across Four Continents"
 type: software
 authors:
   - family-names: Wang
     given-names: Chenchen
     orcid: "https://orcid.org/0009-0005-4884-3861"
-    email: "wangchengzhi22@mails.ucas.ac.cn"
-version: "1.0.0"
-date-released: "2026-12-06"
-license: MIT
+    email: wangchengzhi22@mails.ucas.ac.cn
+    affiliation: "Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+version: "1.1.0"
+date-released: "2026-12-07"
+license: "MIT AND CC-BY-4.0"
 repository-code: "https://github.com/chengqing198-lang/global-reservoir-water-accounting-replication"
+doi: "10.5281/zenodo.24886554"
+url: "https://doi.org/10.5281/zenodo.24886111"
+keywords:
+  - water yield
+  - reservoir storage
+  - ecosystem accounting
+  - SEEA-EA
+  - gross ecosystem product
+  - Caravan
+  - ResOpsUS
+  - Global Reservoir Storage
 preferred-citation:
-  type: unpublished
-  title: "Global annual water accounting can misattribute engineered reservoir storage to nature"
-  year: 2026
-  doi: "10.5281/zenodo.24886112"
+  type: generic
+  title: "Annual Water Accounts Misattribute Engineered Reservoir Carryover to Watershed Ecosystems Across Four Continents"
   authors:
     - family-names: Wang
       given-names: Chenchen
       orcid: "https://orcid.org/0009-0005-4884-3861"
+  year: 2026
+  version: "1.1.0"
+  doi: "10.5281/zenodo.24886111"
+  url: "https://doi.org/10.5281/zenodo.24886111"
