@@ -1,12 +1,12 @@
 # Supplementary Information
 
-Global annual water accounting can misattribute engineered reservoir storage to nature
+Annual Water Accounts Misattribute Engineered Reservoir Carryover to Watershed Ecosystems Across Four Continents
 
 Chenchen Wang
 
 ## Supplementary Note S1. Gauge selection and duplicate screening
 
-We aligned each hydrograph to a common calendar and admitted complete years separately for each gauge. An absent date invalidates its year for scoring. A neighboring year can still contribute all of its observations. In HYSETS, 636 of 4,621 available stations were screened under a geographically and climatically stratified rule before complete-year filtering. We tested normalized station codes and checked near-coincident outlet locations against drainage area in the two overlapping North American networks. This procedure identifies candidate duplicate stations while allowing legitimately nested basins to remain. Table S1 traces the regions through selection. These two networks were CAMELS-US and HYSETS. The benchmark gives each gauge equal weight.
+We aligned each hydrograph to a common calendar and admitted complete years separately for each gauge. An absent date invalidates its year for scoring, whereas a neighboring complete year still contributes all of its observations. In HYSETS, 636 of 4,621 available stations passed geographically and climatically stratified pre-screening before complete-year filtering. Cross-network duplicate checks between CAMELS-US and HYSETS tested normalized station codes and flagged near-coincident outlet coordinates whose drainage areas differed by less than 5% of the larger basin, retaining legitimately nested gauges while confirming zero duplicate records (Table S1). The global benchmark weights every admitted gauge equally.
 
 **Supplementary Table S1. Gauge inventory and complete-year screening.**
 
@@ -25,7 +25,7 @@ The admitted sample contributes 72,985 years and 26,657,218 scored days. All exc
 
 ## Supplementary Note S2. Annual yield and demand calendars
 
-Reference potential evapotranspiration and precipitation normals refer to the same hydrographic attribute system. The annual equations use their ratio. Daily precipitation from reanalysis enters the rain-day estimate of Z. The four cover coefficients apply to the normalized shares of forest, cropland, urban land and residual cover. This design preserves a single annual prediction per basin and model. Table S2 compares it with mean annual gauged runoff on the same cohort.
+Reference potential evapotranspiration and precipitation normals share the HydroATLAS hydrographic attribute system and enter the annual runoff curves directly, whereas daily ERA5-Land reanalysis precipitation sets rain-day frequency for dynamic Z. Four cover coefficients apply to normalized shares of forest, cropland, urban land and residual cover, yielding one uncalibrated annual prediction per basin and model for comparison against mean annual gauged runoff (Table S2).
 
 > Y = P [(1 + x<sup>ω</sup>)<sup>(1)/(ω)</sup> − x]
 
@@ -65,13 +65,13 @@ Reference potential evapotranspiration and precipitation normals refer to the sa
 
 RMSE is in mm/yr. Predictive R² uses uncalibrated predictions.
 
-Local monthly potential evapotranspiration fixes the shape of the urban and irrigation calendars. If a month has the mean potential evapotranspiration, both weights equal one. More days in a month increase its share of annual demand even with identical daily weights. Let r be the ratio of monthly to average monthly potential evapotranspiration. The three weights and their normalization are as follows.
+Local monthly potential evapotranspiration fixes the seasonal shape of the urban and irrigation calendars, with both weights equalling unity when a month matches mean monthly potential evapotranspiration. Calendar months with more days naturally claim a larger share of annual demand under identical daily rates. Letting r denote monthly potential evapotranspiration divided by its twelve-month mean yields the three weight functions and daily demand normalization below.
 
 > w<sub>flat</sub> = 1,     w<sub>urban</sub> = 0.65 + 0.35r,     w<sub>irrigation</sub> = min(5, max(0.05, r))<sup>1.5</sup>
 
 > d<sub>t</sub> = (uQ̄ w<sub>m(t)</sub>)/(∑<sub>j</sub> n<sub>j</sub> w<sub>j</sub>)
 
-Each cell in Table S3 is a separate comparison at a specified capacity. The zero-capacity case supplies no additional water by construction. A large timing error alone can therefore put it in Zone III. The zone is assigned before rounding the two medians. Each set of six capacity estimates uses the same catchments within its aridity class.
+Each cell in Table S3 evaluates a distinct capacity ratio on the identical cohort of gauges within its aridity class. At zero capacity, reservoir delivery gain equals zero by construction, so timing error between annual and direct daily coverage alone assigns zero-capacity irrigation cells to Zone III prior to rounding display medians.
 
 **Supplementary Table S3. Global climate–capacity cells by demand calendar.**
 
@@ -129,13 +129,13 @@ Seasonal irrigation
 
 ## Supplementary Note S3. Dam water balances and satellite interpolation
 
-Paired inflow and release volumes refer to the same calendar day. Direct matching uses the smaller volume each day. Summing positive release excess gives the complementary part of total release. Agency back-calculations can tie the inflow estimate to measured level or storage. A statistical association between the two diagnostics can therefore partly reflect common measurement inputs. Drawdown also responds to evaporation, diversions and errors in the level–storage relation.
+Paired daily inflow and release volumes refer to identical calendar dates, with direct matching taking the smaller daily volume and summed positive release excess forming the complementary share of total release. Because water agencies sometimes back-calculate inflow from observed water levels or storage changes, agreement between flux-derived release excess and metered drawdown can partly reflect shared observation inputs alongside evaporation, unrecorded diversions and rating-curve discrepancies.
 
 > GMS<sub>obs</sub> = (∑ max(0, O<sub>t</sub> − I<sub>t</sub>))/(∑O<sub>t</sub>)
 
-For the full-record balance we integrated paired fluxes after the initial inventory date through the last valid inventory date. A missing intervening date prevents a continuous full-record comparison. Only twelve dams had both complete flow coverage and a finite ratio to endpoint storage change. A small endpoint difference can make this ratio unstable even across a long record. The consecutive-day diagnostic instead sums within uninterrupted runs and does not bridge gaps. Thirteen drawdown ratios exceed 100% and retain their measured ranks.
+Full-record continuous balances integrated paired fluxes from the initial valid inventory date through the final valid inventory date, disqualifying any series with an intervening missing date. Only twelve dams maintained continuous flow coverage with a finite ratio to endpoint storage change, and small endpoint differences made that ratio sensitive to minor cumulative errors. Consecutive-day drawdown therefore sums declines exclusively within uninterrupted daily runs without bridging missing dates, retaining all thirteen ratios above 100% in rank tests.
 
-The geographic overlay requires climate proximity and a finite active-storage estimate. Its twenty cells count individual dam classifications. A site's nearest catchment describes regional climate rather than the reservoir's precise drainage area. The satellite sensitivity requires every month of a calendar year to meet its stated coverage rule. A reservoir may meet the overall duration criterion yet have no complete year. Table S4 reports the qualifying and contributing populations separately.
+The observed climate overlay pairs dams with nearest Caravan aridity normals within 75 km and finite active-storage ratios across twenty cells counting individual dam zones, noting that the nearest catchment indexes regional climate rather than exact reservoir drainage boundaries. In the satellite audit, removing any calendar year with a missing or interpolated month distinguishes qualifying series from complete-year contributors in Table S4.
 
 **Supplementary Table S4. Observed operations, climate matching and satellite coverage.**
 
@@ -182,9 +182,7 @@ Satellite inventory ranges. Swing is the sum of reservoir medians in km³/yr.
 
 ## Supplementary Note S4. Spatially clustered estimates
 
-Table S5 gives the full regression coefficient grid. The climate-adjusted comparison includes forest cover, aridity and rainfall seasonality. The fully adjusted comparison adds snow, area, slope, soil water, permafrost and regulation. The pooled fit includes continent indicators. Within aridity strata the comparison holds seasonality, snow, slope and continent fixed. Aridity is the ratio of potential evapotranspiration to precipitation. All standardized slopes refer to a standard deviation within the particular estimation sample.
-
-The daily timing gap has one fit per regime and design because its direct ledger has zero storage. The storage share has a separate fit at each positive capacity. Each entry gives the coefficient, its block-clustered standard error, a nominal 95% interval and a two-sided p-value. The three demand regimes have equal annual volume. Continent contrasts use the alphabetically first represented continent as the reference. An em dash following a coefficient denotes unsupported inference on a term identified by the single regulated Oceanian basin. Snow and permafrost have no within-sample variation there.
+Table S5 compiles the complete regression grid across climate-adjusted, fully adjusted, continental and aridity-stratified specifications for GMS and timing error across all three equal-volume demand regimes. All predictors are standardized to within-sample unit standard deviation, continent contrasts reference the alphabetically first represented continent, and every cell reports coefficient, 2° × 2° block-clustered standard error, nominal 95% confidence interval and two-sided p-value. An em dash marks unsupported inference on Oceania's regulation slope, which is identified by a single regulated basin, while invariant snow and permafrost drop from the Oceanian model.
 
 **Supplementary Table S5. Coefficients across demand regimes and storage capacities.**
 
@@ -1302,9 +1300,9 @@ Oceania · Fully adjusted · GMS at α = 1.00. N = 148, blocks = 43, R² = 0.713
 
 ## Supplementary Note S5. Hangzhou intake, source territory and value
 
-The common-demand fraction replay and the municipal-demand replay use the same reconstructed river arrival series for different questions. The former locates Hangzhou on the aridity–capacity grid. The latter follows dated withdrawals to the municipal delivery boundary. The opening reservoir stock has no observed prior history. Only the portion subsequently taken at the intake enters the unknown-history intake total. Water exported downstream and water remaining in storage have separate entries.
+Two distinct replays apply the reconstructed Hangzhou river arrival series to separate accounting questions: the common-demand replay (u = 0.50) locates Hangzhou inside the global humid aridity–capacity grid, whereas the municipal-demand replay traces actual dated withdrawals through intake and terminal delivery boundaries. Opening reservoir stock (0.541 Gm³) carries no observed prior watershed history, so only the portion subsequently withdrawn at the intake (0.197 Gm³) enters unknown-history intake while downstream exports and closing inventory remain separate entries.
 
-Spatial sums over six source domains can count the same land more than once. Partitioning their union into disjoint units removes this overlap. The out-of-province shares compare the operating source area with the union for identical years. Value added at the utility and conditional equal-output savings measure different economic quantities. Table S6 shows the sequential product solely to identify how these choices compound. It gives no estimate of a realized transfer or a legally payable amount.
+Summing six overlapping supply domains counts shared source land multiple times, whereas partitioning their union into disjoint spatial units enforces single assignment and reveals the 3.30-fold dilution of outside-Zhejiang runoff share during 2021–2025. Utility value added and conditional equal-output cost savings capture distinct economic boundaries, and Table S6 lists their illustrative sequential product solely to show how misaligned accounting definitions compound rather than to estimate a realized financial transfer.
 
 **Supplementary Table S6. Hangzhou water and attribution ledgers.**
 
