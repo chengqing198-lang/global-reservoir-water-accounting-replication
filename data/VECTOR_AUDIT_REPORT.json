@@ -1,832 +1,1073 @@
 {
+  "command": "fig-audit",
   "status": "PASS",
-  "pdfs_passed": 12,
-  "pdfs_checked": 12,
-  "summary": "12/12 PASS",
-  "all_files_inherited_acl": true,
-  "warnings": [],
-  "audit_engine": "PyMuPDF 2.2",
-  "matplotlib": "3.10.9",
-  "pdfs": [
+  "mode": "series",
+  "figures": [
     {
-      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_A.pdf",
-      "width_mm": 159.2,
-      "height_mm": 122.0,
-      "embedded_bitmaps": 0,
-      "painted_images": 0,
-      "cjk_chars": 0,
-      "clipped_text": [],
-      "overlapping_text": [],
-      "embedded_TrueType_fonts": true,
-      "fonts": [
+      "path": "figures/Fig1_Global_Coverage_and_Scale_Collapse.pdf",
+      "pages": [
         {
-          "name": "HIQOUK+ArialMT",
-          "type": "Type0",
-          "bytes": 51332,
-          "true_type_program": true
-        },
-        {
-          "name": "HIQOUK+Arial-BoldMT",
-          "type": "Type0",
-          "bytes": 28428,
-          "true_type_program": true
+          "page": 1,
+          "bbox_pt": [
+            0.0,
+            0.0,
+            451.2756042480469,
+            348.6614074707031
+          ],
+          "print_scale": 0.9999999696485571,
+          "detected_regime": "composite",
+          "regime_features": {
+            "bg_fill_ratio": 0.09083333333333334,
+            "whitespace_ratio": 0.7370166666666667,
+            "chromatic_area_ratio": 0.06301666666666667,
+            "edge_rms": 0.09135670557423575,
+            "raster_modules": 0,
+            "raster_clusters": [
+              [
+                0.02,
+                0.06,
+                0.98,
+                0.6
+              ],
+              [
+                0.006666666666666667,
+                0.285,
+                0.22333333333333333,
+                0.465
+              ],
+              [
+                0.16666666666666666,
+                0.68,
+                0.6266666666666667,
+                0.99
+              ],
+              [
+                0.6533333333333333,
+                0.68,
+                0.9633333333333334,
+                0.99
+              ]
+            ],
+            "text_runs": 57,
+            "vector_paths": 2646,
+            "embedded_images": 0,
+            "largest_image_area_share": 0.0,
+            "labeled_containers": 0,
+            "geo_labels": false,
+            "panel_boxes_pt": [
+              [
+                82.2940902709961,
+                30.0472412109375,
+                368.98150634765625,
+                170.0787353515625
+              ],
+              [
+                77.9527587890625,
+                238.1102294921875,
+                276.3779602050781,
+                323.7165222167969
+              ],
+              [
+                297.6377868652344,
+                238.1102294921875,
+                412.44091796875,
+                323.7165222167969
+              ]
+            ],
+            "panel_tags": [
+              "a",
+              "b",
+              "c"
+            ],
+            "auto_regime": "composite"
+          },
+          "channels": {
+            "color": {
+              "bg_fill_ratio": 0.09083333333333334,
+              "min_text_delta_l": 0.5178865316748571
+            },
+            "clarity": {
+              "min_dpi": null,
+              "edge_rms": 0.09135670557423575
+            },
+            "relative_size": {
+              "min_body_pt": 7.999999757188457,
+              "panel_font_pt": [
+                7.999999757188457,
+                7.999999757188457,
+                8.999999726837014,
+                7.999999757188457,
+                7.999999757188457,
+                7.999999757188457
+              ],
+              "exempt_scripts": 0
+            },
+            "transparency": {
+              "min_fill_alpha": 0.20000000298023224
+            },
+            "stroke_width": {
+              "axis_pt": 0.7499999772364179,
+              "median_data_pt": 0.37999998369808025
+            },
+            "layout": {
+              "panel_count": 3,
+              "connector_length_per_pt2": null
+            }
+          },
+          "repair_actions": [],
+          "style": {
+            "primary_font": "timesnewroman",
+            "tick_pt": 7.999999757188457,
+            "label_pt": 7.999999757188457,
+            "spine_pt": 0.7499999772364179,
+            "width_mm": 159.20000483194985
+          },
+          "style_evidence": {
+            "primary_font": [
+              [
+                8.503936767578125,
+                20.991247177124023,
+                273.447998046875,
+                28.991247177124023
+              ],
+              "2,478 Caravan catchments at flat u = 0.50, α = 0.30, and the Hangzhou comparator"
+            ],
+            "tick_pt": [
+              [
+                405.75927734375,
+                244.23631286621094,
+                427.75927734375,
+                252.23631286621094
+              ],
+              "90.5%"
+            ],
+            "label_pt": [
+              [
+                121.24409484863281,
+                182.5738525390625,
+                141.2440948486328,
+                190.5738525390625
+              ],
+              "10–20"
+            ],
+            "spine_pt": [
+              [
+                27.77952766418457,
+                101.48030090332031,
+                27.77952766418457,
+                151.08660888671875
+              ],
+              "axis path #5349 (1 segments)"
+            ],
+            "width_mm": [
+              [
+                0.0,
+                0.0,
+                451.2756042480469,
+                348.6614074707031
+              ],
+              "page width"
+            ]
+          }
         }
       ],
-      "font_sizes_pt": [
-        7.5,
-        7.6,
-        7.8,
-        8.0,
-        8.5,
-        9.5,
-        11.75
-      ],
-      "word_boxes_checked": 130,
-      "artist_boxes_checked": 57,
-      "vector_paths": 2675,
-      "missing_printable_glyphs": {},
-      "unexpected_printable_glyphs": {},
+      "detected_regime": "composite",
+      "regime_features": {
+        "bg_fill_ratio": 0.09083333333333334,
+        "whitespace_ratio": 0.7370166666666667,
+        "chromatic_area_ratio": 0.06301666666666667,
+        "edge_rms": 0.09135670557423575,
+        "raster_modules": 0,
+        "raster_clusters": [
+          [
+            0.02,
+            0.06,
+            0.98,
+            0.6
+          ],
+          [
+            0.006666666666666667,
+            0.285,
+            0.22333333333333333,
+            0.465
+          ],
+          [
+            0.16666666666666666,
+            0.68,
+            0.6266666666666667,
+            0.99
+          ],
+          [
+            0.6533333333333333,
+            0.68,
+            0.9633333333333334,
+            0.99
+          ]
+        ],
+        "text_runs": 57,
+        "vector_paths": 2646,
+        "embedded_images": 0,
+        "largest_image_area_share": 0.0,
+        "labeled_containers": 0,
+        "geo_labels": false,
+        "panel_boxes_pt": [
+          [
+            82.2940902709961,
+            30.0472412109375,
+            368.98150634765625,
+            170.0787353515625
+          ],
+          [
+            77.9527587890625,
+            238.1102294921875,
+            276.3779602050781,
+            323.7165222167969
+          ],
+          [
+            297.6377868652344,
+            238.1102294921875,
+            412.44091796875,
+            323.7165222167969
+          ]
+        ],
+        "panel_tags": [
+          "a",
+          "b",
+          "c"
+        ],
+        "auto_regime": "composite"
+      },
+      "channels": {
+        "color": {
+          "bg_fill_ratio": 0.09083333333333334,
+          "min_text_delta_l": 0.5178865316748571
+        },
+        "clarity": {
+          "min_dpi": null,
+          "edge_rms": 0.09135670557423575
+        },
+        "relative_size": {
+          "min_body_pt": 7.999999757188457,
+          "panel_font_pt": [
+            7.999999757188457,
+            7.999999757188457,
+            8.999999726837014,
+            7.999999757188457,
+            7.999999757188457,
+            7.999999757188457
+          ],
+          "exempt_scripts": 0
+        },
+        "transparency": {
+          "min_fill_alpha": 0.20000000298023224
+        },
+        "stroke_width": {
+          "axis_pt": 0.7499999772364179,
+          "median_data_pt": 0.37999998369808025
+        },
+        "layout": {
+          "panel_count": 3,
+          "connector_length_per_pt2": null
+        }
+      },
+      "repair_actions": [],
+      "errors": 0,
+      "warnings": 0,
+      "passed": true,
       "status": "PASS"
     },
     {
-      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_B.pdf",
-      "width_mm": 159.2,
-      "height_mm": 122.0,
-      "embedded_bitmaps": 0,
-      "painted_images": 0,
-      "cjk_chars": 0,
-      "clipped_text": [],
-      "overlapping_text": [],
-      "embedded_TrueType_fonts": true,
-      "fonts": [
+      "path": "figures/Fig2_Global_Phase_Diagram_Flat_vs_Seasonal.pdf",
+      "pages": [
         {
-          "name": "HIQOUK+ArialMT",
-          "type": "Type0",
-          "bytes": 51332,
-          "true_type_program": true
-        },
-        {
-          "name": "HIQOUK+Arial-BoldMT",
-          "type": "Type0",
-          "bytes": 28428,
-          "true_type_program": true
+          "page": 1,
+          "bbox_pt": [
+            0.0,
+            0.0,
+            451.2756042480469,
+            226.7716522216797
+          ],
+          "print_scale": 0.9999999696485571,
+          "detected_regime": "composite",
+          "regime_features": {
+            "bg_fill_ratio": 0.15535,
+            "whitespace_ratio": 0.6096333333333334,
+            "chromatic_area_ratio": 0.2082,
+            "edge_rms": 0.10068990572557467,
+            "raster_modules": 0,
+            "raster_clusters": [
+              [
+                0.043333333333333335,
+                0.235,
+                0.4866666666666667,
+                0.66
+              ],
+              [
+                0.5366666666666666,
+                0.235,
+                0.98,
+                0.66
+              ]
+            ],
+            "text_runs": 101,
+            "vector_paths": 189,
+            "embedded_images": 0,
+            "largest_image_area_share": 0.0,
+            "labeled_containers": 60,
+            "geo_labels": false,
+            "panel_boxes_pt": [
+              [
+                54.42519760131836,
+                53.85826110839844,
+                218.26771545410156,
+                141.73228454589844
+              ],
+              [
+                277.22833251953125,
+                53.85826110839844,
+                441.07086181640625,
+                141.73228454589844
+              ]
+            ],
+            "panel_tags": [
+              "a",
+              "b"
+            ],
+            "auto_regime": "composite"
+          },
+          "channels": {
+            "color": {
+              "bg_fill_ratio": 0.15535,
+              "min_text_delta_l": 0.3961477807990825
+            },
+            "clarity": {
+              "min_dpi": null,
+              "edge_rms": 0.10068990572557467
+            },
+            "relative_size": {
+              "min_body_pt": 7.999999757188457,
+              "panel_font_pt": [
+                7.999999757188457,
+                7.999999757188457,
+                7.999999757188457,
+                7.999999757188457
+              ],
+              "exempt_scripts": 0
+            },
+            "transparency": {
+              "min_fill_alpha": 1.0
+            },
+            "stroke_width": {
+              "axis_pt": 0.7499999772364179,
+              "median_data_pt": 0.7499999772364179
+            },
+            "layout": {
+              "panel_count": 2,
+              "connector_length_per_pt2": null
+            }
+          },
+          "repair_actions": [],
+          "style": {
+            "primary_font": "timesnewroman",
+            "tick_pt": 7.999999757188457,
+            "label_pt": 7.999999757188457,
+            "spine_pt": 0.7499999772364179,
+            "width_mm": 159.20000483194985
+          },
+          "style_evidence": {
+            "primary_font": [
+              [
+                8.503936767578125,
+                22.4163875579834,
+                100.78394317626953,
+                30.4163875579834
+              ],
+              "2,478 catchments at u = 0.50"
+            ],
+            "tick_pt": [
+              [
+                132.06298828125,
+                186.82582092285156,
+                136.06298828125,
+                194.82582092285156
+              ],
+              "0"
+            ],
+            "label_pt": [
+              [
+                29.480314254760742,
+                171.2274627685547,
+                167.91232299804688,
+                179.2274627685547
+              ],
+              "Hangzhou: operating 0.102 to design 0.965"
+            ],
+            "spine_pt": [
+              [
+                54.42519760131836,
+                53.85826110839844,
+                54.42519760131836,
+                141.73228454589844
+              ],
+              "axis path #161 (1 segments)"
+            ],
+            "width_mm": [
+              [
+                0.0,
+                0.0,
+                451.2756042480469,
+                226.7716522216797
+              ],
+              "page width"
+            ]
+          }
         }
       ],
-      "font_sizes_pt": [
-        7.5,
-        7.6,
-        7.8,
-        8.0,
-        8.5,
-        9.5,
-        11.75
-      ],
-      "word_boxes_checked": 130,
-      "artist_boxes_checked": 57,
-      "vector_paths": 2675,
-      "missing_printable_glyphs": {},
-      "unexpected_printable_glyphs": {},
+      "detected_regime": "composite",
+      "regime_features": {
+        "bg_fill_ratio": 0.15535,
+        "whitespace_ratio": 0.6096333333333334,
+        "chromatic_area_ratio": 0.2082,
+        "edge_rms": 0.10068990572557467,
+        "raster_modules": 0,
+        "raster_clusters": [
+          [
+            0.043333333333333335,
+            0.235,
+            0.4866666666666667,
+            0.66
+          ],
+          [
+            0.5366666666666666,
+            0.235,
+            0.98,
+            0.66
+          ]
+        ],
+        "text_runs": 101,
+        "vector_paths": 189,
+        "embedded_images": 0,
+        "largest_image_area_share": 0.0,
+        "labeled_containers": 60,
+        "geo_labels": false,
+        "panel_boxes_pt": [
+          [
+            54.42519760131836,
+            53.85826110839844,
+            218.26771545410156,
+            141.73228454589844
+          ],
+          [
+            277.22833251953125,
+            53.85826110839844,
+            441.07086181640625,
+            141.73228454589844
+          ]
+        ],
+        "panel_tags": [
+          "a",
+          "b"
+        ],
+        "auto_regime": "composite"
+      },
+      "channels": {
+        "color": {
+          "bg_fill_ratio": 0.15535,
+          "min_text_delta_l": 0.3961477807990825
+        },
+        "clarity": {
+          "min_dpi": null,
+          "edge_rms": 0.10068990572557467
+        },
+        "relative_size": {
+          "min_body_pt": 7.999999757188457,
+          "panel_font_pt": [
+            7.999999757188457,
+            7.999999757188457,
+            7.999999757188457,
+            7.999999757188457
+          ],
+          "exempt_scripts": 0
+        },
+        "transparency": {
+          "min_fill_alpha": 1.0
+        },
+        "stroke_width": {
+          "axis_pt": 0.7499999772364179,
+          "median_data_pt": 0.7499999772364179
+        },
+        "layout": {
+          "panel_count": 2,
+          "connector_length_per_pt2": null
+        }
+      },
+      "repair_actions": [],
+      "errors": 0,
+      "warnings": 0,
+      "passed": true,
       "status": "PASS"
     },
     {
-      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_C.pdf",
-      "width_mm": 159.2,
-      "height_mm": 122.0,
-      "embedded_bitmaps": 0,
-      "painted_images": 0,
-      "cjk_chars": 0,
-      "clipped_text": [],
-      "overlapping_text": [],
-      "embedded_TrueType_fonts": true,
-      "fonts": [
+      "path": "figures/Fig3_Observed_ResOpsUS_and_Global_GRS.pdf",
+      "pages": [
         {
-          "name": "HIQOUK+ArialMT",
-          "type": "Type0",
-          "bytes": 55328,
-          "true_type_program": true
-        },
-        {
-          "name": "HIQOUK+Arial-BoldMT",
-          "type": "Type0",
-          "bytes": 23096,
-          "true_type_program": true
+          "page": 1,
+          "bbox_pt": [
+            0.0,
+            0.0,
+            451.2756042480469,
+            385.5118103027344
+          ],
+          "print_scale": 0.9999999696485571,
+          "detected_regime": "composite",
+          "regime_features": {
+            "bg_fill_ratio": 0.12603333333333333,
+            "whitespace_ratio": 0.6650333333333334,
+            "chromatic_area_ratio": 0.0359,
+            "edge_rms": 0.09661979487556047,
+            "raster_modules": 0,
+            "raster_clusters": [
+              [
+                0.02,
+                0.055,
+                0.4666666666666667,
+                0.425
+              ],
+              [
+                0.53,
+                0.055,
+                0.9766666666666667,
+                0.415
+              ],
+              [
+                0.02,
+                0.52,
+                0.49333333333333335,
+                0.95
+              ],
+              [
+                0.5633333333333334,
+                0.59,
+                0.9866666666666667,
+                0.985
+              ]
+            ],
+            "text_runs": 70,
+            "vector_paths": 955,
+            "embedded_images": 0,
+            "largest_image_area_share": 0.0,
+            "labeled_containers": 3,
+            "geo_labels": false,
+            "panel_boxes_pt": [
+              [
+                18.547380447387695,
+                32.598419189453125,
+                209.6416015625,
+                153.07086181640625
+              ],
+              [
+                270.7086486816406,
+                33.448822021484375,
+                439.37005615234375,
+                136.91339111328125
+              ],
+              [
+                38.26771545410156,
+                227.905517578125,
+                218.26771545410156,
+                342.7086486816406
+              ],
+              [
+                265.03936767578125,
+                227.905517578125,
+                439.37005615234375,
+                276.094482421875
+              ],
+              [
+                316.06298828125,
+                301.8897705078125,
+                439.37005615234375,
+                357.16534423828125
+              ]
+            ],
+            "panel_tags": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "auto_regime": "composite"
+          },
+          "channels": {
+            "color": {
+              "bg_fill_ratio": 0.12603333333333333,
+              "min_text_delta_l": 0.3810736965186652
+            },
+            "clarity": {
+              "min_dpi": null,
+              "edge_rms": 0.09661979487556047
+            },
+            "relative_size": {
+              "min_body_pt": 7.999999757188457,
+              "panel_font_pt": [
+                7.999999757188457,
+                7.999999757188457,
+                7.999999757188457,
+                7.999999757188457,
+                7.999999757188457,
+                7.999999757188457,
+                7.999999757188457,
+                7.999999757188457,
+                7.999999757188457
+              ],
+              "exempt_scripts": 0
+            },
+            "transparency": {
+              "min_fill_alpha": 0.05999999865889549
+            },
+            "stroke_width": {
+              "axis_pt": 0.7499999772364179,
+              "median_data_pt": 0.36000000337859484
+            },
+            "layout": {
+              "panel_count": 5,
+              "connector_length_per_pt2": null
+            }
+          },
+          "repair_actions": [],
+          "style": {
+            "primary_font": "timesnewroman",
+            "tick_pt": 7.999999757188457,
+            "label_pt": 7.999999757188457,
+            "spine_pt": 0.7499999772364179,
+            "width_mm": 159.20000483194985
+          },
+          "style_evidence": {
+            "primary_font": [
+              [
+                8.503936767578125,
+                20.991247177124023,
+                136.48922729492188,
+                28.991247177124023
+              ],
+              "205 ResOpsUS dams · 7,246 dam-years"
+            ],
+            "tick_pt": [
+              [
+                268.7086486816406,
+                140.14125061035156,
+                272.7086486816406,
+                148.14125061035156
+              ],
+              "0"
+            ],
+            "label_pt": [
+              [
+                21.259841918945312,
+                154.79432678222656,
+                57.69190216064453,
+                162.79432678222656
+              ],
+              "Zone I (21)"
+            ],
+            "spine_pt": [
+              [
+                270.7086486816406,
+                33.448822021484375,
+                270.7086486816406,
+                136.91339111328125
+              ],
+              "axis path #1307 (1 segments)"
+            ],
+            "width_mm": [
+              [
+                0.0,
+                0.0,
+                451.2756042480469,
+                385.5118103027344
+              ],
+              "page width"
+            ]
+          }
         }
       ],
-      "font_sizes_pt": [
-        7.5,
-        7.6,
-        7.8,
-        8.0,
-        8.5,
-        9.5,
-        11.75
-      ],
-      "word_boxes_checked": 130,
-      "artist_boxes_checked": 57,
-      "vector_paths": 2687,
-      "missing_printable_glyphs": {},
-      "unexpected_printable_glyphs": {},
+      "detected_regime": "composite",
+      "regime_features": {
+        "bg_fill_ratio": 0.12603333333333333,
+        "whitespace_ratio": 0.6650333333333334,
+        "chromatic_area_ratio": 0.0359,
+        "edge_rms": 0.09661979487556047,
+        "raster_modules": 0,
+        "raster_clusters": [
+          [
+            0.02,
+            0.055,
+            0.4666666666666667,
+            0.425
+          ],
+          [
+            0.53,
+            0.055,
+            0.9766666666666667,
+            0.415
+          ],
+          [
+            0.02,
+            0.52,
+            0.49333333333333335,
+            0.95
+          ],
+          [
+            0.5633333333333334,
+            0.59,
+            0.9866666666666667,
+            0.985
+          ]
+        ],
+        "text_runs": 70,
+        "vector_paths": 955,
+        "embedded_images": 0,
+        "largest_image_area_share": 0.0,
+        "labeled_containers": 3,
+        "geo_labels": false,
+        "panel_boxes_pt": [
+          [
+            18.547380447387695,
+            32.598419189453125,
+            209.6416015625,
+            153.07086181640625
+          ],
+          [
+            270.7086486816406,
+            33.448822021484375,
+            439.37005615234375,
+            136.91339111328125
+          ],
+          [
+            38.26771545410156,
+            227.905517578125,
+            218.26771545410156,
+            342.7086486816406
+          ],
+          [
+            265.03936767578125,
+            227.905517578125,
+            439.37005615234375,
+            276.094482421875
+          ],
+          [
+            316.06298828125,
+            301.8897705078125,
+            439.37005615234375,
+            357.16534423828125
+          ]
+        ],
+        "panel_tags": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "auto_regime": "composite"
+      },
+      "channels": {
+        "color": {
+          "bg_fill_ratio": 0.12603333333333333,
+          "min_text_delta_l": 0.3810736965186652
+        },
+        "clarity": {
+          "min_dpi": null,
+          "edge_rms": 0.09661979487556047
+        },
+        "relative_size": {
+          "min_body_pt": 7.999999757188457,
+          "panel_font_pt": [
+            7.999999757188457,
+            7.999999757188457,
+            7.999999757188457,
+            7.999999757188457,
+            7.999999757188457,
+            7.999999757188457,
+            7.999999757188457,
+            7.999999757188457,
+            7.999999757188457
+          ],
+          "exempt_scripts": 0
+        },
+        "transparency": {
+          "min_fill_alpha": 0.05999999865889549
+        },
+        "stroke_width": {
+          "axis_pt": 0.7499999772364179,
+          "median_data_pt": 0.36000000337859484
+        },
+        "layout": {
+          "panel_count": 5,
+          "connector_length_per_pt2": null
+        }
+      },
+      "repair_actions": [],
+      "errors": 0,
+      "warnings": 0,
+      "passed": true,
       "status": "PASS"
     },
     {
-      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_A.pdf",
-      "width_mm": 159.2,
-      "height_mm": 80.0,
-      "embedded_bitmaps": 0,
-      "painted_images": 0,
-      "cjk_chars": 0,
-      "clipped_text": [],
-      "overlapping_text": [],
-      "embedded_TrueType_fonts": true,
-      "fonts": [
+      "path": "figures/Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor.pdf",
+      "pages": [
         {
-          "name": "HIQOUK+ArialMT",
-          "type": "Type0",
-          "bytes": 48824,
-          "true_type_program": true
-        },
-        {
-          "name": "HIQOUK+Arial-BoldMT",
-          "type": "Type0",
-          "bytes": 26104,
-          "true_type_program": true
+          "page": 1,
+          "bbox_pt": [
+            0.0,
+            0.0,
+            451.2756042480469,
+            246.61416625976562
+          ],
+          "print_scale": 0.9999999696485571,
+          "detected_regime": "composite",
+          "regime_features": {
+            "bg_fill_ratio": 0.005566666666666667,
+            "whitespace_ratio": 0.8237,
+            "chromatic_area_ratio": 0.018383333333333335,
+            "edge_rms": 0.11329417962554096,
+            "raster_modules": 0,
+            "raster_clusters": [
+              [
+                0.02,
+                0.195,
+                0.5433333333333333,
+                0.575
+              ],
+              [
+                0.57,
+                0.205,
+                0.98,
+                0.37
+              ],
+              [
+                0.57,
+                0.435,
+                0.98,
+                0.655
+              ],
+              [
+                0.02,
+                0.59,
+                0.4,
+                0.85
+              ],
+              [
+                0.2,
+                0.625,
+                0.47333333333333333,
+                0.915
+              ],
+              [
+                0.57,
+                0.72,
+                0.98,
+                0.875
+              ]
+            ],
+            "text_runs": 60,
+            "vector_paths": 54,
+            "embedded_images": 0,
+            "largest_image_area_share": 0.0,
+            "labeled_containers": 0,
+            "geo_labels": false,
+            "panel_boxes_pt": [],
+            "panel_tags": [
+              "a",
+              "b"
+            ],
+            "auto_regime": "composite"
+          },
+          "channels": {
+            "color": {
+              "bg_fill_ratio": 0.005566666666666667,
+              "min_text_delta_l": 0.406230057732905
+            },
+            "clarity": {
+              "min_dpi": null,
+              "edge_rms": 0.11329417962554096
+            },
+            "relative_size": {
+              "min_body_pt": 7.999999757188457,
+              "panel_font_pt": [
+                7.999999757188457,
+                7.999999757188457,
+                7.999999757188457,
+                7.999999757188457
+              ],
+              "exempt_scripts": 0
+            },
+            "transparency": {
+              "min_fill_alpha": 1.0
+            },
+            "stroke_width": {
+              "axis_pt": 0.7499999772364179,
+              "median_data_pt": 0.9249999838458439
+            },
+            "layout": {
+              "panel_count": 2,
+              "connector_length_per_pt2": null
+            }
+          },
+          "repair_actions": [],
+          "style": {
+            "primary_font": "timesnewroman",
+            "tick_pt": 7.999999757188457,
+            "label_pt": 7.999999757188457,
+            "spine_pt": 0.7499999772364179,
+            "width_mm": 159.20000483194985
+          },
+          "style_evidence": {
+            "primary_font": [
+              [
+                8.503936767578125,
+                22.416372299194336,
+                220.1692352294922,
+                30.416372299194336
+              ],
+              "Flat demand, u = 0.50, α = 0.30 · 2° × 2° block-clustered 95% CIs"
+            ],
+            "tick_pt": [
+              [
+                226.50035095214844,
+                50.3376350402832,
+                245.01234436035156,
+                58.3376350402832
+              ],
+              "−2.16"
+            ],
+            "label_pt": [
+              [
+                8.503936767578125,
+                22.416372299194336,
+                220.1692352294922,
+                30.416372299194336
+              ],
+              "Flat demand, u = 0.50, α = 0.30 · 2° × 2° block-clustered 95% CIs"
+            ],
+            "spine_pt": [
+              [
+                91.27558898925781,
+                50.1732177734375,
+                91.27558898925781,
+                81.92124938964844
+              ],
+              "axis path #107 (1 segments)"
+            ],
+            "width_mm": [
+              [
+                0.0,
+                0.0,
+                451.2756042480469,
+                246.61416625976562
+              ],
+              "page width"
+            ]
+          }
         }
       ],
-      "font_sizes_pt": [
-        7.6,
-        7.8,
-        8.0,
-        9.0,
-        9.8,
-        11.75
-      ],
-      "word_boxes_checked": 179,
-      "artist_boxes_checked": 101,
-      "vector_paths": 194,
-      "missing_printable_glyphs": {},
-      "unexpected_printable_glyphs": {},
-      "status": "PASS"
-    },
-    {
-      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_B.pdf",
-      "width_mm": 159.2,
-      "height_mm": 80.0,
-      "embedded_bitmaps": 0,
-      "painted_images": 0,
-      "cjk_chars": 0,
-      "clipped_text": [],
-      "overlapping_text": [],
-      "embedded_TrueType_fonts": true,
-      "fonts": [
-        {
-          "name": "HIQOUK+ArialMT",
-          "type": "Type0",
-          "bytes": 48824,
-          "true_type_program": true
+      "detected_regime": "composite",
+      "regime_features": {
+        "bg_fill_ratio": 0.005566666666666667,
+        "whitespace_ratio": 0.8237,
+        "chromatic_area_ratio": 0.018383333333333335,
+        "edge_rms": 0.11329417962554096,
+        "raster_modules": 0,
+        "raster_clusters": [
+          [
+            0.02,
+            0.195,
+            0.5433333333333333,
+            0.575
+          ],
+          [
+            0.57,
+            0.205,
+            0.98,
+            0.37
+          ],
+          [
+            0.57,
+            0.435,
+            0.98,
+            0.655
+          ],
+          [
+            0.02,
+            0.59,
+            0.4,
+            0.85
+          ],
+          [
+            0.2,
+            0.625,
+            0.47333333333333333,
+            0.915
+          ],
+          [
+            0.57,
+            0.72,
+            0.98,
+            0.875
+          ]
+        ],
+        "text_runs": 60,
+        "vector_paths": 54,
+        "embedded_images": 0,
+        "largest_image_area_share": 0.0,
+        "labeled_containers": 0,
+        "geo_labels": false,
+        "panel_boxes_pt": [],
+        "panel_tags": [
+          "a",
+          "b"
+        ],
+        "auto_regime": "composite"
+      },
+      "channels": {
+        "color": {
+          "bg_fill_ratio": 0.005566666666666667,
+          "min_text_delta_l": 0.406230057732905
         },
-        {
-          "name": "HIQOUK+Arial-BoldMT",
-          "type": "Type0",
-          "bytes": 26104,
-          "true_type_program": true
+        "clarity": {
+          "min_dpi": null,
+          "edge_rms": 0.11329417962554096
+        },
+        "relative_size": {
+          "min_body_pt": 7.999999757188457,
+          "panel_font_pt": [
+            7.999999757188457,
+            7.999999757188457,
+            7.999999757188457,
+            7.999999757188457
+          ],
+          "exempt_scripts": 0
+        },
+        "transparency": {
+          "min_fill_alpha": 1.0
+        },
+        "stroke_width": {
+          "axis_pt": 0.7499999772364179,
+          "median_data_pt": 0.9249999838458439
+        },
+        "layout": {
+          "panel_count": 2,
+          "connector_length_per_pt2": null
         }
-      ],
-      "font_sizes_pt": [
-        7.6,
-        7.8,
-        8.0,
-        9.0,
-        9.8,
-        11.75
-      ],
-      "word_boxes_checked": 179,
-      "artist_boxes_checked": 101,
-      "vector_paths": 195,
-      "missing_printable_glyphs": {},
-      "unexpected_printable_glyphs": {},
-      "status": "PASS"
-    },
-    {
-      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_C.pdf",
-      "width_mm": 159.2,
-      "height_mm": 80.0,
-      "embedded_bitmaps": 0,
-      "painted_images": 0,
-      "cjk_chars": 0,
-      "clipped_text": [],
-      "overlapping_text": [],
-      "embedded_TrueType_fonts": true,
-      "fonts": [
-        {
-          "name": "HIQOUK+ArialMT",
-          "type": "Type0",
-          "bytes": 49132,
-          "true_type_program": true
-        },
-        {
-          "name": "HIQOUK+Arial-BoldMT",
-          "type": "Type0",
-          "bytes": 21832,
-          "true_type_program": true
-        }
-      ],
-      "font_sizes_pt": [
-        7.6,
-        7.8,
-        8.0,
-        9.0,
-        9.8,
-        11.75
-      ],
-      "word_boxes_checked": 179,
-      "artist_boxes_checked": 101,
-      "vector_paths": 194,
-      "missing_printable_glyphs": {},
-      "unexpected_printable_glyphs": {},
-      "status": "PASS"
-    },
-    {
-      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_A.pdf",
-      "width_mm": 159.2,
-      "height_mm": 120.0,
-      "embedded_bitmaps": 0,
-      "painted_images": 0,
-      "cjk_chars": 0,
-      "clipped_text": [],
-      "overlapping_text": [],
-      "embedded_TrueType_fonts": true,
-      "fonts": [
-        {
-          "name": "HIQOUK+ArialMT",
-          "type": "Type0",
-          "bytes": 54760,
-          "true_type_program": true
-        },
-        {
-          "name": "HIQOUK+Arial-BoldMT",
-          "type": "Type0",
-          "bytes": 24312,
-          "true_type_program": true
-        },
-        {
-          "name": "BMQQDV+DejaVuSans",
-          "type": "Type0",
-          "bytes": 3912,
-          "true_type_program": true
-        }
-      ],
-      "font_sizes_pt": [
-        7.5,
-        7.6,
-        7.8,
-        8.3,
-        9.5,
-        11.75
-      ],
-      "word_boxes_checked": 170,
-      "artist_boxes_checked": 70,
-      "vector_paths": 975,
-      "missing_printable_glyphs": {},
-      "unexpected_printable_glyphs": {},
-      "status": "PASS"
-    },
-    {
-      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_B.pdf",
-      "width_mm": 159.2,
-      "height_mm": 120.0,
-      "embedded_bitmaps": 0,
-      "painted_images": 0,
-      "cjk_chars": 0,
-      "clipped_text": [],
-      "overlapping_text": [],
-      "embedded_TrueType_fonts": true,
-      "fonts": [
-        {
-          "name": "HIQOUK+ArialMT",
-          "type": "Type0",
-          "bytes": 54760,
-          "true_type_program": true
-        },
-        {
-          "name": "HIQOUK+Arial-BoldMT",
-          "type": "Type0",
-          "bytes": 24312,
-          "true_type_program": true
-        },
-        {
-          "name": "BMQQDV+DejaVuSans",
-          "type": "Type0",
-          "bytes": 3912,
-          "true_type_program": true
-        }
-      ],
-      "font_sizes_pt": [
-        7.5,
-        7.6,
-        7.8,
-        8.3,
-        9.5,
-        11.75
-      ],
-      "word_boxes_checked": 170,
-      "artist_boxes_checked": 70,
-      "vector_paths": 975,
-      "missing_printable_glyphs": {},
-      "unexpected_printable_glyphs": {},
-      "status": "PASS"
-    },
-    {
-      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_C.pdf",
-      "width_mm": 159.2,
-      "height_mm": 120.0,
-      "embedded_bitmaps": 0,
-      "painted_images": 0,
-      "cjk_chars": 0,
-      "clipped_text": [],
-      "overlapping_text": [],
-      "embedded_TrueType_fonts": true,
-      "fonts": [
-        {
-          "name": "HIQOUK+ArialMT",
-          "type": "Type0",
-          "bytes": 54760,
-          "true_type_program": true
-        },
-        {
-          "name": "HIQOUK+Arial-BoldMT",
-          "type": "Type0",
-          "bytes": 16188,
-          "true_type_program": true
-        },
-        {
-          "name": "BMQQDV+DejaVuSans",
-          "type": "Type0",
-          "bytes": 3912,
-          "true_type_program": true
-        }
-      ],
-      "font_sizes_pt": [
-        7.5,
-        7.6,
-        7.8,
-        8.3,
-        9.5,
-        11.75
-      ],
-      "word_boxes_checked": 170,
-      "artist_boxes_checked": 70,
-      "vector_paths": 983,
-      "missing_printable_glyphs": {},
-      "unexpected_printable_glyphs": {},
-      "status": "PASS"
-    },
-    {
-      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_A.pdf",
-      "width_mm": 159.2,
-      "height_mm": 86.0,
-      "embedded_bitmaps": 0,
-      "painted_images": 0,
-      "cjk_chars": 0,
-      "clipped_text": [],
-      "overlapping_text": [],
-      "embedded_TrueType_fonts": true,
-      "fonts": [
-        {
-          "name": "HIQOUK+ArialMT",
-          "type": "Type0",
-          "bytes": 54932,
-          "true_type_program": true
-        },
-        {
-          "name": "HIQOUK+Arial-BoldMT",
-          "type": "Type0",
-          "bytes": 30452,
-          "true_type_program": true
-        }
-      ],
-      "font_sizes_pt": [
-        7.55,
-        7.6,
-        7.65,
-        7.7,
-        7.8,
-        8.0,
-        8.5,
-        9.0,
-        9.8,
-        11.75
-      ],
-      "word_boxes_checked": 160,
-      "artist_boxes_checked": 60,
-      "vector_paths": 45,
-      "missing_printable_glyphs": {},
-      "unexpected_printable_glyphs": {},
-      "status": "PASS"
-    },
-    {
-      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_B.pdf",
-      "width_mm": 159.2,
-      "height_mm": 86.0,
-      "embedded_bitmaps": 0,
-      "painted_images": 0,
-      "cjk_chars": 0,
-      "clipped_text": [],
-      "overlapping_text": [],
-      "embedded_TrueType_fonts": true,
-      "fonts": [
-        {
-          "name": "HIQOUK+ArialMT",
-          "type": "Type0",
-          "bytes": 54932,
-          "true_type_program": true
-        },
-        {
-          "name": "HIQOUK+Arial-BoldMT",
-          "type": "Type0",
-          "bytes": 30452,
-          "true_type_program": true
-        }
-      ],
-      "font_sizes_pt": [
-        7.55,
-        7.6,
-        7.65,
-        7.7,
-        7.8,
-        8.0,
-        8.5,
-        9.0,
-        9.8,
-        11.75
-      ],
-      "word_boxes_checked": 160,
-      "artist_boxes_checked": 60,
-      "vector_paths": 76,
-      "missing_printable_glyphs": {},
-      "unexpected_printable_glyphs": {},
-      "status": "PASS"
-    },
-    {
-      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_C.pdf",
-      "width_mm": 159.2,
-      "height_mm": 86.0,
-      "embedded_bitmaps": 0,
-      "painted_images": 0,
-      "cjk_chars": 0,
-      "clipped_text": [],
-      "overlapping_text": [],
-      "embedded_TrueType_fonts": true,
-      "fonts": [
-        {
-          "name": "HIQOUK+ArialMT",
-          "type": "Type0",
-          "bytes": 54932,
-          "true_type_program": true
-        },
-        {
-          "name": "HIQOUK+Arial-BoldMT",
-          "type": "Type0",
-          "bytes": 29208,
-          "true_type_program": true
-        }
-      ],
-      "font_sizes_pt": [
-        7.55,
-        7.6,
-        7.65,
-        7.7,
-        7.8,
-        8.0,
-        8.5,
-        9.0,
-        9.8,
-        11.75
-      ],
-      "word_boxes_checked": 160,
-      "artist_boxes_checked": 60,
-      "vector_paths": 76,
-      "missing_printable_glyphs": {},
-      "unexpected_printable_glyphs": {},
+      },
+      "repair_actions": [],
+      "errors": 0,
+      "warnings": 0,
+      "passed": true,
       "status": "PASS"
     }
   ],
-  "raster_exports": [
-    {
-      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_A.png",
-      "dpi": 600,
-      "pixels": [
-        3761,
-        2882
-      ]
-    },
-    {
-      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_B.png",
-      "dpi": 600,
-      "pixels": [
-        3761,
-        2882
-      ]
-    },
-    {
-      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_C.png",
-      "dpi": 600,
-      "pixels": [
-        3761,
-        2882
-      ]
-    },
-    {
-      "file": "JURY_SHEET_Fig1.png",
-      "dpi": 300,
-      "pixels": [
-        5781,
-        1580
-      ]
-    },
-    {
-      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_A.png",
-      "dpi": 600,
-      "pixels": [
-        3761,
-        1890
-      ]
-    },
-    {
-      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_B.png",
-      "dpi": 600,
-      "pixels": [
-        3761,
-        1890
-      ]
-    },
-    {
-      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_C.png",
-      "dpi": 600,
-      "pixels": [
-        3761,
-        1890
-      ]
-    },
-    {
-      "file": "JURY_SHEET_Fig2.png",
-      "dpi": 300,
-      "pixels": [
-        5781,
-        1084
-      ]
-    },
-    {
-      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_A.png",
-      "dpi": 600,
-      "pixels": [
-        3761,
-        2835
-      ]
-    },
-    {
-      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_B.png",
-      "dpi": 600,
-      "pixels": [
-        3761,
-        2835
-      ]
-    },
-    {
-      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_C.png",
-      "dpi": 600,
-      "pixels": [
-        3761,
-        2835
-      ]
-    },
-    {
-      "file": "JURY_SHEET_Fig3.png",
-      "dpi": 300,
-      "pixels": [
-        5781,
-        1557
-      ]
-    },
-    {
-      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_A.png",
-      "dpi": 600,
-      "pixels": [
-        3761,
-        2032
-      ]
-    },
-    {
-      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_B.png",
-      "dpi": 600,
-      "pixels": [
-        3761,
-        2032
-      ]
-    },
-    {
-      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_C.png",
-      "dpi": 600,
-      "pixels": [
-        3761,
-        2032
-      ]
-    },
-    {
-      "file": "JURY_SHEET_Fig4.png",
-      "dpi": 300,
-      "pixels": [
-        5781,
-        1155
-      ]
-    }
-  ],
-  "windows_dacls": [
-    {
-      "file": "01_generate_global_4fig_3variants.py",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_A.pdf",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_A.png",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_B.pdf",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_B.png",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_C.pdf",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig1_Global_Coverage_and_Scale_Collapse_variant_C.png",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_A.pdf",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_A.png",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_B.pdf",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_B.png",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_C.pdf",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig2_Global_Phase_Diagram_Flat_vs_Seasonal_variant_C.png",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_A.pdf",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_A.png",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_B.pdf",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_B.png",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_C.pdf",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig3_Observed_ResOpsUS_and_Global_GRS_variant_C.png",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_A.pdf",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_A.png",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_B.pdf",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_B.png",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_C.pdf",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor_variant_C.png",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "JURY_SHEET_Fig1.png",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "JURY_SHEET_Fig2.png",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "JURY_SHEET_Fig3.png",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "JURY_SHEET_Fig4.png",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "STYLE_PROVENANCE.md",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    },
-    {
-      "file": "VECTOR_AUDIT_REPORT.json",
-      "protected": false,
-      "inherited": 9,
-      "explicit": 0
-    }
-  ],
-  "text_geometry": "All unclipped PDF word pairs and all visible source-label pairs; intersection tolerance 0.04 pt per axis. Glyph and whole-label page-edge tolerance 0.01 pt."
+  "repair_actions": [],
+  "errors": 0,
+  "warnings": 0,
+  "passed": true
 }

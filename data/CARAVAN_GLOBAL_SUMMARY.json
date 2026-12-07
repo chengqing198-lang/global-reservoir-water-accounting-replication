@@ -16,8 +16,8 @@
     "Caravan": "https://doi.org/10.5281/zenodo.7540792",
     "flow": "E:\\hydrology_open_cache\\caravan_csv_4col",
     "attributes": "E:\\hydrology_open_cache\\caravan_attributes",
-    "reservoir_comparator": "D:\\汇报展示\\paper1b_nature_water_global_caravan_20261206\\02_observed_reservoirs_resopsus\\OBSERVED_RESERVOIRS_SUMMARY.json",
-    "Hangzhou_comparator": "D:\\汇报展示\\paper1_hydrology_multiscale_benchmark_20261206\\02_multiscale_empirical_benchmark\\MULTISCALE_BENCHMARK_SUMMARY.json",
+    "reservoir_comparator": "data/OBSERVED_RESERVOIRS_SUMMARY.json",
+    "Hangzhou_comparator": "data/MULTISCALE_BENCHMARK_SUMMARY.json",
     "HydroATLAS_DOR_units": "https://data.hydrosheds.org/file/technical-documentation/BasinATLAS_Catalog_v10.pdf#page=8",
     "InVEST_guide": "https://storage.googleapis.com/releases.naturalcapitalproject.org/invest/3.17.0/userguide/en/annual_water_yield.html"
   },

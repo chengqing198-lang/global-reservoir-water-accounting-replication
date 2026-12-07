@@ -14,7 +14,7 @@
     "Caravan": "https://doi.org/10.5281/zenodo.7540792",
     "resops_path": "E:\\hydrology_open_cache\\resopsus_v2\\ResOpsUS",
     "grs_path": "E:\\hydrology_open_cache\\grs\\Global_Reservoir_Storage_dataset",
-    "phase_file": "D:\\汇报展示\\paper1_hydrology_multiscale_benchmark_20261206\\02_multiscale_empirical_benchmark\\PHASE_DIAGRAM_ARIDITY_X_STORAGE.csv",
+    "phase_file": "data/PHASE_DIAGRAM_ARIDITY_X_STORAGE.csv",
     "phase_sha256": "ec8519810c3b85121738f29b12dc73d14dacf75ca5a5b9f719b0bf0dcd8f5dfc",
     "centroid_sha256": "6de296a1e8632e632205f17b4ef3603fb3e7bd908ba46ccaec426fce71a5dd32",
     "ResOpsUS_unit_text": {
