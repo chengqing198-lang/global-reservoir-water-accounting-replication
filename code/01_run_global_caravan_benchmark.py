@@ -18,12 +18,15 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-OUT = Path(__file__).resolve().parent
-CACHE = Path("E:/hydrology_open_cache")
+from pathlib import Path
+import os
+DATA = Path(__file__).resolve().parents[1] / "data"
+CACHE = Path(os.getenv("HYDRO_INPUTS", "inputs"))
+OUT = Path(os.getenv("HYDRO_OUTPUT", "recomputed"))
 FLOW = CACHE / "caravan_csv_4col"
 ATTR = CACHE / "caravan_attributes"
-RESOPS = OUT.parent / "02_observed_reservoirs_resopsus/OBSERVED_RESERVOIRS_SUMMARY.json"
-MULTI = OUT.parents[1] / "paper1_hydrology_multiscale_benchmark_20261206/02_multiscale_empirical_benchmark/MULTISCALE_BENCHMARK_SUMMARY.json"
+RESOPS = DATA / "OBSERVED_RESERVOIRS_SUMMARY.json"
+MULTI = DATA / "MULTISCALE_BENCHMARK_SUMMARY.json"
 REGIONS = {"camels": "North America", "hysets": "North America", "camelsbr": "South America",
            "camelscl": "South America", "camelsgb": "Europe", "lamah": "Europe", "camelsaus": "Oceania"}
 CONTINENTS = list(dict.fromkeys(REGIONS.values()))
@@ -59,6 +62,9 @@ def inventory():
     frames = []
     for region, continent in REGIONS.items():
         ids = sorted(p.name[:-7] for p in (FLOW / region).glob("*.csv.gz"))
+        if region == "hysets":
+            chosen = pd.read_csv(DATA / "HYSETS_SELECTION_FRAME.csv")
+            ids = sorted(chosen.loc[chosen.selected, "gauge_id"])
         frame = pd.DataFrame({"gauge_id": ids, "region": region, "continent": continent})
         for family, cols in families.items():
             attrs = pd.read_csv(ATTR / region / f"attributes_{family}_{region}.csv", usecols=["gauge_id", *cols])
@@ -474,22 +480,6 @@ def references(phase):
                               interpretation="Observed inflow/outflow comparison, with source-specific periods and denominators."))
 
 
-def acl_check(files):
-    # UTF-8 stdout avoids code-page loss in the user's Chinese path. No file redirection.
-    names = ",".join("'"+p.name.replace("'", "''")+"'" for p in files)
-    command = ("[Console]::OutputEncoding=[Text.UTF8Encoding]::new($false); $ErrorActionPreference='Stop'; "
-               "$r=foreach($n in @("+names+")) { $a=Get-Acl -LiteralPath $n; "
-               "[pscustomobject]@{file=$n;protected=$a.AreAccessRulesProtected;"
-               "inherited_aces=@($a.Access|Where-Object IsInherited).Count;"
-               "explicit_aces=@($a.Access|Where-Object { !$_.IsInherited }).Count} }; "
-               "ConvertTo-Json -InputObject @($r) -Compress")
-    evidence = json.loads(subprocess.check_output(["powershell.exe", "-NoProfile", "-NonInteractive", "-Command", command],
-                                                 encoding="utf-8-sig", cwd=OUT))
-    passed = all(not r["protected"] and r["inherited_aces"] > 0 for r in evidence)
-    assert passed and len(evidence) == len(files), evidence
-    return dict(all_files_inherit_folder_acl=passed, files=evidence)
-
-
 def json_ready(value):
     if isinstance(value, dict):
         return {str(k): json_ready(v) for k, v in value.items()}
@@ -525,6 +515,7 @@ def verify_exports(data, phase, regressions):
 
 
 def main():
+    OUT.mkdir(parents=True,exist_ok=True)
     import scipy
     import statsmodels
     import pyarrow
@@ -558,8 +549,8 @@ def main():
     summary = dict(runtime=dict(python=sys.version, platform=platform.platform(), numpy=np.__version__, pandas=pd.__version__,
                                 scipy=scipy.__version__, statsmodels=statsmodels.__version__, pyarrow=pyarrow.__version__,
                                 execution="CPU ProcessPoolExecutor", workers=args.workers, batch_size=args.batch_size),
-                   sources=dict(Caravan="https://doi.org/10.5281/zenodo.7540792", flow=str(FLOW), attributes=str(ATTR),
-                                reservoir_comparator=str(RESOPS), Hangzhou_comparator=str(MULTI),
+                   sources=dict(Caravan="https://doi.org/10.5281/zenodo.7540792", flow=FLOW.name, attributes=ATTR.name,
+                                reservoir_comparator=RESOPS.name, Hangzhou_comparator=MULTI.name,
                                 HydroATLAS_DOR_units="https://data.hydrosheds.org/file/technical-documentation/BasinATLAS_Catalog_v10.pdf#page=8",
                                 InVEST_guide="https://storage.googleapis.com/releases.naturalcapitalproject.org/invest/3.17.0/userguide/en/annual_water_yield.html"),
                    methods=dict(cohort="1981-2020 inclusive. Unique calendar dates, finite nonnegative Q, >=8 exact years and mean annual sum >0.5 mm. No infilling. Equal basin weights in summaries. Gauge-code and coordinate checks target duplicate stations; nested basins may remain.",
@@ -587,16 +578,7 @@ def main():
     def save():
         out.write_text(json.dumps(json_ready(summary), ensure_ascii=False, allow_nan=False, indent=2)+"\n", encoding="utf-8")
     save()
-    files = [Path(__file__).resolve(), OUT/(STEM+".parquet"), OUT/(STEM+".csv.gz"), OUT/PHASE, OUT/REG, out]
-    summary["acl_inheritance"] = acl_check(files)
-    summary["runtime"]["seconds_through_acl_check"] = round(time.perf_counter()-start, 3)
-    save()
-    assert json.loads(out.read_text(encoding="utf-8"))["acl_inheritance"] == acl_check(files)
-    print("\nFlat u=0.50, alpha=0.30, equal-basin medians\n")
-    print(pd.DataFrame([dict(scope=s, N=v["N"], Q_mm_yr=v["Q_bar_yr_median"], **{k:v["regime_medians"]["flat_u50"][k]
-          for k in ["F_annual","F_daily_0","E_temp","GMS_a030","drought_blindness"]}) for s,v in headline.items()]).round(4).to_string(index=False))
-    print(f"Max balance residual {data.max_abs_mass_residual_mm.max():.4g} mm; {time.perf_counter()-start:.1f} s; 6/6 files inherit ACL.")
-
+    print("Recomputed Caravan tables in", OUT)
 
 if __name__ == "__main__":
     main()
