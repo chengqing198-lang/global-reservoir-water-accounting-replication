@@ -229,31 +229,31 @@
   },
   "inputs": {
     "driver": {
-      "path": "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\sprint_20261128_task1_domain_release\\ERA5_LAND_FAO56_FROZEN_DAILY.npz",
+      "path": "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/sprint_20261128_task1_domain_release/ERA5_LAND_FAO56_FROZEN_DAILY.npz",
       "sha256": "a0fc118b14dab8783a7ef29d5e2e00ba6e1e906a0a479a300f660fb1d43268c5"
     },
     "delivery": {
-      "path": "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\exp_20261129_step1_m0_and_3q\\m0_natural\\M0_BASE\\DAILY_DELIVERY_DIAGNOSTICS.csv",
+      "path": "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/exp_20261129_step1_m0_and_3q/m0_natural/M0_BASE/DAILY_DELIVERY_DIAGNOSTICS.csv",
       "sha256": "526ddff199969e7b02b1d4ea48fc3a3493d056eee78e49e6830c14191a8debdd"
     },
     "process": {
-      "path": "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\exp_20261129_step1_m0_and_3q\\m0_natural\\M0_BASE\\DAILY_PROCESS_RAW.csv",
+      "path": "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/exp_20261129_step1_m0_and_3q/m0_natural/M0_BASE/DAILY_PROCESS_RAW.csv",
       "sha256": "1516be32d900182a990da3dcc7e5758e72bef2075c6640bfca56cbad89fb2cfb"
     },
     "stocks": {
-      "path": "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\exp_20261129_step1_m0_and_3q\\m0_natural\\M0_BASE\\STOCKS_LEDGER.csv",
+      "path": "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/exp_20261129_step1_m0_and_3q/m0_natural/M0_BASE/STOCKS_LEDGER.csv",
       "sha256": "5ad284633786c6a5ae289823db27b5e8f09dceeace0f368349494f7f42eb2747"
     },
     "case": {
-      "path": "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\exp_20261129_step1_m0_and_3q\\m0_natural\\M0_BASE\\CASE.json",
+      "path": "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/exp_20261129_step1_m0_and_3q/m0_natural/M0_BASE/CASE.json",
       "sha256": "449806e4abfd80bb39089da965659db75674c086afa813611ff6d2bcd62263e6"
     },
     "annual": {
-      "path": "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\exp_20261129_step1_m0_and_3q\\m0_natural\\M0_BASE\\ANNUAL_DUAL_LEDGER_STATS.csv",
+      "path": "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/exp_20261129_step1_m0_and_3q/m0_natural/M0_BASE/ANNUAL_DUAL_LEDGER_STATS.csv",
       "sha256": "e2daa569452753245da83c15a0ae6d6006ac56ddb183eb4fce21f7efc07b84b4"
     },
     "unit_scores": {
-      "path": "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\exp_20261130_intermediate_service_spatial_cc\\UNIT_ANNUAL_PROCESS_SCORES.csv",
+      "path": "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/exp_20261130_intermediate_service_spatial_cc/UNIT_ANNUAL_PROCESS_SCORES.csv",
       "sha256": "22b7603d93f439179436b9cda26bce07910e6dbb32cd1b4c126df29507b2b1be"
     },
     "FROZEN_DOMAIN_TOPOLOGY.csv": {

@@ -29,31 +29,31 @@
   "modern_window": "Identical 2021–2025 slice following the continuous 2015–2025 solve",
   "input_files": {
     "frozen_domains": {
-      "path": "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\sprint_20261128_task1_domain_release\\FROZEN_PRIMARY_DOMAINS_V1.json",
+      "path": "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/sprint_20261128_task1_domain_release/FROZEN_PRIMARY_DOMAINS_V1.json",
       "sha256": "0ea33689cbf6695cf77f5aa64c798f74d970ab7e4224af80664ae5ee5d74bd7b"
     },
     "daily_drivers": {
-      "path": "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\sprint_20261128_task1_domain_release\\ERA5_LAND_FAO56_FROZEN_DAILY.npz",
+      "path": "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/sprint_20261128_task1_domain_release/ERA5_LAND_FAO56_FROZEN_DAILY.npz",
       "sha256": "a0fc118b14dab8783a7ef29d5e2e00ba6e1e906a0a479a300f660fb1d43268c5"
     },
     "physical_m0_solver": {
-      "path": "E:\\HangzhouWaterData\\hangzhou_water_research\\scripts\\water_m0.py",
+      "path": "inputs/HangzhouWaterData/hangzhou_water_research/scripts/water_m0.py",
       "sha256": "ec89adb6814b42edb47d8ca55b2fcdd9dcf4bbeba268ccf6846b6986cb197530"
     },
     "l1_start_runner": {
-      "path": "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\sprint_20261128_task4_va_and_seal\\RUN_L1_EXPERIMENTS.py",
+      "path": "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/sprint_20261128_task4_va_and_seal/RUN_L1_EXPERIMENTS.py",
       "sha256": "38e3a5b14a4ab1f979c3843bdf16a8f17d4b784f834cb3f4e5b771acd2df27f8"
     },
     "readiness_package": {
-      "path": "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\sprint_20261128_task4_va_and_seal\\EXPERIMENT_READINESS_PACKAGE_20261128.json",
+      "path": "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/sprint_20261128_task4_va_and_seal/EXPERIMENT_READINESS_PACKAGE_20261128.json",
       "sha256": "bd05fd57f802c1e61592cf594f207adffc0b73a261b961c8b8033af182bf1af3"
     },
     "execution_plan": {
-      "path": "E:\\HangzhouWaterData\\hangzhou_water_research\\plan_v2\\EXECUTION_PLAN.md",
+      "path": "inputs/HangzhouWaterData/hangzhou_water_research/plan_v2/EXECUTION_PLAN.md",
       "sha256": "ba23b397449ae9a36effdf50a50fb52838a06cca9a81835f8055ac2d5807c9d9"
     },
     "execution_config": {
-      "path": "E:\\HangzhouWaterData\\hangzhou_water_research\\plan_v2\\config.json",
+      "path": "inputs/HangzhouWaterData/hangzhou_water_research/plan_v2/config.json",
       "sha256": "ded59476544b2afdf0121b6aa9d35101afc41cbda2e027b0ca0db102c9feec35"
     }
   },
@@ -88,82 +88,82 @@
     [
       "python",
       "-B",
-      "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\sprint_20261128_task4_va_and_seal\\RUN_L1_EXPERIMENTS.py",
+      "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/sprint_20261128_task4_va_and_seal/RUN_L1_EXPERIMENTS.py",
       "m0",
       "--window",
       "natural",
       "--output",
-      "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\exp_20261129_step1_m0_and_3q\\m0_natural"
+      "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/exp_20261129_step1_m0_and_3q/m0_natural"
     ],
     [
       "python",
       "-B",
-      "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\sprint_20261128_task4_va_and_seal\\RUN_L1_EXPERIMENTS.py",
+      "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/sprint_20261128_task4_va_and_seal/RUN_L1_EXPERIMENTS.py",
       "m0",
       "--window",
       "modern",
       "--output",
-      "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\exp_20261129_step1_m0_and_3q\\m0_modern"
+      "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/exp_20261129_step1_m0_and_3q/m0_modern"
     ],
     [
       "python",
       "-B",
-      "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\sprint_20261128_task4_va_and_seal\\RUN_L1_EXPERIMENTS.py",
+      "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/sprint_20261128_task4_va_and_seal/RUN_L1_EXPERIMENTS.py",
       "spatial",
       "--window",
       "natural",
       "--output",
-      "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\exp_20261129_step1_m0_and_3q\\spatial_natural"
+      "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/exp_20261129_step1_m0_and_3q/spatial_natural"
     ],
     [
       "python",
       "-B",
-      "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\sprint_20261128_task4_va_and_seal\\RUN_L1_EXPERIMENTS.py",
+      "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/sprint_20261128_task4_va_and_seal/RUN_L1_EXPERIMENTS.py",
       "spatial",
       "--window",
       "modern",
       "--output",
-      "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\exp_20261129_step1_m0_and_3q\\spatial_modern"
+      "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/exp_20261129_step1_m0_and_3q/spatial_modern"
     ],
     [
       "python",
       "-B",
-      "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\sprint_20261128_task4_va_and_seal\\RUN_L1_EXPERIMENTS.py",
+      "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/sprint_20261128_task4_va_and_seal/RUN_L1_EXPERIMENTS.py",
       "temporal",
       "--window",
       "natural",
       "--output",
-      "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\exp_20261129_step1_m0_and_3q\\temporal_natural"
+      "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/exp_20261129_step1_m0_and_3q/temporal_natural"
     ],
     [
       "python",
       "-B",
-      "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\sprint_20261128_task4_va_and_seal\\RUN_L1_EXPERIMENTS.py",
+      "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/sprint_20261128_task4_va_and_seal/RUN_L1_EXPERIMENTS.py",
       "temporal",
       "--window",
       "modern",
       "--output",
-      "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\exp_20261129_step1_m0_and_3q\\temporal_modern"
+      "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/exp_20261129_step1_m0_and_3q/temporal_modern"
     ],
     [
       "python",
       "-B",
-      "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\sprint_20261128_task4_va_and_seal\\RUN_L1_EXPERIMENTS.py",
+      "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/sprint_20261128_task4_va_and_seal/RUN_L1_EXPERIMENTS.py",
       "structure",
       "--window",
       "natural",
       "--output",
-      "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\exp_20261129_step1_m0_and_3q\\structure_natural"
+      "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/exp_20261129_step1_m0_and_3q/structure_natural"
     ],
     [
       "python",
       "-B",
-      "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\sprint_20261128_task4_va_and_seal\\RUN_L1_EXPERIMENTS.py",
+      "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/sprint_20261128_task4_va_and_seal/RUN_L1_EXPERIMENTS.py",
       "structure",
       "--window",
       "modern",
       "--output",
-      "E:\\HangzhouWaterData\\hangzhou_water_research\\runs\\HW_HZ_FULL_20261113_01\\HW20\\exp_20261129_step1_m0_and_3q\\structure_modern"
+      "inputs/HangzhouWaterData/hangzhou_water_research/runs/HW_HZ_FULL_20261113_01/HW20/exp_20261129_step1_m0_and_3q/structure_modern"
     ]
   ],
   "controlled_boundary": {
