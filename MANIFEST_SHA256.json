@@ -1,138 +1,53 @@
 {
-  ".zenodo.json": {
-    "bytes": 1941,
-    "sha256": "560083b064fedcc8ba8880747b1d526a353a70a1b0ec4d196340e92068ced43f"
-  },
-  "CITATION.cff": {
-    "bytes": 1390,
-    "sha256": "9663db5ee07f214aa03faae1808855b2cd2fc29fbf481e5f8459a9855d147a95"
-  },
-  "code/01_analyze_observed_reservoirs.py": {
-    "bytes": 35101,
-    "sha256": "962afbf8959a888c8ce6356d827443f73ccea5ab9125e66898639199e3139ee1"
-  },
-  "code/01_generate_global_4fig_3variants.py": {
-    "bytes": 53933,
-    "sha256": "2958dfb5d07f1826e8775460558b89c6ef506b0caa9a1b004ca1bca9e1cffc74"
-  },
-  "code/01_run_global_caravan_benchmark.py": {
-    "bytes": 37623,
-    "sha256": "2228f0651119102121d0fca5fdb546c8dd32321c5a3e5ad096b437a08e5361cc"
-  },
-  "code/build_nature_water_package.py": {
-    "bytes": 101154,
-    "sha256": "795eb70fd1eedf896f748e75e81223a6658c4c7d6bb760ecbf9173d30f5dc564"
-  },
-  "data/CARAVAN_FOREST_BUFFERING_REGRESSIONS.csv": {
-    "bytes": 559995,
-    "sha256": "bbc787d00238b6954ab3e07b1b92baff3109fbdc9d9eac4505ac01c8465438a1"
-  },
-  "data/CARAVAN_GLOBAL_PHASE_DIAGRAM.csv": {
-    "bytes": 580825,
-    "sha256": "fa8c6e7e2cf3a1406bd8e6478900f8692e817b66a0c59125a468dfb5ce5f4e53"
-  },
-  "data/CARAVAN_GLOBAL_SUMMARY.json": {
-    "bytes": 307432,
-    "sha256": "87e910f94ef6a2e2f331551b9d58bb862289bba97a023c595c8c5d3b1f9e90cf"
-  },
-  "data/CLEAN_PEER_REVIEWED_BIB_HTTP200.json": {
-    "bytes": 26763,
-    "sha256": "0bec6414b4732b60573782369440988e6a03f11b2751d2bc595f9891eec62cd5"
-  },
-  "data/EXP1_SUMMARY.json": {
-    "bytes": 121396,
-    "sha256": "ccf272636ec53737854a367f7c2922c71a9a3dbffe5cb2c7fe3c99aa88bc4019"
-  },
-  "data/MULTISCALE_BENCHMARK_SUMMARY.json": {
-    "bytes": 57075,
-    "sha256": "1c1d2052096cdcabd5a8544229657b1c44902223b30f0f39f25e75babb8cd123"
-  },
-  "data/OBSERVED_RESERVOIRS_SUMMARY.json": {
-    "bytes": 202141,
-    "sha256": "e04b5d05f434d20ad92b5f26da29a35b9aa8a1bda1298f9b3285992f231a0c84"
-  },
-  "data/RESOPSUS_OBSERVED_DAM_METRICS.csv": {
-    "bytes": 224196,
-    "sha256": "d48a4313369b595e61c0d8a23ab0b0d3f619e829e15937d45280e80c986247e6"
-  },
-  "data/RESOPSUS_PHASE_VALIDATION_GRID.csv": {
-    "bytes": 14212,
-    "sha256": "ae5f50fb349af53f34b9645038faf2f574a1a517f5e6df6f92eb744cf4eddfd4"
-  },
-  "data/VECTOR_AUDIT_REPORT.json": {
-    "bytes": 29700,
-    "sha256": "f1bdf75d64c390b14ed07a30af7f0bf3520128197434d6bad0174f41689a2a60"
-  },
-  "figures/Fig1_Global_Coverage_and_Scale_Collapse.pdf": {
-    "bytes": 164610,
-    "sha256": "b9db937c3304529c68b12e3023016ee88fb0bedcd5356d9347dcf7e538a20e18"
-  },
-  "figures/Fig1_Global_Coverage_and_Scale_Collapse.png": {
-    "bytes": 961063,
-    "sha256": "6fe23b42106d3bbad05d3c8af19063db0b5cea0207e9cf98115071a61ca8f96f"
-  },
-  "figures/Fig2_Global_Phase_Diagram_Flat_vs_Seasonal.pdf": {
-    "bytes": 68369,
-    "sha256": "7f3ded00dc75f4af1bb314b0223f05d96127e5f7dc91403977a7e78072023483"
-  },
-  "figures/Fig2_Global_Phase_Diagram_Flat_vs_Seasonal.png": {
-    "bytes": 450726,
-    "sha256": "9669ca6443a6b7055a19e78da9b27b1ccccf27b6fe89724f20e7686519d82610"
-  },
-  "figures/Fig3_Observed_ResOpsUS_and_Global_GRS.pdf": {
-    "bytes": 267546,
-    "sha256": "ece75ba54906560a52cafd72bf16f7fda99de7991712687c26d6339270891d73"
-  },
-  "figures/Fig3_Observed_ResOpsUS_and_Global_GRS.png": {
-    "bytes": 1349331,
-    "sha256": "3556a34ada712dd57efaf51c32e6e3c32a56b9872f12dcbc2115d36ea3f4a85d"
-  },
-  "figures/Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor.pdf": {
-    "bytes": 73834,
-    "sha256": "d60191e813cb806817a6e24e0a24c637b37aade407886a859a8d0d0ad04c4994"
-  },
-  "figures/Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor.png": {
-    "bytes": 547885,
-    "sha256": "268d5aef20df0229eeb800282c9a574fe1a813f832d221183ea136f297b66808"
-  },
-  "LICENSE": {
-    "bytes": 1419,
-    "sha256": "9dfa4c3924917b7db2cb6a8b3666bd5ee26ac8fa7df804900e83a33941c0d261"
-  },
-  "manuscript/01_NatureWater_Main_Manuscript.docx": {
-    "bytes": 3247520,
-    "sha256": "2b75f71efe68d2cc49e838bf377302f2fc9891a68e1d7d11183d5e105bec349b"
-  },
-  "manuscript/01_NatureWater_Main_Manuscript.md": {
-    "bytes": 54076,
-    "sha256": "088d91de1e5707b93458b75a527c41f5f626d806804b0cbc2d15fe51d0c0faf7"
-  },
-  "manuscript/01_NatureWater_Main_Manuscript.pdf": {
-    "bytes": 1272622,
-    "sha256": "1b245e24e6f9f0a735f9a88be2391d24792b69a361917745930a38efea45efc1"
-  },
-  "manuscript/02_Supplementary_Information.docx": {
-    "bytes": 100774,
-    "sha256": "446ce6810b2547b04dcd5adce9394ce8fe4622b58226d37bf1c95905d407840c"
-  },
-  "manuscript/02_Supplementary_Information.md": {
-    "bytes": 133002,
-    "sha256": "6dd264a223883da9ccb2bc59e26fd84f4d1dd0ca98e0113d700b74e340aac99d"
-  },
-  "manuscript/02_Supplementary_Information.pdf": {
-    "bytes": 2073564,
-    "sha256": "e7c53f58308a8ea0e868cd3b0e2dd6c7aa106a6fd2e5265be449487ad9751ce6"
-  },
-  "manuscript/04_References_Verified_HTTP200.bib": {
-    "bytes": 17415,
-    "sha256": "b620572fb1c78fa81717d80cbb5c9c67c675a46b2cb7d0381095c2fc44d1258c"
-  },
-  "PREPRINT_COMPLETE_WITH_SI.pdf": {
-    "bytes": 1680905,
-    "sha256": "e33b48e6733975be2c62ecebd39c0b079777166a84ecdcfff4707ade611325a9"
-  },
-  "README.md": {
-    "bytes": 5292,
-    "sha256": "904d29ec58e987cc26418efb8597da2d5a66f820cf34bf57be7e5b76f03bf137"
-  }
+  ".zenodo.json": "9993354256932e7b223daba9e71b5e04c4368caa8e97e6a56c5d3c2f3b801f8f",
+  "CITATION.cff": "289327b24451572f3da3f8d6e8f9e8b08adcc1daef3e94bc651f5fb9ccf5444f",
+  "LICENSE": "01ad698392a1497cfff74c428af753d1d71d48a2a370f325f30011d3451b84fa",
+  "PREPRINT_COMPLETE_WITH_SI.pdf": "a44721c550c8882c40857a39ff6367313a46f58217d3b8656d7e5000d472756c",
+  "README.md": "d075db07b175927df0d8c649664aaa9b6aa2118cd7c9cadd95686980117dbc37",
+  "code/00_prepare_caravan.py": "286c33c257884543c9e35c3eb5264928c4d85f1b518b53bd12a8ed3daceddae4",
+  "code/01_run_global_caravan_benchmark.py": "45e5192bc59ea8bc06b86730c85af96cefef0291bd579c0c32310864d27f559c",
+  "code/02_analyze_observed_reservoirs.py": "f5081ef4d0200453be2ff4e45e26425ee24ea228459cb7f69d2b5a3521d97da2",
+  "code/03_generate_final_figures.py": "b576265f3526528801b5e72dc85ce27fc078147252cc95ba295f04ae717bf0fe",
+  "code/04_verify_manuscript_and_data.py": "9202f05440d92e348a6b2b0b995221858e104d1438e01a5feb1f279acd998303",
+  "data/CARAVAN_CATCHMENT_CENTROIDS.csv": "6de296a1e8632e632205f17b4ef3603fb3e7bd908ba46ccaec426fce71a5dd32",
+  "data/CARAVAN_FOREST_BUFFERING_REGRESSIONS.csv": "bbc787d00238b6954ab3e07b1b92baff3109fbdc9d9eac4505ac01c8465438a1",
+  "data/CARAVAN_GLOBAL_BASIN_METRICS.parquet": "ce1b35713cff739b0172091432165355d8298513a87a610dbbbd772bd2da4edc",
+  "data/CARAVAN_GLOBAL_PHASE_DIAGRAM.csv": "fa8c6e7e2cf3a1406bd8e6478900f8692e817b66a0c59125a468dfb5ce5f4e53",
+  "data/CARAVAN_GLOBAL_SUMMARY.json": "9cc399351d6247bc1ec7525a15a8d0ecefa9bdeed78a1b1920180bdbffcfb723",
+  "data/COMPARATOR_SHA256.json": "00594e4f5fb2db92b9e9e09b71cd3f425d9847bf9683a51c7fcbca4e5c97e867",
+  "data/EXP1_SUMMARY.json": "90c80432aa67158545e5c8d644f93fc7c7746a60d7929954412ca06e816a6622",
+  "data/GRS_GLOBAL_7245_STORAGE_SWING.csv": "c85ddf5272928c27d97dcd0f378b871aa2d37ef8e8df540edb49166f40dabdbd",
+  "data/HYSETS_SELECTION_FRAME.csv": "bd728eb3f77516a9bf81c1045a7ec34a6c86d83a36ad991a41bfc0ca222a41cc",
+  "data/HYSETS_SELECTION_RECEIPT.json": "719dd6af1dfa59e2b236f8dd279273b5319cfa1de42bb4f2636912a445b7ffd6",
+  "data/MULTISCALE_BENCHMARK_SUMMARY.json": "9e9ada31d4f1c936318d1f060aad43076b329629ff9a426d6b4da120f7de36ed",
+  "data/Natural_Earth_paths.json.gz": "d3727f5deefc04af152f676da2c3c69141746e7c28a2e4e43a32ff40af4c82ee",
+  "data/OBSERVED_RESERVOIRS_SUMMARY.json": "3f347fcfef4079703991c5990a1340d6defb5e20fa12c0e6abf57e756553f62a",
+  "data/PHASE_DIAGRAM_ARIDITY_X_STORAGE.csv": "ec8519810c3b85121738f29b12dc73d14dacf75ca5a5b9f719b0bf0dcd8f5dfc",
+  "data/RESOPSUS_ANNUAL_MCM.csv": "876071e31049c1afe6f621df00514fe53995fc9478d1cc549a86ecf79ca53cfd",
+  "data/RESOPSUS_OBSERVED_DAM_METRICS.csv": "d48a4313369b595e61c0d8a23ab0b0d3f619e829e15937d45280e80c986247e6",
+  "data/RESOPSUS_PHASE_VALIDATION_GRID.csv": "ae5f50fb349af53f34b9645038faf2f574a1a517f5e6df6f92eb744cf4eddfd4",
+  "data/RESOPSUS_RELAXED_DAM_METRICS.csv": "d271b5e62a7558ab82936d3b3bffae71a8393b2cabc8225e64a671dbafe5dd13",
+  "data/Table_423_2_Missing_Months_and_Bidirectional_Switch_Audit.csv": "dddce66308dd9170cd6f5adac2f83d73967d20b1070335a9f0f203143185f27e",
+  "data/Table_423_4_Breakeven_Alternative_Cost_Frontier.csv": "7abf2d26f03d0410049672e355d712f92f4aff25244e7e3ae3f4ee460d94b4d6",
+  "data/Table_423_5_Audit_20270131_Priority_Thresholds.csv": "db84dc69d1541f8059255a3a2f0d3db2378b81bb6480ba5126d2e571e7cc3fbe",
+  "data/reported_values.json": "2bca38ad4dbc7e36071b12afa32c5adb1517c623a4e0d7702819b8c2f8124a45",
+  "data/spatial_units.csv": "20b675213e8053c152a335fdd6b522a283b87f4cba2e7b9c78f4c7c938dae0b8",
+  "data/utility_valuation.csv": "6f9717e789f623be8912324841d4c6d22b510a113a4187c03d0664ffddb60b12",
+  "environment/dependency-lock.txt": "8c394b9ff09a71fdc8b51ccd67116e3d8487a735adac294743a48a49db37077d",
+  "environment/environment.yml": "607607bcdee1e084739bc729a127675adc5c6f25ff3002eb93bcf37ae8cf3a59",
+  "figures/Fig1_Global_Coverage_and_Scale_Collapse.pdf": "0d8990afe845c5d4ff538df8e93732bf67b64238366fb4275855ae9abf62b80f",
+  "figures/Fig1_Global_Coverage_and_Scale_Collapse.png": "372eb8712a942160d04e7140f3ba9e54b3c7a2e07486dae7c794881434e60f3e",
+  "figures/Fig2_Global_Phase_Diagram_Flat_vs_Seasonal.pdf": "39c03b37a63a0b034d7a11f0ad4b2dc72fea5c1aa803f5037a8a5135feb415c2",
+  "figures/Fig2_Global_Phase_Diagram_Flat_vs_Seasonal.png": "61e17b57dca1313afaf67c8070ac5ecc8322335aa356a895ae760358822fdbba",
+  "figures/Fig3_Observed_ResOpsUS_and_Global_GRS.pdf": "0b87b705477701fe9e2db4b63ff1982ab93c354b302ea58b2e56dc56fee406d9",
+  "figures/Fig3_Observed_ResOpsUS_and_Global_GRS.png": "5bf0e017e3e6309353765a4365e72ac6e50cb37b34d571ca82d0d7351ca561d5",
+  "figures/Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor.pdf": "84778a2b4675f5404ff3670becc16c3d567ceb4185fe57b8a67def2789f7c402",
+  "figures/Fig4_Natural_Storage_Buffering_and_Hangzhou_Anchor.png": "c6c7b96da06d07298f72d58bc1e3cbf39353533e4c2da69e796f792396e23acd",
+  "manuscript/01_NatureWater_Main_Manuscript.docx": "4d39e10b35e606b5d344cda86800a9cde11ca14a7c42528135a62b7e7e2124f2",
+  "manuscript/01_NatureWater_Main_Manuscript.md": "78f981ba46ac602174683bdcc2f97507c2740d94b805116cba39cb2a569a297b",
+  "manuscript/01_NatureWater_Main_Manuscript.pdf": "3e1b5bad858d4a9c7ada55e208961f5818ca2ab82e09f11b8c3c12b025dd1f9f",
+  "manuscript/02_Supplementary_Information.docx": "9863fdb8831448837d005c9666d2f570ad96be669d2f039898a61f70e42a0f01",
+  "manuscript/02_Supplementary_Information.md": "c3b6343ebdcd5f4e5fd2eb11cfc447c23b8f906f0637d995ec1614ea8afec2e7",
+  "manuscript/02_Supplementary_Information.pdf": "e55f0058e240b3a54b918930b7d3f92b7423a2b6b8123f79f33cf7b0a04fceda",
+  "manuscript/04_References.bib": "11be26195f7fd96fd28d20ce8f20cf314ed4841a71c1752cf7d5edd0917de00e"
 }

@@ -1,48 +1,48 @@
-# Annual Water Accounts Misattribute Engineered Reservoir Carryover to Watershed Ecosystems Across Four Continents
+# Annual Water Balances Mask Daily Supply Deficits and Reservoir Storage Dependence Across Four Continents
 
-[![Zenodo preprint DOI](https://img.shields.io/badge/Zenodo%20Preprint-10.5281%2Fzenodo.24886111-1682D4)](https://doi.org/10.5281/zenodo.24886111)
-[![Zenodo software DOI](https://img.shields.io/badge/Zenodo%20Software-10.5281%2Fzenodo.24886554-194C48)](https://doi.org/10.5281/zenodo.24886554)
-[![License](https://img.shields.io/badge/license-MIT%20%7C%20CC%20BY%204.0-386951)](LICENSE)
+Chenchen Wang · v1.2.0 · 18 December 2026
 
-**Author:** Chenchen Wang (ORCID: [0009-0005-4884-3861](https://orcid.org/0009-0005-4884-3861))  
-**Release:** Version 1.1.0 · 7 December 2026  
-**Affiliations:**
-1. Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China
-2. Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China
-3. University of Chinese Academy of Sciences, Beijing 100049, China
+[Preprint record](https://doi.org/10.5281/zenodo.24886111) · [Replication software](https://doi.org/10.5281/zenodo.24886554) · [GitHub](https://github.com/chengqing198-lang/global-reservoir-water-accounting-replication)
 
-**Contact:** wangchengzhi22@mails.ucas.ac.cn
+The analysis compares dates of runoff with dates of demand. It estimates the delivery gain from an idealized reservoir separately from release excess in operational records. The Hangzhou example is a modeled municipal scenario. No statutory account entries were sampled.
 
-## Overview
-This release archive accompanies the preprint *"Annual Water Accounts Misattribute Engineered Reservoir Carryover to Watershed Ecosystems Across Four Continents"* (v1.1.0). It provides the complete combined preprint PDF (Main Manuscript and Supplementary Information), publication-grade pure-vector Times New Roman figures (`159.20 mm` ISO A4 width, including the upgraded Equal Earth Figure 1 and pure-vector US topographic/hydrographic Figure 3), machine-readable multi-continent benchmark outputs, verified HTTP-200 BibTeX bibliography (42 references), and reproducible Python analysis and manuscript-build scripts.
+## Reproduce from archived tables
 
-## Repository Contents
-- `PREPRINT_COMPLETE_WITH_SI.pdf` — Complete combined preprint PDF (16-page Main Manuscript + 35-page Supplementary Information).
-- `manuscript/` — Standalone Markdown, Word (`.docx`), and ISO A4 PDF editions of the Main Manuscript and Supplementary Information, plus `04_References_Verified_HTTP200.bib` (42 references).
-- `figures/` — Pure-vector TrueType Times New Roman PDFs (`pdf.fonttype = 42`, zero embedded bitmaps, `159.20 mm` width) and 600 DPI PNGs for Figures 1–4.
-- `data/` — Machine-readable summary tables, bibliography metadata, vector audit receipt, and Hangzhou comparator summaries (`CARAVAN_GLOBAL_PHASE_DIAGRAM.csv`, `CARAVAN_FOREST_BUFFERING_REGRESSIONS.csv`, `CARAVAN_GLOBAL_SUMMARY.json`, `RESOPSUS_OBSERVED_DAM_METRICS.csv`, `RESOPSUS_PHASE_VALIDATION_GRID.csv`, `OBSERVED_RESERVOIRS_SUMMARY.json`, `MULTISCALE_BENCHMARK_SUMMARY.json`, `EXP1_SUMMARY.json`, `CLEAN_PEER_REVIEWED_BIB_HTTP200.json`, `VECTOR_AUDIT_REPORT.json`).
-- `code/` — Reproducible scripts for observed reservoir analysis (`01_analyze_observed_reservoirs.py`), global catchment benchmarking (`01_run_global_caravan_benchmark.py`), vector figure generation (`01_generate_global_4fig_3variants.py`), and self-contained manuscript rebuilding (`build_nature_water_package.py`).
-- `CITATION.cff`, `.zenodo.json`, `LICENSE`, `MANIFEST_SHA256.json` — Archival metadata, licensing, and cryptographic integrity manifest.
+From the repository root, install the Python packages in environment/dependency-lock.txt or create the environment in environment/environment.yml. Times New Roman regular and bold must be installed for plotting. The following commands run offline.
 
-## Reproducing the Manuscript from This Archive
-From the root of this release archive, rebuild all Markdown, Word (`.docx`), BibTeX, and empirical reconciliation audit checks directly from `data/` and `figures/`:
+~~~sh
+python -B code/04_verify_manuscript_and_data.py
+python -B code/04_verify_manuscript_and_data.py --self-test-mutations
+python -B code/03_generate_final_figures.py --data data --out reproduced_figures
+~~~
 
-```bash
-python code/build_nature_water_package.py --output-dir ./rebuilt_manuscript
-```
+The verifier checks both Markdown documents against their numerical records, per-table digests and release text digests in data/reported_values.json, then compares editable Word tables and paragraphs with the Markdown. Text integrity checks detect changes including transcription errors. Separate calculations use the basin parquet to rebuild all 750 phase rows and refit 270 regressions (1,980 coefficient rows). The script also checks confidence intervals, p-values, dam-year aggregation, closure, matched dates, satellite sums, comparator shares and the cost frontier. The optional mutation tests operate in memory. Alternate Markdown files can be supplied with --main and --si.
 
-A successful run verifies all 49 empirical cross-checks against the JSON/CSV benchmark tables, 42/42 citation and DOI parity, native editable Word OMML equations, and exact embedded figure byte integrity.
+Each gauge receives one vote in the primary comparisons. At u = 0.50 and α = 0.30 with flat demand, median modeled GMS is 18.3%. Under seasonal irrigation the timing criterion flags 30/30 cells and the storage criterion flags 20/30. The observed release statistic uses reported total outflow as its denominator. Inflow may derive from storage. In the dam table, GMS_obs_storage_matched uses only consecutive storage transitions. RESOPSUS_ANNUAL_MCM.csv reports annual volumes in million m³ and short counts days. RESOPSUS_PHASE_VALIDATION_GRID.csv compares the earlier PHASE_DIAGRAM_ARIDITY_X_STORAGE.csv grid. The current four-continent grid is CARAVAN_GLOBAL_PHASE_DIAGRAM.csv.
 
-## Upstream Open Data Sources
-Raw daily time series are not redistributed to keep the archive compact; they can be obtained directly from their canonical public deposits:
-- Kratzert, Frederik, Nearing, Grey, Addor, Nans, Erickson, Tyler, Gauch, Martin, Gilon, Oren, Gudmundsson, Lukas, Hassidim, Avinatan, Klotz, Daniel, Nevo, Sella, Shalev, Guy, & Matias, Yossi (2022). *Caravan - A global community dataset for large-sample hydrology* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.7540792 (2,478 admitted catchments across North America, South America, Europe, and Oceania).
-- Steyaert, Jennie, Condon, Laura, Turner, Sean, & Voisin, Nathalie (2021). *ResOpsUS* (Version 2). Zenodo. https://doi.org/10.5281/zenodo.6612040 (205 admitted US dams, 7,246 complete dam-years).
-- Li, Yao (2023). *Global Reservoir Storage (GRS) dataset*. Zenodo. https://doi.org/10.5281/zenodo.7855477 (7,115 qualifying global reservoirs, 1999–2018).
-- Wang, Chenchen (2026). *Hydraulic Control Sections Govern Delivery Identifiability and Sensor Value in Regulated Watersheds* (Version 3.2). Zenodo Preprint. https://doi.org/10.5281/zenodo.24811803 (humid municipal accounting comparator).
+The four summary JSON files preserve historical numerical fields and source hashes. Relative input identifiers describe provenance. Legacy diagnostics in those summaries, including hypothetical ratios, are retained for traceability. The manuscript reports timing, spatial overlap and conditional valuation separately. The plotting script reads archived geometry derived from Natural Earth public-domain layers. Standalone PDF figures are vector originals, with 600 dpi PNG companions for the Word documents.
 
-## Funding Statement
-This research received no specific grant from any funding agency in the public, commercial, or not-for-profit sectors.
+## Rebuild upstream products
 
-## Licensing
-- **Code (`code/`)**: MIT License.
-- **Manuscript, figures, and derived data (`manuscript/`, `figures/`, `data/`, `PREPRINT_COMPLETE_WITH_SI.pdf`)**: Creative Commons Attribution 4.0 International (CC-BY-4.0).
+For the original Caravan ZIP, run `python -B code/00_prepare_caravan.py Caravan.zip` after setting HYDRO_INPUTS. Skip this step if the four-column series already exist. Use a separate output directory. Set HYDRO_INPUTS to a directory containing the four folders below and HYDRO_OUTPUT to the desired destination (default recomputed). The runs use the same archived subset membership, centroid table and comparator summaries. They require external source records and do not download them.
+
+- [Caravan](https://doi.org/10.5281/zenodo.7540792) supplies caravan_attributes/REGION/attributes_FAMILY_REGION.csv (families caravan, hydroatlas, other) and caravan_csv_4col/REGION/GAUGE_ID.csv.gz. Use the daily columns date, streamflow, total_precipitation_sum and potential_evaporation_sum. Retain original gauge IDs and dates. The seven regions are camels, hysets, camelsbr, camelscl, camelsgb, lamah and camelsaus. HYSETS_SELECTION_FRAME.csv records the 636 selected stations out of 4,621. Historical selection probabilities are unavailable.
+- [ResOpsUS v2](https://doi.org/10.5281/zenodo.6612040) supplies resopsus_v2/ResOpsUS/attributes and time_series_all beneath the same ResOpsUS folder.
+- [Global Reservoir Storage](https://doi.org/10.5281/zenodo.7855477) supplies grs/Global_Reservoir_Storage_dataset with 7,245 individual CSV files.
+
+~~~sh
+python -B code/01_run_global_caravan_benchmark.py --workers 3
+python -B code/02_analyze_observed_reservoirs.py
+~~~
+
+The basin water-yield curves use a lumped adaptation. Source definitions are given in the [InVEST 3.17 guide](https://storage.googleapis.com/releases.naturalcapitalproject.org/invest/3.17.0/userguide/en/annual_water_yield.html) and [HydroATLAS catalogue](https://data.hydrosheds.org/file/technical-documentation/BasinATLAS_Catalog_v10.pdf). The dam and catchment samples are distinct. Neither covers all water users. No independent inflow measurement subcohort can be identified from agency codes alone.
+
+## Hangzhou comparator
+
+Wang, C. Finite-Set Delivery Identifiability and Synthetic Sensor Value in a Regulated Municipal Watershed. Preprint at Zenodo, v3.3, https://doi.org/10.5281/zenodo.24811803 (2026)
+
+COMPARATOR_SHA256.json records the five input files. The three Table_423 files correspond to the companion switching, breakeven and priority tables. The PRIMARY60 comparison keeps output fixed. Signed savings cross zero. Formal statutory CC remains NOT_ESTIMABLE pending the 2027-01-31 review. Rebuilding the municipal replay from reanalysis and intake scenarios requires the companion inputs.
+
+## Citation and rights
+
+CITATION.cff describes the MIT-licensed software and gives the preferred paper citation. The preprint deposit uses .zenodo.json. The paper, figures and original derived tables are CC BY 4.0 subject to source rights. See LICENSE. The final manifest covers every repository file except itself.

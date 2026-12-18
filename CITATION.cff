@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this preprint, derived data, figures, or analysis code, please cite it as below."
-title: "Annual Water Accounts Misattribute Engineered Reservoir Carryover to Watershed Ecosystems Across Four Continents"
+title: "Annual Water Balances Mask Daily Supply Deficits and Reservoir Storage Dependence Across Four Continents — Replication software"
 type: software
 authors:
   - family-names: Wang
@@ -8,12 +8,12 @@ authors:
     orcid: "https://orcid.org/0009-0005-4884-3861"
     email: wangchengzhi22@mails.ucas.ac.cn
     affiliation: "Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
-version: "1.1.0"
-date-released: "2026-12-07"
-license: "MIT AND CC-BY-4.0"
+version: "1.2.0"
+date-released: "2026-12-18"
+license: "MIT"
 repository-code: "https://github.com/chengqing198-lang/global-reservoir-water-accounting-replication"
 doi: "10.5281/zenodo.24886554"
-url: "https://doi.org/10.5281/zenodo.24886111"
+url: "https://doi.org/10.5281/zenodo.24886554"
 keywords:
   - water yield
   - reservoir storage
@@ -25,12 +25,12 @@ keywords:
   - Global Reservoir Storage
 preferred-citation:
   type: generic
-  title: "Annual Water Accounts Misattribute Engineered Reservoir Carryover to Watershed Ecosystems Across Four Continents"
+  title: "Annual Water Balances Mask Daily Supply Deficits and Reservoir Storage Dependence Across Four Continents"
   authors:
     - family-names: Wang
       given-names: Chenchen
       orcid: "https://orcid.org/0009-0005-4884-3861"
   year: 2026
-  version: "1.1.0"
+  version: "1.2.0"
   doi: "10.5281/zenodo.24886111"
   url: "https://doi.org/10.5281/zenodo.24886111"

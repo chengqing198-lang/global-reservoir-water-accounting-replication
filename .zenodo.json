@@ -1,9 +1,9 @@
 {
-  "title": "Annual Water Accounts Misattribute Engineered Reservoir Carryover to Watershed Ecosystems Across Four Continents",
+  "title": "Annual Water Balances Mask Daily Supply Deficits and Reservoir Storage Dependence Across Four Continents",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "publication_date": "2026-12-07",
-  "version": "1.1.0",
+  "publication_date": "2026-12-18",
+  "version": "1.2.0",
   "creators": [
     {
       "name": "Wang, Chenchen",
@@ -11,7 +11,7 @@
       "affiliation": "Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
     }
   ],
-  "description": "Preprint v1.1.0, camera-ready pure-vector Times New Roman figures, derived multi-continent benchmark tables, and reproducible code calibrating annual water-yield accounts against same-date daily discharge across 2,478 Caravan catchments (72,985 basin-years), 205 observed US dams (ResOpsUS v2, 7,246 dam-years; 183 metered drawdown cross-checks, Spearman rho = 0.782), 7,115 global satellite reservoirs (GRS), and the Hangzhou municipal accounting comparator.",
+  "description": "Preprint v1.2.0. Annual, monthly and daily supply comparisons across 2,478 gauged catchments, with a paired storage-drawdown cross-check at US dams and an L1 municipal replay. Companion study — Wang, C. Finite-Set Delivery Identifiability and Synthetic Sensor Value in a Regulated Municipal Watershed. Preprint at Zenodo, v3.3, https://doi.org/10.5281/zenodo.24811803 (2026). Replication software — https://doi.org/10.5281/zenodo.24886554.",
   "access_right": "open",
   "license": "cc-by-4.0",
   "keywords": [
@@ -45,6 +45,11 @@
       "identifier": "10.5281/zenodo.24811803",
       "relation": "references",
       "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24886554",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
     }
   ]
 }
