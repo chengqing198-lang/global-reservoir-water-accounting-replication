@@ -1,12 +1,12 @@
 # Supplementary Information
 
-Annual Water Accounts Misattribute Engineered Reservoir Carryover to Watershed Ecosystems Across Four Continents
+Annual Water Balances Mask Daily Supply Deficits and Reservoir Storage Dependence Across Four Continents
 
 Chenchen Wang
 
 ## Supplementary Note S1. Gauge selection and duplicate screening
 
-We aligned each hydrograph to a common calendar and admitted complete years separately for each gauge. An absent date invalidates its year for scoring, whereas a neighboring complete year still contributes all of its observations. In HYSETS, 636 of 4,621 available stations passed geographically and climatically stratified pre-screening before complete-year filtering. Cross-network duplicate checks between CAMELS-US and HYSETS tested normalized station codes and flagged near-coincident outlet coordinates whose drainage areas differed by less than 5% of the larger basin, retaining legitimately nested gauges while confirming zero duplicate records (Table S1). The global benchmark weights every admitted gauge equally.
+An absent date excludes its calendar year from scoring. The available HYSETS subset includes 636 of 4,621 stations (13.76%) before filtering and 413 thereafter. The archived frame identifies selected and omitted gauges. Selection probabilities are unknown. Normalized station codes and the proximity–area test found no duplicate CAMELS-US/HYSETS pairs. Neither test removes upstream–downstream dependence.
 
 **Supplementary Table S1. Gauge inventory and complete-year screening.**
 
@@ -22,6 +22,17 @@ We aligned each hydrograph to a common calendar and admitted complete years sepa
 | All regions | 2845 | 2478 | 367 |
 
 The admitted sample contributes 72,985 years and 26,657,218 scored days. All exclusions had fewer than eight complete years.
+
+**Supplementary Table S1b. Spatial weights at flat u = 0.50 and α = 0.30.**
+
+| Weight | Median GMS (%) | GMS ≥ 30% (%) |
+| --- | --- | --- |
+| Gauge | 18.26 | 25.46 |
+| Continent | 21.71 | 33.88 |
+| 2° block | 27.32 | 46.38 |
+| Area | 18.17 | 26.83 |
+
+Equal-gauge results use the ordinary sample median. For a continent or occupied 2° block, each gauge receives the reciprocal of its group size. Area weights use reported drainage area and can count shared land more than once. Weighted medians take the first value reaching half of total weight. Neither weighting scheme defines a population of ungauged rivers.
 
 ## Supplementary Note S2. Annual yield and demand calendars
 
@@ -71,11 +82,11 @@ Local monthly potential evapotranspiration fixes the seasonal shape of the urban
 
 > d<sub>t</sub> = (uQ̄ w<sub>m(t)</sub>)/(∑<sub>j</sub> n<sub>j</sub> w<sub>j</sub>)
 
-Each cell in Table S3 evaluates a distinct capacity ratio on the identical cohort of gauges within its aridity class. At zero capacity, reservoir delivery gain equals zero by construction, so timing error between annual and direct daily coverage alone assigns zero-capacity irrigation cells to Zone III prior to rounding display medians.
+The same gauges enter every capacity column for an aridity band. E_time is annual coverage minus direct daily coverage, so capacity cannot alter it. GMS is the fraction gained with storage and equals zero at zero capacity. We assign zones before rounding.
 
 **Supplementary Table S3. Global climate–capacity cells by demand calendar.**
 
-Each entry gives median GMS (%), median timing gap (pp) and zone, in that order.
+Each entry gives median GMS (%), median E_time (percentage points) and zone. Under irrigation E_time meets the 30% threshold in 30/30 cells and GMS in 20/30. Ten qualify through timing alone, including all five zero-capacity cells.
 
 Flat, u = 0.25
 
@@ -127,19 +138,36 @@ Seasonal irrigation
 | 1.15–1.65 | 351 | 0.0 / 33.7 / III | 16.7 / 33.7 / III | 31.1 / 33.7 / III | 36.5 / 33.7 / III | 37.7 / 33.7 / III | 37.7 / 33.7 / III |
 | ≥1.65 | 239 | 0.0 / 32.0 / III | 17.7 / 32.0 / III | 33.3 / 32.0 / III | 39.0 / 32.0 / III | 42.3 / 32.0 / III | 47.5 / 32.0 / III |
 
+**Supplementary Table S3b. Counts out of 30 pooled cells at alternative thresholds, u = 0.50.**
+
+| Calendar | Cutoff (%) | Timing | GMS | Timing only | Either |
+| --- | --- | --- | --- | --- | --- |
+| Flat | 10 | 30 | 25 | 5 | 30 |
+| Flat | 20 | 12 | 8 | 4 | 12 |
+| Flat | 25 | 6 | 8 | 2 | 10 |
+| Flat | 30 | 0 | 4 | 0 | 4 |
+| Flat | 35 | 0 | 3 | 0 | 3 |
+| Irrigation | 10 | 30 | 25 | 5 | 30 |
+| Irrigation | 20 | 30 | 20 | 10 | 30 |
+| Irrigation | 25 | 30 | 20 | 10 | 30 |
+| Irrigation | 30 | 30 | 20 | 10 | 30 |
+| Irrigation | 35 | 6 | 12 | 2 | 14 |
+
+Timing and GMS columns count all exceedances including equality. Either counts their union. At the 30% cutoff the South American 0.85–1.15 band (207 gauges, α = 0.30) is in Zone I under irrigation (E_time 8.44%, GMS 8.92%). Each pooled cell combines gauges across continents before computing medians.
+
 ## Supplementary Note S3. Dam water balances and satellite interpolation
 
-Paired daily inflow and release volumes refer to identical calendar dates, with direct matching taking the smaller daily volume and summed positive release excess forming the complementary share of total release. Because water agencies sometimes back-calculate inflow from observed water levels or storage changes, agreement between flux-derived release excess and metered drawdown can partly reflect shared observation inputs alongside evaporation, unrecorded diversions and rating-curve discrepancies.
+For the paired storage-drawdown cross-check we use consecutive storage observations bracketing a paired flow date. When an agency estimates inflow as I = O + ΔS + L, release excess reduces to max(0, −ΔS − L), with L denoting net losses. If losses vanish, both numerators coincide on matched dates. After trimming whitespace, 151 of 183 inflow and storage agency labels agree. The labels cannot establish which inflows were measured independently.
 
 > GMS<sub>obs</sub> = (∑ max(0, O<sub>t</sub> − I<sub>t</sub>))/(∑O<sub>t</sub>)
 
 Full-record continuous balances integrated paired fluxes from the initial valid inventory date through the final valid inventory date, disqualifying any series with an intervening missing date. Only twelve dams maintained continuous flow coverage with a finite ratio to endpoint storage change, and small endpoint differences made that ratio sensitive to minor cumulative errors. Consecutive-day drawdown therefore sums declines exclusively within uninterrupted daily runs without bridging missing dates, retaining all thirteen ratios above 100% in rank tests.
 
-The observed climate overlay pairs dams with nearest Caravan aridity normals within 75 km and finite active-storage ratios across twenty cells counting individual dam zones, noting that the nearest catchment indexes regional climate rather than exact reservoir drainage boundaries. In the satellite audit, removing any calendar year with a missing or interpolated month distinguishes qualifying series from complete-year contributors in Table S4.
+Each climate match uses a nearby catchment as a proxy for the reservoir climate. The observed table has five aridity classes and four active-storage bins. For GRS the strict screen removes interpolated months before counting qualifying years.
 
 **Supplementary Table S4. Observed operations, climate matching and satellite coverage.**
 
-US flow cohorts. Coverage and GMS are dam medians in percent.
+US flow cohorts. Coverage and GMS are dam medians in percent. Annual values weight positive-release years equally.
 
 | Cohort | Dams | Years | GMS | Annual | Month | Daily |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -173,20 +201,53 @@ Climate-matched dams by observed active storage.
 | ≥1.65 | 0.30–0.60 | 11 | 2 | 4 | 5 | 30.0 |
 | ≥1.65 | ≥0.60 | 21 | 0 | 11 | 10 | 29.2 |
 
-Satellite inventory ranges. Swing is the sum of reservoir medians in km³/yr.
+Satellite series report km³ of median annual storage amplitude summed over contributing reservoirs.
 
 | Product | Eligible | With range | Years | Swing | Swing/max % |
 | --- | --- | --- | --- | --- | --- |
 | Published | 7,115 | 7,115 | 138,924 | 1,096.2 | 32.8 |
 | Non-interpolated | 7,030 | 1,635 | 7,108 | 526.4 | 38.6 |
 
+**Supplementary Table S4b. Flow closure, date matching and extreme imbalances.**
+
+| Cohort | Dams / pairs | GMS % | Pooled % | D_obs % | ρ | r |
+| --- | --- | --- | --- | --- | --- | --- |
+| Full flows | 205 / 183 | 33.73 | 19.59 | 32.34 | 0.782 | 0.151 |
+| Exclude 1916 | 204 / 182 | 33.69 | 18.65 | 32.47 | 0.810 | 0.162 |
+| Closure | 177 / 156 | 32.55 | 18.53 | 30.62 | 0.942 | 0.929 |
+| Common dates | 183 / 183 | 30.69 | — | 32.34 | 0.783 | 0.150 |
+| Common + closure | 156 / 156 | 29.39 | — | 30.62 | 0.938 | 0.921 |
+
+GMS and D_obs columns report dam medians. Correlations use only paired dams. Pooled shares divide summed positive daily excess by summed release on full flow records. Common dates use GMS_obs_storage_matched and D_obs on storage transitions. The closure sensitivity uses 0.8 ≤ O/I ≤ 1.2 on full flows. The other 32 agency pairs cannot be presumed independent.
+
+| Dam | DAM_ID | Diagnostic | Value |
+| --- | --- | --- | --- |
+| Jim Woodruff Dam | 1916 | O/I | 479.02× |
+| Sam Rayburn | 1275 | Drawdown / release | 2,499.11% |
+| O.C. Fisher | 1258 | Drawdown / release | 917.50% |
+| Elwood Dam | 931 | Drawdown / release | 317.59% |
+
+Jim Woodruff contributed 5.88% of pooled release excess. The source files cannot resolve inconsistent control boundaries, timing, unrecorded losses or diversion volumes at individual sites. A decline larger than outlet release is possible when water also leaves by other routes. Retaining all pairs exposes the sensitivity of Pearson correlation to extreme ratios.
+
+Equal-year annual coverage averages min(I_y,O_y)/O_y across positive-release years at each dam. The median was 98.65% (98.7% rounded). Of 7,246 admitted dam-years, 60 had zero release. Weighting by release gives Σ min(I_y,O_y)/Σ O_y, with a dam median of 98.61% and a pooled value of 95.40%. Monthly and daily coverage use the analogous volume weights.
+
+**Supplementary Table S4c. Predicted rows and observed columns at flat u = 0.50.**
+
+| Grid zone | Observed I | Observed II | Observed III |
+| --- | --- | --- | --- |
+| I | 0 | 0 | 0 |
+| II | 18 | 51 | 63 |
+| III | 2 | 19 | 28 |
+
+The four-continent grid gives 79/181 correct (43.65%) and macro-average recall of 34.54%. Always predicting III yields 91/181 (50.28%). The earlier PHASE_DIAGRAM_ARIDITY_X_STORAGE table gives 67/181 (37.02%), with ρ = 0.3594 and p = 0.1307 across 19 occupied cells. The median O/I was 0.968 and only six dams fell within 0.4–0.6. For all 205 dams E_time,obs = F_annual,obs − 1 + GMS_obs ≤ GMS_obs. Thus 161/181 outside Zone I means exactly 161 matched dams with GMS_obs ≥ 10%.
+
 ## Supplementary Note S4. Spatially clustered estimates
 
-Table S5 compiles the complete regression grid across climate-adjusted, fully adjusted, continental and aridity-stratified specifications for GMS and timing error across all three equal-volume demand regimes. All predictors are standardized to within-sample unit standard deviation, continent contrasts reference the alphabetically first represented continent, and every cell reports coefficient, 2° × 2° block-clustered standard error, nominal 95% confidence interval and two-sided p-value. An em dash marks unsupported inference on Oceania's regulation slope, which is identified by a single regulated basin, while invariant snow and permafrost drop from the Oceanian model.
+Continuous predictors use population standard deviations within each fit. Continent dummies are unstandardized with the first represented continent alphabetically as reference. Snow fraction is the Caravan attribute frac_snow. Area enters as log(1 + area). The clustered fit retains every eligible gauge. The HC3 sensitivity drops the unit-leverage observation in adjusted Oceania fits. The field singleton_dependent_term marks both the centered intercept and regulation slope there. The table suppresses inference for both terms. Invariant snow and permafrost are absent from that design.
 
 **Supplementary Table S5. Coefficients across demand regimes and storage capacities.**
 
-Entries give estimate (SE) [95% confidence interval], p. The three R² values follow column order. All demand regimes use u = 0.50.
+Entries give estimate (SE) [95% confidence interval], p. The three R² values follow column order. All demand regimes use u = 0.50. Standard errors and nominal two-sided tests use 2° spatial blocks. No correction for multiple comparisons was applied.
 
 Global · Climate-adjusted · Timing gap. N = 2,478, blocks = 428, R² = 0.003 / 0.003 / 0.051.
 
@@ -251,11 +312,11 @@ Global · Fully adjusted · Timing gap. N = 2,478, blocks = 428, R² = 0.386 / 0
 | Rainfall seasonality | 0.230 (0.751) [−1.247, 1.707], 0.76 | 0.372 (0.787) [−1.175, 1.918], 0.637 | 0.181 (1.085) [−1.952, 2.314], 0.868 |
 | Forest cover | −1.915 (0.602) [−3.099, −0.731], 0.00158 | −2.098 (0.698) [−3.470, −0.727], 0.00279 | −1.514 (1.074) [−3.625, 0.596], 0.159 |
 | Snow fraction | −2.021 (0.584) [−3.168, −0.874], 0.000588 | −3.252 (0.645) [−4.519, −1.985], 6.71e-07 | −3.888 (0.936) [−5.728, −2.049], 3.93e-05 |
-| Log area | −0.318 (0.284) [−0.877, 0.241], 0.265 | −0.646 (0.292) [−1.219, −0.073], 0.0273 | −1.348 (0.353) [−2.042, −0.653], 0.000156 |
+| log(1 + area) | −0.318 (0.284) [−0.877, 0.241], 0.265 | −0.646 (0.292) [−1.219, −0.073], 0.0273 | −1.348 (0.353) [−2.042, −0.653], 0.000156 |
 | Slope | −0.856 (0.623) [−2.081, 0.369], 0.17 | −1.638 (0.642) [−2.900, −0.376], 0.0111 | −3.894 (1.115) [−6.086, −1.703], 0.000528 |
 | Soil water | −2.730 (0.741) [−4.185, −1.274], 0.000257 | −2.188 (0.758) [−3.678, −0.698], 0.00409 | −0.759 (1.097) [−2.915, 1.396], 0.489 |
 | Permafrost | 2.260 (0.260) [1.750, 2.770], 7.09e-17 | 1.042 (0.247) [0.556, 1.528], 3.03e-05 | −1.700 (0.370) [−2.426, −0.973], 5.7e-06 |
-| Log regulation | −0.190 (0.278) [−0.737, 0.357], 0.495 | −0.029 (0.283) [−0.585, 0.528], 0.919 | 0.231 (0.321) [−0.400, 0.863], 0.472 |
+| log(1 + DOR index) | −0.190 (0.278) [−0.737, 0.357], 0.495 | −0.029 (0.283) [−0.585, 0.528], 0.919 | 0.231 (0.321) [−0.400, 0.863], 0.472 |
 | North America contrast | 14.358 (1.624) [11.166, 17.551], 2.53e-17 | 13.736 (1.696) [10.402, 17.070], 5.95e-15 | 8.935 (2.433) [4.154, 13.716], 0.00027 |
 | Oceania contrast | 17.944 (2.316) [13.392, 22.497], 6.93e-14 | 16.389 (2.178) [12.108, 20.670], 3.15e-13 | 7.728 (2.435) [2.942, 12.514], 0.00161 |
 | South America contrast | −2.377 (1.754) [−5.824, 1.070], 0.176 | −4.360 (1.965) [−8.223, −0.497], 0.027 | −14.131 (3.048) [−20.123, −8.140], 4.73e-06 |
@@ -269,11 +330,11 @@ Global · Fully adjusted · GMS at α = 0.05. N = 2,478, blocks = 428, R² = 0.3
 | Rainfall seasonality | −1.172 (0.525) [−2.203, −0.141], 0.026 | −1.182 (0.502) [−2.169, −0.196], 0.0189 | −1.088 (0.489) [−2.049, −0.127], 0.0266 |
 | Forest cover | −2.157 (0.426) [−2.994, −1.320], 6.11e-07 | −2.088 (0.417) [−2.909, −1.268], 8.23e-07 | −1.243 (0.423) [−2.074, −0.411], 0.00348 |
 | Snow fraction | −1.813 (0.422) [−2.643, −0.984], 2.16e-05 | −2.166 (0.405) [−2.962, −1.370], 1.46e-07 | −2.381 (0.389) [−3.145, −1.617], 2.02e-09 |
-| Log area | −0.101 (0.202) [−0.497, 0.295], 0.616 | −0.163 (0.195) [−0.546, 0.220], 0.404 | −0.372 (0.179) [−0.725, −0.019], 0.0388 |
+| log(1 + area) | −0.101 (0.202) [−0.497, 0.295], 0.616 | −0.163 (0.195) [−0.546, 0.220], 0.404 | −0.372 (0.179) [−0.725, −0.019], 0.0388 |
 | Slope | 0.011 (0.434) [−0.843, 0.865], 0.979 | −0.534 (0.381) [−1.283, 0.215], 0.162 | −1.437 (0.364) [−2.153, −0.721], 9.27e-05 |
 | Soil water | −2.476 (0.614) [−3.683, −1.269], 6.54e-05 | −2.595 (0.586) [−3.747, −1.443], 1.22e-05 | −2.701 (0.568) [−3.818, −1.584], 2.73e-06 |
 | Permafrost | 0.215 (0.140) [−0.061, 0.491], 0.127 | 0.069 (0.135) [−0.197, 0.334], 0.612 | −0.541 (0.159) [−0.854, −0.229], 0.000715 |
-| Log regulation | 0.102 (0.237) [−0.365, 0.568], 0.668 | 0.143 (0.226) [−0.302, 0.588], 0.527 | 0.085 (0.207) [−0.322, 0.491], 0.682 |
+| log(1 + DOR index) | 0.102 (0.237) [−0.365, 0.568], 0.668 | 0.143 (0.226) [−0.302, 0.588], 0.527 | 0.085 (0.207) [−0.322, 0.491], 0.682 |
 | North America contrast | 9.168 (1.201) [6.807, 11.528], 1.51e-13 | 8.377 (1.108) [6.199, 10.554], 2.46e-13 | 5.115 (1.024) [3.103, 7.126], 8.51e-07 |
 | Oceania contrast | 11.992 (2.263) [7.545, 16.440], 1.86e-07 | 11.239 (2.125) [7.062, 15.417], 1.98e-07 | 7.698 (1.850) [4.062, 11.334], 3.82e-05 |
 | South America contrast | −1.983 (1.301) [−4.540, 0.574], 0.128 | −2.649 (1.244) [−5.093, −0.205], 0.0337 | −6.271 (1.210) [−8.651, −3.892], 3.41e-07 |
@@ -287,11 +348,11 @@ Global · Fully adjusted · GMS at α = 0.15. N = 2,478, blocks = 428, R² = 0.4
 | Rainfall seasonality | −0.635 (0.725) [−2.059, 0.790], 0.382 | −0.572 (0.728) [−2.003, 0.860], 0.433 | −0.811 (0.809) [−2.401, 0.780], 0.317 |
 | Forest cover | −2.256 (0.578) [−3.393, −1.119], 0.000111 | −2.395 (0.636) [−3.645, −1.146], 0.000187 | −1.268 (0.754) [−2.750, 0.215], 0.0937 |
 | Snow fraction | −2.338 (0.572) [−3.462, −1.214], 5.2e-05 | −3.302 (0.594) [−4.470, −2.134], 4.86e-08 | −3.428 (0.650) [−4.706, −2.150], 2.14e-07 |
-| Log area | −0.194 (0.274) [−0.732, 0.344], 0.479 | −0.453 (0.273) [−0.991, 0.085], 0.0984 | −0.818 (0.271) [−1.352, −0.285], 0.00273 |
+| log(1 + area) | −0.194 (0.274) [−0.732, 0.344], 0.479 | −0.453 (0.273) [−0.991, 0.085], 0.0984 | −0.818 (0.271) [−1.352, −0.285], 0.00273 |
 | Slope | −0.227 (0.620) [−1.444, 0.991], 0.715 | −1.092 (0.586) [−2.244, 0.061], 0.0633 | −3.008 (0.775) [−4.532, −1.485], 0.000121 |
 | Soil water | −4.463 (0.769) [−5.974, −2.952], 1.26e-08 | −4.093 (0.758) [−5.583, −2.604], 1.1e-07 | −3.731 (0.842) [−5.386, −2.076], 1.19e-05 |
 | Permafrost | 1.460 (0.250) [0.968, 1.951], 1.04e-08 | 0.685 (0.215) [0.264, 1.107], 0.0015 | −1.329 (0.307) [−1.931, −0.726], 1.82e-05 |
-| Log regulation | −0.038 (0.285) [−0.598, 0.523], 0.895 | 0.133 (0.281) [−0.419, 0.685], 0.637 | 0.267 (0.251) [−0.227, 0.761], 0.289 |
+| log(1 + DOR index) | −0.038 (0.285) [−0.598, 0.523], 0.895 | 0.133 (0.281) [−0.419, 0.685], 0.637 | 0.267 (0.251) [−0.227, 0.761], 0.289 |
 | North America contrast | 13.606 (1.589) [10.483, 16.729], 2.01e-16 | 12.724 (1.559) [9.660, 15.788], 3.74e-15 | 7.128 (1.643) [3.899, 10.358], 1.8e-05 |
 | Oceania contrast | 19.459 (2.609) [14.331, 24.587], 4.94e-13 | 17.851 (2.412) [13.110, 22.591], 7.22e-13 | 10.474 (1.948) [6.644, 14.303], 1.26e-07 |
 | South America contrast | −3.126 (1.777) [−6.619, 0.366], 0.0792 | −4.927 (1.864) [−8.592, −1.263], 0.00852 | −12.393 (2.221) [−16.758, −8.028], 4.27e-08 |
@@ -305,11 +366,11 @@ Global · Fully adjusted · GMS at α = 0.30. N = 2,478, blocks = 428, R² = 0.4
 | Rainfall seasonality | −0.282 (0.835) [−1.923, 1.358], 0.735 | −0.138 (0.851) [−1.810, 1.534], 0.871 | −0.390 (1.073) [−2.499, 1.720], 0.717 |
 | Forest cover | −2.165 (0.637) [−3.417, −0.913], 0.000737 | −2.342 (0.709) [−3.737, −0.948], 0.00104 | −1.764 (1.029) [−3.788, 0.259], 0.0873 |
 | Snow fraction | −2.615 (0.641) [−3.874, −1.355], 5.39e-05 | −3.846 (0.681) [−5.184, −2.509], 2.91e-08 | −4.428 (0.900) [−6.198, −2.658], 1.25e-06 |
-| Log area | −0.192 (0.307) [−0.796, 0.413], 0.533 | −0.523 (0.312) [−1.136, 0.089], 0.094 | −1.192 (0.354) [−1.889, −0.495], 0.000839 |
+| log(1 + area) | −0.192 (0.307) [−0.796, 0.413], 0.533 | −0.523 (0.312) [−1.136, 0.089], 0.094 | −1.192 (0.354) [−1.889, −0.495], 0.000839 |
 | Slope | −0.540 (0.696) [−1.907, 0.827], 0.438 | −1.337 (0.670) [−2.654, −0.021], 0.0465 | −3.536 (1.039) [−5.578, −1.495], 0.000726 |
 | Soil water | −6.071 (0.863) [−7.767, −4.375], 7.99e-12 | −5.540 (0.856) [−7.222, −3.859], 2.6e-10 | −4.255 (1.089) [−6.394, −2.115], 0.000108 |
 | Permafrost | 2.107 (0.272) [1.571, 2.642], 7.48e-14 | 0.949 (0.259) [0.441, 1.458], 0.000275 | −1.767 (0.366) [−2.485, −1.049], 1.87e-06 |
-| Log regulation | −0.077 (0.308) [−0.683, 0.530], 0.803 | 0.082 (0.306) [−0.521, 0.684], 0.79 | 0.363 (0.315) [−0.256, 0.983], 0.25 |
+| log(1 + DOR index) | −0.077 (0.308) [−0.683, 0.530], 0.803 | 0.082 (0.306) [−0.521, 0.684], 0.79 | 0.363 (0.315) [−0.256, 0.983], 0.25 |
 | North America contrast | 14.610 (1.784) [11.104, 18.116], 3.04e-15 | 13.990 (1.771) [10.509, 17.472], 2.43e-14 | 9.073 (2.283) [4.585, 13.561], 8.32e-05 |
 | Oceania contrast | 23.024 (2.935) [17.255, 28.794], 3.54e-14 | 21.464 (2.694) [16.170, 26.758], 1.47e-14 | 12.995 (2.353) [8.370, 17.620], 5.82e-08 |
 | South America contrast | −4.178 (2.000) [−8.110, −0.246], 0.0373 | −6.171 (2.107) [−10.313, −2.030], 0.00358 | −15.913 (2.939) [−21.689, −10.136], 1.03e-07 |
@@ -323,11 +384,11 @@ Global · Fully adjusted · GMS at α = 0.50. N = 2,478, blocks = 428, R² = 0.4
 | Rainfall seasonality | −0.278 (0.865) [−1.978, 1.423], 0.748 | −0.140 (0.877) [−1.864, 1.584], 0.874 | −0.347 (1.107) [−2.524, 1.830], 0.754 |
 | Forest cover | −2.225 (0.655) [−3.512, −0.938], 0.000743 | −2.408 (0.723) [−3.829, −0.988], 0.000936 | −1.850 (1.052) [−3.917, 0.217], 0.0792 |
 | Snow fraction | −2.794 (0.660) [−4.091, −1.497], 2.82e-05 | −4.028 (0.697) [−5.399, −2.657], 1.47e-08 | −4.675 (0.929) [−6.500, −2.850], 7.09e-07 |
-| Log area | −0.177 (0.317) [−0.800, 0.445], 0.576 | −0.509 (0.321) [−1.139, 0.121], 0.113 | −1.215 (0.367) [−1.937, −0.494], 0.00102 |
+| log(1 + area) | −0.177 (0.317) [−0.800, 0.445], 0.576 | −0.509 (0.321) [−1.139, 0.121], 0.113 | −1.215 (0.367) [−1.937, −0.494], 0.00102 |
 | Slope | −0.487 (0.717) [−1.896, 0.921], 0.497 | −1.264 (0.685) [−2.611, 0.083], 0.0658 | −3.496 (1.053) [−5.565, −1.426], 0.000976 |
 | Soil water | −6.943 (0.891) [−8.694, −5.192], 4.96e-14 | −6.417 (0.886) [−8.159, −4.675], 2.1e-12 | −5.090 (1.130) [−7.311, −2.870], 8.56e-06 |
 | Permafrost | 2.161 (0.282) [1.607, 2.714], 1.14e-13 | 0.948 (0.267) [0.422, 1.473], 0.000434 | −1.799 (0.369) [−2.523, −1.074], 1.52e-06 |
-| Log regulation | −0.065 (0.318) [−0.691, 0.561], 0.838 | 0.094 (0.315) [−0.527, 0.714], 0.767 | 0.358 (0.322) [−0.274, 0.990], 0.267 |
+| log(1 + DOR index) | −0.065 (0.318) [−0.691, 0.561], 0.838 | 0.094 (0.315) [−0.527, 0.714], 0.767 | 0.358 (0.322) [−0.274, 0.990], 0.267 |
 | North America contrast | 14.787 (1.850) [11.150, 18.424], 1.25e-14 | 14.163 (1.816) [10.593, 17.734], 4.88e-14 | 9.369 (2.322) [4.804, 13.934], 6.49e-05 |
 | Oceania contrast | 24.320 (3.027) [18.371, 30.270], 9.25e-15 | 22.791 (2.774) [17.339, 28.244], 2.53e-15 | 14.338 (2.415) [9.592, 19.084], 5.99e-09 |
 | South America contrast | −4.745 (2.083) [−8.838, −0.652], 0.0232 | −6.732 (2.168) [−10.994, −2.470], 0.00203 | −16.574 (3.000) [−22.470, −10.678], 5.73e-08 |
@@ -341,11 +402,11 @@ Global · Fully adjusted · GMS at α = 1.00. N = 2,478, blocks = 428, R² = 0.4
 | Rainfall seasonality | −0.294 (0.892) [−2.047, 1.458], 0.742 | −0.158 (0.899) [−1.926, 1.610], 0.86 | −0.367 (1.117) [−2.562, 1.828], 0.743 |
 | Forest cover | −2.327 (0.669) [−3.642, −1.012], 0.000555 | −2.511 (0.732) [−3.950, −1.072], 0.000661 | −1.938 (1.052) [−4.006, 0.129], 0.0661 |
 | Snow fraction | −2.924 (0.678) [−4.257, −1.591], 2.01e-05 | −4.159 (0.710) [−5.556, −2.763], 9.54e-09 | −4.803 (0.929) [−6.629, −2.976], 3.65e-07 |
-| Log area | −0.159 (0.325) [−0.797, 0.480], 0.626 | −0.490 (0.329) [−1.136, 0.156], 0.136 | −1.198 (0.374) [−1.932, −0.464], 0.00144 |
+| log(1 + area) | −0.159 (0.325) [−0.797, 0.480], 0.626 | −0.490 (0.329) [−1.136, 0.156], 0.136 | −1.198 (0.374) [−1.932, −0.464], 0.00144 |
 | Slope | −0.376 (0.737) [−1.825, 1.073], 0.61 | −1.154 (0.701) [−2.533, 0.224], 0.1 | −3.401 (1.054) [−5.472, −1.330], 0.00134 |
 | Soil water | −7.769 (0.917) [−9.571, −5.967], 3.9e-16 | −7.238 (0.918) [−9.043, −5.433], 2.73e-14 | −5.870 (1.160) [−8.150, −3.591], 6.19e-07 |
 | Permafrost | 2.134 (0.288) [1.569, 2.700], 6.24e-13 | 0.918 (0.274) [0.379, 1.456], 0.000876 | −1.824 (0.371) [−2.554, −1.094], 1.3e-06 |
-| Log regulation | −0.032 (0.331) [−0.683, 0.619], 0.924 | 0.128 (0.327) [−0.514, 0.770], 0.696 | 0.391 (0.326) [−0.250, 1.031], 0.231 |
+| log(1 + DOR index) | −0.032 (0.331) [−0.683, 0.619], 0.924 | 0.128 (0.327) [−0.514, 0.770], 0.696 | 0.391 (0.326) [−0.250, 1.031], 0.231 |
 | North America contrast | 14.883 (1.903) [11.143, 18.623], 4.13e-14 | 14.259 (1.852) [10.620, 17.899], 9.48e-14 | 9.452 (2.315) [4.903, 14.002], 5.3e-05 |
 | Oceania contrast | 25.434 (3.177) [19.191, 31.678], 1.13e-14 | 23.919 (2.905) [18.210, 29.628], 2.21e-15 | 15.435 (2.440) [10.639, 20.231], 6.38e-10 |
 | South America contrast | −5.292 (2.160) [−9.537, −1.047], 0.0147 | −7.275 (2.224) [−11.647, −2.903], 0.00116 | −17.074 (3.007) [−22.984, −11.163], 2.53e-08 |
@@ -413,11 +474,11 @@ North America · Fully adjusted · Timing gap. N = 895, blocks = 272, R² = 0.19
 | Rainfall seasonality | 0.919 (1.001) [−1.051, 2.890], 0.359 | 1.517 (1.039) [−0.529, 3.563], 0.145 | 2.723 (1.191) [0.379, 5.067], 0.023 |
 | Forest cover | −2.326 (0.808) [−3.917, −0.735], 0.00431 | −1.809 (0.810) [−3.405, −0.214], 0.0264 | 0.191 (0.961) [−1.701, 2.082], 0.843 |
 | Snow fraction | −1.877 (0.951) [−3.749, −0.005], 0.0494 | −3.320 (1.000) [−5.288, −1.351], 0.00102 | −3.395 (1.159) [−5.678, −1.113], 0.00369 |
-| Log area | −0.823 (0.495) [−1.798, 0.153], 0.0981 | −1.390 (0.485) [−2.345, −0.435], 0.0045 | −2.350 (0.503) [−3.340, −1.360], 4.69e-06 |
+| log(1 + area) | −0.823 (0.495) [−1.798, 0.153], 0.0981 | −1.390 (0.485) [−2.345, −0.435], 0.0045 | −2.350 (0.503) [−3.340, −1.360], 4.69e-06 |
 | Slope | −1.834 (0.858) [−3.523, −0.145], 0.0335 | −2.409 (0.886) [−4.154, −0.664], 0.00701 | −4.252 (1.117) [−6.451, −2.054], 0.000173 |
 | Soil water | −4.245 (2.290) [−8.752, 0.263], 0.0648 | −2.788 (2.276) [−7.268, 1.693], 0.222 | 1.453 (2.237) [−2.951, 5.857], 0.517 |
 | Permafrost | 2.899 (0.375) [2.161, 3.637], 2.09e-13 | 1.233 (0.382) [0.482, 1.985], 0.00138 | −2.325 (0.500) [−3.309, −1.341], 5.19e-06 |
-| Log regulation | −0.641 (0.542) [−1.707, 0.425], 0.238 | −0.617 (0.545) [−1.690, 0.456], 0.259 | −0.636 (0.533) [−1.685, 0.414], 0.234 |
+| log(1 + DOR index) | −0.641 (0.542) [−1.707, 0.425], 0.238 | −0.617 (0.545) [−1.690, 0.456], 0.259 | −0.636 (0.533) [−1.685, 0.414], 0.234 |
 
 North America · Fully adjusted · GMS at α = 0.05. N = 895, blocks = 272, R² = 0.268 / 0.292 / 0.340.
 
@@ -428,11 +489,11 @@ North America · Fully adjusted · GMS at α = 0.05. N = 895, blocks = 272, R² 
 | Rainfall seasonality | 0.316 (0.743) [−1.146, 1.778], 0.671 | 0.409 (0.730) [−1.029, 1.846], 0.576 | 0.717 (0.693) [−0.647, 2.081], 0.302 |
 | Forest cover | −2.811 (0.629) [−4.049, −1.572], 1.16e-05 | −2.733 (0.600) [−3.915, −1.551], 8.03e-06 | −2.171 (0.556) [−3.265, −1.077], 0.000118 |
 | Snow fraction | −2.073 (0.605) [−3.264, −0.881], 0.000712 | −2.493 (0.587) [−3.648, −1.337], 2.97e-05 | −2.946 (0.555) [−4.038, −1.853], 2.29e-07 |
-| Log area | −0.371 (0.333) [−1.026, 0.285], 0.266 | −0.458 (0.319) [−1.086, 0.170], 0.153 | −0.795 (0.290) [−1.365, −0.224], 0.0065 |
+| log(1 + area) | −0.371 (0.333) [−1.026, 0.285], 0.266 | −0.458 (0.319) [−1.086, 0.170], 0.153 | −0.795 (0.290) [−1.365, −0.224], 0.0065 |
 | Slope | −1.135 (0.553) [−2.223, −0.047], 0.041 | −1.264 (0.531) [−2.310, −0.217], 0.0181 | −1.838 (0.527) [−2.875, −0.801], 0.000563 |
 | Soil water | −0.041 (2.288) [−4.546, 4.465], 0.986 | 0.265 (2.225) [−4.115, 4.644], 0.905 | 0.927 (2.017) [−3.045, 4.898], 0.646 |
 | Permafrost | −0.116 (0.235) [−0.578, 0.346], 0.621 | −0.371 (0.226) [−0.816, 0.073], 0.101 | −0.992 (0.248) [−1.480, −0.504], 8.09e-05 |
-| Log regulation | −0.045 (0.479) [−0.988, 0.897], 0.925 | 0.002 (0.474) [−0.931, 0.935], 0.997 | −0.031 (0.460) [−0.936, 0.875], 0.946 |
+| log(1 + DOR index) | −0.045 (0.479) [−0.988, 0.897], 0.925 | 0.002 (0.474) [−0.931, 0.935], 0.997 | −0.031 (0.460) [−0.936, 0.875], 0.946 |
 
 North America · Fully adjusted · GMS at α = 0.15. N = 895, blocks = 272, R² = 0.262 / 0.265 / 0.309.
 
@@ -443,11 +504,11 @@ North America · Fully adjusted · GMS at α = 0.15. N = 895, blocks = 272, R² 
 | Rainfall seasonality | 0.956 (0.954) [−0.922, 2.834], 0.317 | 1.443 (0.971) [−0.468, 3.354], 0.138 | 2.289 (0.942) [0.436, 4.143], 0.0157 |
 | Forest cover | −2.788 (0.788) [−4.339, −1.238], 0.000471 | −2.295 (0.762) [−3.795, −0.795], 0.00284 | −0.919 (0.735) [−2.366, 0.529], 0.213 |
 | Snow fraction | −2.398 (0.869) [−4.110, −0.687], 0.00619 | −3.376 (0.881) [−5.109, −1.642], 0.000157 | −3.299 (0.812) [−4.897, −1.701], 6.34e-05 |
-| Log area | −0.545 (0.457) [−1.444, 0.354], 0.234 | −1.012 (0.442) [−1.882, −0.141], 0.0229 | −1.558 (0.391) [−2.328, −0.788], 8.76e-05 |
+| log(1 + area) | −0.545 (0.457) [−1.444, 0.354], 0.234 | −1.012 (0.442) [−1.882, −0.141], 0.0229 | −1.558 (0.391) [−2.328, −0.788], 8.76e-05 |
 | Slope | −1.270 (0.823) [−2.890, 0.351], 0.124 | −1.929 (0.810) [−3.524, −0.334], 0.018 | −3.347 (0.813) [−4.948, −1.746], 5.13e-05 |
 | Soil water | −3.651 (2.561) [−8.692, 1.390], 0.155 | −2.365 (2.532) [−7.350, 2.621], 0.351 | 0.595 (2.246) [−3.827, 5.018], 0.791 |
 | Permafrost | 1.471 (0.310) [0.861, 2.081], 3.39e-06 | 0.512 (0.317) [−0.112, 1.136], 0.107 | −2.058 (0.410) [−2.865, −1.251], 9.42e-07 |
-| Log regulation | −0.420 (0.540) [−1.484, 0.644], 0.438 | −0.354 (0.524) [−1.385, 0.677], 0.5 | −0.276 (0.461) [−1.183, 0.631], 0.55 |
+| log(1 + DOR index) | −0.420 (0.540) [−1.484, 0.644], 0.438 | −0.354 (0.524) [−1.385, 0.677], 0.5 | −0.276 (0.461) [−1.183, 0.631], 0.55 |
 
 North America · Fully adjusted · GMS at α = 0.30. N = 895, blocks = 272, R² = 0.315 / 0.309 / 0.299.
 
@@ -458,11 +519,11 @@ North America · Fully adjusted · GMS at α = 0.30. N = 895, blocks = 272, R² 
 | Rainfall seasonality | 1.585 (1.067) [−0.516, 3.686], 0.139 | 2.220 (1.105) [0.046, 4.395], 0.0454 | 3.452 (1.208) [1.075, 5.830], 0.00458 |
 | Forest cover | −2.891 (0.874) [−4.612, −1.171], 0.00107 | −2.356 (0.863) [−4.054, −0.657], 0.00675 | −0.361 (0.936) [−2.204, 1.482], 0.7 |
 | Snow fraction | −2.639 (0.954) [−4.518, −0.759], 0.00609 | −4.057 (0.999) [−6.023, −2.091], 6.36e-05 | −4.031 (1.112) [−6.220, −1.842], 0.000344 |
-| Log area | −0.700 (0.520) [−1.724, 0.325], 0.18 | −1.283 (0.509) [−2.285, −0.280], 0.0123 | −2.197 (0.504) [−3.189, −1.205], 1.84e-05 |
+| log(1 + area) | −0.700 (0.520) [−1.724, 0.325], 0.18 | −1.283 (0.509) [−2.285, −0.280], 0.0123 | −2.197 (0.504) [−3.189, −1.205], 1.84e-05 |
 | Slope | −1.909 (0.897) [−3.675, −0.143], 0.0342 | −2.516 (0.912) [−4.311, −0.721], 0.00618 | −4.319 (1.085) [−6.456, −2.182], 8.87e-05 |
 | Soil water | −5.906 (2.739) [−11.299, −0.514], 0.0319 | −4.395 (2.726) [−9.761, 0.971], 0.108 | −0.049 (2.563) [−5.095, 4.997], 0.985 |
 | Permafrost | 2.458 (0.383) [1.704, 3.212], 6.19e-10 | 0.894 (0.390) [0.126, 1.662], 0.0227 | −2.630 (0.490) [−3.594, −1.665], 1.72e-07 |
-| Log regulation | −0.575 (0.563) [−1.683, 0.533], 0.308 | −0.567 (0.560) [−1.669, 0.535], 0.312 | −0.556 (0.507) [−1.554, 0.443], 0.274 |
+| log(1 + DOR index) | −0.575 (0.563) [−1.683, 0.533], 0.308 | −0.567 (0.560) [−1.669, 0.535], 0.312 | −0.556 (0.507) [−1.554, 0.443], 0.274 |
 
 North America · Fully adjusted · GMS at α = 0.50. N = 895, blocks = 272, R² = 0.350 / 0.344 / 0.325.
 
@@ -473,11 +534,11 @@ North America · Fully adjusted · GMS at α = 0.50. N = 895, blocks = 272, R² 
 | Rainfall seasonality | 1.804 (1.094) [−0.350, 3.958], 0.1 | 2.413 (1.130) [0.189, 4.637], 0.0336 | 3.701 (1.244) [1.251, 6.151], 0.0032 |
 | Forest cover | −3.074 (0.901) [−4.847, −1.300], 0.000743 | −2.550 (0.884) [−4.290, −0.810], 0.00422 | −0.556 (0.968) [−2.462, 1.351], 0.567 |
 | Snow fraction | −2.877 (0.962) [−4.770, −0.983], 0.00304 | −4.322 (1.005) [−6.299, −2.344], 2.36e-05 | −4.395 (1.132) [−6.623, −2.166], 0.00013 |
-| Log area | −0.675 (0.532) [−1.722, 0.373], 0.206 | −1.252 (0.520) [−2.277, −0.228], 0.0168 | −2.230 (0.522) [−3.259, −1.202], 2.7e-05 |
+| log(1 + area) | −0.675 (0.532) [−1.722, 0.373], 0.206 | −1.252 (0.520) [−2.277, −0.228], 0.0168 | −2.230 (0.522) [−3.259, −1.202], 2.7e-05 |
 | Slope | −2.135 (0.909) [−3.924, −0.346], 0.0195 | −2.702 (0.920) [−4.513, −0.890], 0.0036 | −4.528 (1.100) [−6.695, −2.362], 5.12e-05 |
 | Soil water | −6.884 (2.800) [−12.397, −1.372], 0.0146 | −5.392 (2.792) [−10.889, 0.106], 0.0546 | −1.053 (2.647) [−6.264, 4.157], 0.691 |
 | Permafrost | 2.527 (0.396) [1.747, 3.307], 7.72e-10 | 0.870 (0.399) [0.085, 1.655], 0.03 | −2.702 (0.494) [−3.673, −1.730], 9.99e-08 |
-| Log regulation | −0.576 (0.565) [−1.687, 0.536], 0.309 | −0.562 (0.562) [−1.669, 0.545], 0.318 | −0.585 (0.514) [−1.597, 0.428], 0.256 |
+| log(1 + DOR index) | −0.576 (0.565) [−1.687, 0.536], 0.309 | −0.562 (0.562) [−1.669, 0.545], 0.318 | −0.585 (0.514) [−1.597, 0.428], 0.256 |
 
 North America · Fully adjusted · GMS at α = 1.00. N = 895, blocks = 272, R² = 0.380 / 0.375 / 0.350.
 
@@ -488,11 +549,11 @@ North America · Fully adjusted · GMS at α = 1.00. N = 895, blocks = 272, R² 
 | Rainfall seasonality | 2.022 (1.122) [−0.187, 4.231], 0.0726 | 2.623 (1.156) [0.347, 4.898], 0.024 | 3.858 (1.257) [1.383, 6.333], 0.00236 |
 | Forest cover | −3.275 (0.914) [−5.074, −1.476], 0.000401 | −2.755 (0.892) [−4.512, −0.999], 0.00222 | −0.753 (0.964) [−2.650, 1.145], 0.435 |
 | Snow fraction | −3.056 (0.962) [−4.951, −1.162], 0.00167 | −4.504 (1.003) [−6.479, −2.529], 1.06e-05 | −4.581 (1.124) [−6.794, −2.368], 6.04e-05 |
-| Log area | −0.621 (0.542) [−1.688, 0.446], 0.253 | −1.194 (0.530) [−2.237, −0.150], 0.0251 | −2.164 (0.528) [−3.204, −1.123], 5.57e-05 |
+| log(1 + area) | −0.621 (0.542) [−1.688, 0.446], 0.253 | −1.194 (0.530) [−2.237, −0.150], 0.0251 | −2.164 (0.528) [−3.204, −1.123], 5.57e-05 |
 | Slope | −2.250 (0.920) [−4.061, −0.439], 0.0151 | −2.819 (0.927) [−4.644, −0.993], 0.0026 | −4.659 (1.094) [−6.814, −2.505], 2.86e-05 |
 | Soil water | −7.641 (2.876) [−13.303, −1.980], 0.00834 | −6.166 (2.874) [−11.824, −0.507], 0.0328 | −1.904 (2.713) [−7.245, 3.438], 0.484 |
 | Permafrost | 2.461 (0.405) [1.664, 3.258], 4.06e-09 | 0.797 (0.407) [−0.004, 1.599], 0.0511 | −2.763 (0.496) [−3.739, −1.786], 6.12e-08 |
-| Log regulation | −0.519 (0.571) [−1.643, 0.605], 0.364 | −0.502 (0.566) [−1.617, 0.613], 0.376 | −0.522 (0.506) [−1.519, 0.474], 0.303 |
+| log(1 + DOR index) | −0.519 (0.571) [−1.643, 0.605], 0.364 | −0.502 (0.566) [−1.617, 0.613], 0.376 | −0.522 (0.506) [−1.519, 0.474], 0.303 |
 
 South America · Climate-adjusted · Timing gap. N = 564, blocks = 86, R² = 0.034 / 0.056 / 0.136.
 
@@ -557,11 +618,11 @@ South America · Fully adjusted · Timing gap. N = 564, blocks = 86, R² = 0.132
 | Rainfall seasonality | −2.597 (1.455) [−5.491, 0.296], 0.0779 | −2.732 (1.554) [−5.822, 0.358], 0.0824 | −3.703 (2.064) [−7.807, 0.401], 0.0764 |
 | Forest cover | 2.826 (1.105) [0.629, 5.022], 0.0123 | 3.948 (1.278) [1.407, 6.488], 0.00271 | 7.806 (1.958) [3.913, 11.698], 0.000141 |
 | Snow fraction | −1.160 (0.915) [−2.979, 0.660], 0.208 | −1.389 (0.938) [−3.255, 0.477], 0.143 | −0.349 (1.298) [−2.931, 2.232], 0.788 |
-| Log area | 0.004 (0.557) [−1.103, 1.112], 0.994 | −0.014 (0.637) [−1.280, 1.252], 0.982 | −0.088 (0.909) [−1.895, 1.719], 0.923 |
+| log(1 + area) | 0.004 (0.557) [−1.103, 1.112], 0.994 | −0.014 (0.637) [−1.280, 1.252], 0.982 | −0.088 (0.909) [−1.895, 1.719], 0.923 |
 | Slope | −2.695 (1.149) [−4.979, −0.411], 0.0213 | −3.143 (1.315) [−5.758, −0.527], 0.0191 | −3.841 (2.014) [−7.845, 0.164], 0.0599 |
 | Soil water | −5.649 (1.413) [−8.458, −2.840], 0.000136 | −6.730 (1.414) [−9.541, −3.918], 7.89e-06 | −9.848 (1.656) [−13.141, −6.555], 5.9e-08 |
 | Permafrost | 1.541 (0.663) [0.224, 2.859], 0.0224 | 1.260 (0.679) [−0.089, 2.610], 0.0667 | −0.317 (0.844) [−1.995, 1.362], 0.709 |
-| Log regulation | 0.054 (0.456) [−0.853, 0.960], 0.907 | −0.124 (0.410) [−0.940, 0.692], 0.763 | −0.654 (0.438) [−1.524, 0.217], 0.139 |
+| log(1 + DOR index) | 0.054 (0.456) [−0.853, 0.960], 0.907 | −0.124 (0.410) [−0.940, 0.692], 0.763 | −0.654 (0.438) [−1.524, 0.217], 0.139 |
 
 South America · Fully adjusted · GMS at α = 0.05. N = 564, blocks = 86, R² = 0.148 / 0.174 / 0.226.
 
@@ -572,11 +633,11 @@ South America · Fully adjusted · GMS at α = 0.05. N = 564, blocks = 86, R² =
 | Rainfall seasonality | −3.088 (0.931) [−4.939, −1.238], 0.00134 | −3.205 (0.917) [−5.028, −1.382], 0.000754 | −3.308 (0.918) [−5.133, −1.482], 0.000529 |
 | Forest cover | 1.131 (0.633) [−0.129, 2.391], 0.0778 | 1.429 (0.641) [0.154, 2.704], 0.0284 | 2.311 (0.686) [0.946, 3.676], 0.00114 |
 | Snow fraction | −0.977 (0.628) [−2.226, 0.272], 0.124 | −1.286 (0.606) [−2.491, −0.080], 0.0369 | −1.200 (0.546) [−2.286, −0.114], 0.0307 |
-| Log area | −0.065 (0.299) [−0.659, 0.529], 0.829 | −0.041 (0.304) [−0.645, 0.564], 0.894 | −0.058 (0.341) [−0.737, 0.621], 0.866 |
+| log(1 + area) | −0.065 (0.299) [−0.659, 0.529], 0.829 | −0.041 (0.304) [−0.645, 0.564], 0.894 | −0.058 (0.341) [−0.737, 0.621], 0.866 |
 | Slope | −1.023 (0.605) [−2.226, 0.180], 0.0944 | −1.155 (0.607) [−2.362, 0.051], 0.0604 | −1.287 (0.681) [−2.641, 0.067], 0.0622 |
 | Soil water | −3.172 (0.958) [−5.077, −1.267], 0.00137 | −3.643 (0.911) [−5.455, −1.831], 0.000136 | −4.486 (0.851) [−6.178, −2.793], 1.02e-06 |
 | Permafrost | 0.655 (0.470) [−0.280, 1.591], 0.167 | 0.661 (0.482) [−0.298, 1.620], 0.174 | 0.206 (0.517) [−0.821, 1.233], 0.691 |
-| Log regulation | 0.268 (0.378) [−0.483, 1.020], 0.48 | 0.221 (0.355) [−0.485, 0.926], 0.535 | 0.101 (0.282) [−0.459, 0.661], 0.72 |
+| log(1 + DOR index) | 0.268 (0.378) [−0.483, 1.020], 0.48 | 0.221 (0.355) [−0.485, 0.926], 0.535 | 0.101 (0.282) [−0.459, 0.661], 0.72 |
 
 South America · Fully adjusted · GMS at α = 0.15. N = 564, blocks = 86, R² = 0.141 / 0.180 / 0.266.
 
@@ -587,11 +648,11 @@ South America · Fully adjusted · GMS at α = 0.15. N = 564, blocks = 86, R² =
 | Rainfall seasonality | −3.251 (1.408) [−6.051, −0.451], 0.0234 | −3.453 (1.450) [−6.335, −0.570], 0.0195 | −4.506 (1.672) [−7.831, −1.182], 0.00848 |
 | Forest cover | 2.640 (1.030) [0.591, 4.689], 0.0122 | 3.531 (1.124) [1.296, 5.765], 0.00231 | 5.998 (1.426) [3.162, 8.833], 6.43e-05 |
 | Snow fraction | −1.225 (0.931) [−3.077, 0.626], 0.192 | −1.504 (0.933) [−3.360, 0.352], 0.111 | −0.857 (1.101) [−3.046, 1.332], 0.438 |
-| Log area | −0.031 (0.506) [−1.036, 0.975], 0.952 | −0.033 (0.547) [−1.121, 1.055], 0.952 | −0.011 (0.668) [−1.338, 1.317], 0.987 |
+| log(1 + area) | −0.031 (0.506) [−1.036, 0.975], 0.952 | −0.033 (0.547) [−1.121, 1.055], 0.952 | −0.011 (0.668) [−1.338, 1.317], 0.987 |
 | Slope | −2.399 (1.062) [−4.510, −0.288], 0.0264 | −2.705 (1.152) [−4.996, −0.414], 0.0212 | −2.928 (1.497) [−5.905, 0.049], 0.0538 |
 | Soil water | −6.396 (1.469) [−9.316, −3.476], 3.7e-05 | −7.325 (1.431) [−10.170, −4.479], 1.89e-06 | −9.679 (1.450) [−12.562, −6.797], 2.39e-09 |
 | Permafrost | 1.407 (0.713) [−0.011, 2.826], 0.0518 | 1.172 (0.731) [−0.282, 2.626], 0.113 | −0.206 (0.864) [−1.924, 1.512], 0.812 |
-| Log regulation | 0.276 (0.504) [−0.726, 1.277], 0.585 | 0.142 (0.458) [−0.769, 1.054], 0.757 | −0.158 (0.386) [−0.925, 0.608], 0.683 |
+| log(1 + DOR index) | 0.276 (0.504) [−0.726, 1.277], 0.585 | 0.142 (0.458) [−0.769, 1.054], 0.757 | −0.158 (0.386) [−0.925, 0.608], 0.683 |
 
 South America · Fully adjusted · GMS at α = 0.30. N = 564, blocks = 86, R² = 0.152 / 0.187 / 0.270.
 
@@ -602,11 +663,11 @@ South America · Fully adjusted · GMS at α = 0.30. N = 564, blocks = 86, R² =
 | Rainfall seasonality | −3.624 (1.594) [−6.793, −0.455], 0.0255 | −3.773 (1.675) [−7.103, −0.442], 0.0269 | −4.840 (2.095) [−9.006, −0.674], 0.0233 |
 | Forest cover | 3.124 (1.161) [0.815, 5.434], 0.0086 | 4.229 (1.304) [1.636, 6.822], 0.00169 | 7.894 (1.884) [4.149, 11.640], 6.78e-05 |
 | Snow fraction | −1.438 (1.034) [−3.494, 0.618], 0.168 | −1.683 (1.056) [−3.782, 0.416], 0.115 | −0.748 (1.378) [−3.487, 1.992], 0.589 |
-| Log area | −0.076 (0.580) [−1.229, 1.077], 0.896 | −0.100 (0.652) [−1.396, 1.197], 0.879 | −0.190 (0.886) [−1.950, 1.571], 0.831 |
+| log(1 + area) | −0.076 (0.580) [−1.229, 1.077], 0.896 | −0.100 (0.652) [−1.396, 1.197], 0.879 | −0.190 (0.886) [−1.950, 1.571], 0.831 |
 | Slope | −2.802 (1.199) [−5.186, −0.418], 0.0218 | −3.242 (1.345) [−5.917, −0.567], 0.0181 | −3.822 (1.963) [−7.725, 0.081], 0.0548 |
 | Soil water | −8.418 (1.705) [−11.809, −5.028], 3.92e-06 | −9.496 (1.692) [−12.859, −6.132], 2.44e-07 | −12.590 (1.819) [−16.206, −8.973], 7.92e-10 |
 | Permafrost | 1.612 (0.881) [−0.139, 3.364], 0.0707 | 1.324 (0.901) [−0.468, 3.116], 0.146 | −0.267 (1.050) [−2.355, 1.820], 0.8 |
-| Log regulation | 0.410 (0.588) [−0.760, 1.579], 0.488 | 0.237 (0.538) [−0.832, 1.307], 0.66 | −0.263 (0.488) [−1.233, 0.708], 0.592 |
+| log(1 + DOR index) | 0.410 (0.588) [−0.760, 1.579], 0.488 | 0.237 (0.538) [−0.832, 1.307], 0.66 | −0.263 (0.488) [−1.233, 0.708], 0.592 |
 
 South America · Fully adjusted · GMS at α = 0.50. N = 564, blocks = 86, R² = 0.160 / 0.191 / 0.270.
 
@@ -617,11 +678,11 @@ South America · Fully adjusted · GMS at α = 0.50. N = 564, blocks = 86, R² =
 | Rainfall seasonality | −3.962 (1.655) [−7.252, −0.672], 0.0189 | −4.099 (1.739) [−7.557, −0.640], 0.0208 | −5.101 (2.178) [−9.432, −0.770], 0.0215 |
 | Forest cover | 3.192 (1.191) [0.824, 5.559], 0.00883 | 4.312 (1.332) [1.664, 6.960], 0.00172 | 8.155 (1.938) [4.301, 12.008], 6.37e-05 |
 | Snow fraction | −1.525 (1.064) [−3.641, 0.591], 0.155 | −1.763 (1.090) [−3.930, 0.404], 0.109 | −0.752 (1.429) [−3.594, 2.089], 0.6 |
-| Log area | −0.169 (0.600) [−1.363, 1.025], 0.779 | −0.190 (0.673) [−1.529, 1.149], 0.779 | −0.275 (0.923) [−2.110, 1.560], 0.767 |
+| log(1 + area) | −0.169 (0.600) [−1.363, 1.025], 0.779 | −0.190 (0.673) [−1.529, 1.149], 0.779 | −0.275 (0.923) [−2.110, 1.560], 0.767 |
 | Slope | −2.710 (1.236) [−5.167, −0.253], 0.031 | −3.154 (1.382) [−5.901, −0.407], 0.025 | −3.832 (2.027) [−7.863, 0.199], 0.0621 |
 | Soil water | −9.532 (1.804) [−13.119, −5.945], 9.64e-07 | −10.623 (1.795) [−14.193, −7.054], 6.69e-08 | −13.810 (1.934) [−17.654, −9.965], 2.91e-10 |
 | Permafrost | 1.560 (0.978) [−0.384, 3.505], 0.114 | 1.285 (1.002) [−0.708, 3.278], 0.203 | −0.294 (1.138) [−2.555, 1.968], 0.797 |
-| Log regulation | 0.507 (0.630) [−0.746, 1.759], 0.423 | 0.329 (0.579) [−0.821, 1.480], 0.571 | −0.199 (0.523) [−1.239, 0.841], 0.705 |
+| log(1 + DOR index) | 0.507 (0.630) [−0.746, 1.759], 0.423 | 0.329 (0.579) [−0.821, 1.480], 0.571 | −0.199 (0.523) [−1.239, 0.841], 0.705 |
 
 South America · Fully adjusted · GMS at α = 1.00. N = 564, blocks = 86, R² = 0.170 / 0.199 / 0.274.
 
@@ -632,11 +693,11 @@ South America · Fully adjusted · GMS at α = 1.00. N = 564, blocks = 86, R² =
 | Rainfall seasonality | −4.306 (1.708) [−7.701, −0.911], 0.0135 | −4.447 (1.792) [−8.010, −0.883], 0.0151 | −5.435 (2.224) [−9.858, −1.012], 0.0166 |
 | Forest cover | 3.222 (1.209) [0.817, 5.627], 0.00924 | 4.345 (1.343) [1.675, 7.014], 0.00173 | 8.204 (1.937) [4.352, 12.055], 5.76e-05 |
 | Snow fraction | −1.629 (1.109) [−3.834, 0.576], 0.146 | −1.870 (1.143) [−4.143, 0.402], 0.105 | −0.863 (1.503) [−3.850, 2.125], 0.567 |
-| Log area | −0.291 (0.629) [−1.542, 0.959], 0.644 | −0.314 (0.699) [−1.703, 1.076], 0.655 | −0.400 (0.942) [−2.273, 1.473], 0.672 |
+| log(1 + area) | −0.291 (0.629) [−1.542, 0.959], 0.644 | −0.314 (0.699) [−1.703, 1.076], 0.655 | −0.400 (0.942) [−2.273, 1.473], 0.672 |
 | Slope | −2.551 (1.276) [−5.087, −0.015], 0.0487 | −2.996 (1.415) [−5.809, −0.182], 0.0372 | −3.685 (2.049) [−7.759, 0.388], 0.0756 |
 | Soil water | −10.615 (1.926) [−14.444, −6.787], 3.72e-07 | −11.712 (1.924) [−15.538, −7.886], 3.21e-08 | −14.881 (2.062) [−18.981, −10.780], 2.08e-10 |
 | Permafrost | 1.526 (1.068) [−0.598, 3.651], 0.157 | 1.248 (1.091) [−0.921, 3.418], 0.256 | −0.319 (1.215) [−2.735, 2.097], 0.793 |
-| Log regulation | 0.618 (0.689) [−0.751, 1.988], 0.372 | 0.440 (0.637) [−0.826, 1.705], 0.492 | −0.091 (0.563) [−1.212, 1.029], 0.872 |
+| log(1 + DOR index) | 0.618 (0.689) [−0.751, 1.988], 0.372 | 0.440 (0.637) [−0.826, 1.705], 0.492 | −0.091 (0.563) [−1.212, 1.029], 0.872 |
 
 Europe · Climate-adjusted · Timing gap. N = 871, blocks = 27, R² = 0.240 / 0.366 / 0.441.
 
@@ -701,11 +762,11 @@ Europe · Fully adjusted · Timing gap. N = 871, blocks = 27, R² = 0.311 / 0.47
 | Rainfall seasonality | 0.737 (0.598) [−0.492, 1.967], 0.229 | 0.809 (0.737) [−0.706, 2.323], 0.283 | 0.845 (1.031) [−1.274, 2.963], 0.42 |
 | Forest cover | −0.341 (0.933) [−2.260, 1.578], 0.718 | 0.118 (1.055) [−2.049, 2.286], 0.912 | 1.492 (1.412) [−1.411, 4.394], 0.3 |
 | Snow fraction | −1.113 (0.647) [−2.443, 0.216], 0.097 | −2.747 (0.728) [−4.244, −1.250], 0.000844 | −5.689 (1.433) [−8.636, −2.743], 0.000506 |
-| Log area | −0.826 (0.362) [−1.569, −0.082], 0.0309 | −0.725 (0.364) [−1.473, 0.023], 0.0569 | −0.606 (0.369) [−1.364, 0.152], 0.112 |
+| log(1 + area) | −0.826 (0.362) [−1.569, −0.082], 0.0309 | −0.725 (0.364) [−1.473, 0.023], 0.0569 | −0.606 (0.369) [−1.364, 0.152], 0.112 |
 | Slope | −1.868 (1.103) [−4.135, 0.398], 0.102 | −4.130 (1.114) [−6.419, −1.840], 0.000996 | −8.581 (1.402) [−11.464, −5.699], 1.81e-06 |
 | Soil water | −8.267 (2.210) [−12.810, −3.724], 0.000916 | −10.281 (2.776) [−15.988, −4.574], 0.00101 | −13.575 (3.973) [−21.742, −5.407], 0.0021 |
 | Permafrost | 1.506 (0.362) [0.761, 2.250], 0.000312 | 0.719 (0.427) [−0.159, 1.598], 0.104 | −1.808 (0.732) [−3.312, −0.303], 0.0204 |
-| Log regulation | −0.774 (0.252) [−1.292, −0.255], 0.00498 | −0.564 (0.265) [−1.107, −0.020], 0.0428 | −0.065 (0.362) [−0.809, 0.680], 0.86 |
+| log(1 + DOR index) | −0.774 (0.252) [−1.292, −0.255], 0.00498 | −0.564 (0.265) [−1.107, −0.020], 0.0428 | −0.065 (0.362) [−0.809, 0.680], 0.86 |
 
 Europe · Fully adjusted · GMS at α = 0.05. N = 871, blocks = 27, R² = 0.335 / 0.443 / 0.574.
 
@@ -716,11 +777,11 @@ Europe · Fully adjusted · GMS at α = 0.05. N = 871, blocks = 27, R² = 0.335 
 | Rainfall seasonality | 0.877 (0.419) [0.016, 1.738], 0.0461 | 0.792 (0.443) [−0.119, 1.702], 0.0856 | 0.787 (0.381) [0.004, 1.570], 0.049 |
 | Forest cover | −0.236 (0.630) [−1.531, 1.059], 0.711 | 0.409 (0.590) [−0.804, 1.622], 0.495 | 1.065 (0.511) [0.016, 2.114], 0.0469 |
 | Snow fraction | −0.723 (0.433) [−1.613, 0.168], 0.107 | −1.549 (0.454) [−2.482, −0.616], 0.00211 | −2.505 (0.480) [−3.492, −1.517], 1.92e-05 |
-| Log area | −0.598 (0.258) [−1.129, −0.068], 0.0286 | −0.522 (0.245) [−1.026, −0.017], 0.0432 | −0.493 (0.197) [−0.899, −0.088], 0.019 |
+| log(1 + area) | −0.598 (0.258) [−1.129, −0.068], 0.0286 | −0.522 (0.245) [−1.026, −0.017], 0.0432 | −0.493 (0.197) [−0.899, −0.088], 0.019 |
 | Slope | −1.110 (0.725) [−2.600, 0.379], 0.138 | −2.589 (0.661) [−3.949, −1.230], 0.000582 | −3.590 (0.576) [−4.774, −2.407], 1.35e-06 |
 | Soil water | −6.313 (1.614) [−9.630, −2.996], 0.000588 | −6.170 (1.619) [−9.498, −2.843], 0.000763 | −3.528 (1.325) [−6.253, −0.804], 0.0131 |
 | Permafrost | −0.055 (0.213) [−0.492, 0.382], 0.798 | 0.341 (0.252) [−0.177, 0.858], 0.188 | −0.582 (0.244) [−1.084, −0.081], 0.0245 |
-| Log regulation | −0.438 (0.202) [−0.853, −0.024], 0.039 | −0.305 (0.182) [−0.680, 0.070], 0.106 | −0.127 (0.220) [−0.580, 0.326], 0.569 |
+| log(1 + DOR index) | −0.438 (0.202) [−0.853, −0.024], 0.039 | −0.305 (0.182) [−0.680, 0.070], 0.106 | −0.127 (0.220) [−0.580, 0.326], 0.569 |
 
 Europe · Fully adjusted · GMS at α = 0.15. N = 871, blocks = 27, R² = 0.318 / 0.490 / 0.710.
 
@@ -731,11 +792,11 @@ Europe · Fully adjusted · GMS at α = 0.15. N = 871, blocks = 27, R² = 0.318 
 | Rainfall seasonality | 0.890 (0.575) [−0.293, 2.072], 0.134 | 0.963 (0.689) [−0.454, 2.380], 0.174 | 0.619 (0.740) [−0.902, 2.140], 0.41 |
 | Forest cover | −0.395 (0.884) [−2.211, 1.422], 0.659 | 0.125 (0.970) [−1.870, 2.119], 0.899 | 1.810 (1.012) [−0.270, 3.891], 0.0854 |
 | Snow fraction | −1.052 (0.654) [−2.395, 0.292], 0.12 | −2.639 (0.714) [−4.106, −1.172], 0.00102 | −4.648 (1.107) [−6.924, −2.373], 0.000278 |
-| Log area | −0.805 (0.355) [−1.535, −0.075], 0.0319 | −0.692 (0.347) [−1.405, 0.021], 0.0565 | −0.546 (0.291) [−1.144, 0.052], 0.0718 |
+| log(1 + area) | −0.805 (0.355) [−1.535, −0.075], 0.0319 | −0.692 (0.347) [−1.405, 0.021], 0.0565 | −0.546 (0.291) [−1.144, 0.052], 0.0718 |
 | Slope | −1.787 (1.053) [−3.951, 0.376], 0.101 | −3.902 (1.035) [−6.029, −1.775], 0.000848 | −6.924 (1.097) [−9.179, −4.669], 1.11e-06 |
 | Soil water | −8.287 (2.152) [−12.712, −3.863], 0.00069 | −9.928 (2.615) [−15.304, −4.552], 0.000795 | −9.044 (2.777) [−14.753, −3.335], 0.00313 |
 | Permafrost | 1.385 (0.330) [0.708, 2.062], 0.000275 | 0.739 (0.408) [−0.098, 1.577], 0.0812 | −1.254 (0.589) [−2.465, −0.043], 0.043 |
-| Log regulation | −0.761 (0.251) [−1.277, −0.245], 0.00542 | −0.520 (0.253) [−1.040, 0.001], 0.0502 | 0.006 (0.286) [−0.583, 0.594], 0.984 |
+| log(1 + DOR index) | −0.761 (0.251) [−1.277, −0.245], 0.00542 | −0.520 (0.253) [−1.040, 0.001], 0.0502 | 0.006 (0.286) [−0.583, 0.594], 0.984 |
 
 Europe · Fully adjusted · GMS at α = 0.30. N = 871, blocks = 27, R² = 0.289 / 0.462 / 0.706.
 
@@ -746,11 +807,11 @@ Europe · Fully adjusted · GMS at α = 0.30. N = 871, blocks = 27, R² = 0.289 
 | Rainfall seasonality | 0.797 (0.607) [−0.451, 2.044], 0.201 | 0.877 (0.741) [−0.647, 2.401], 0.248 | 0.892 (1.013) [−1.190, 2.975], 0.386 |
 | Forest cover | −0.525 (0.931) [−2.438, 1.388], 0.577 | −0.054 (1.056) [−2.225, 2.118], 0.96 | 1.374 (1.393) [−1.489, 4.237], 0.333 |
 | Snow fraction | −1.129 (0.728) [−2.625, 0.367], 0.133 | −2.765 (0.796) [−4.402, −1.128], 0.00182 | −5.645 (1.433) [−8.590, −2.699], 0.000548 |
-| Log area | −0.842 (0.394) [−1.652, −0.033], 0.042 | −0.737 (0.393) [−1.545, 0.071], 0.0721 | −0.601 (0.376) [−1.373, 0.172], 0.122 |
+| log(1 + area) | −0.842 (0.394) [−1.652, −0.033], 0.042 | −0.737 (0.393) [−1.545, 0.071], 0.0721 | −0.601 (0.376) [−1.373, 0.172], 0.122 |
 | Slope | −1.678 (1.161) [−4.064, 0.708], 0.16 | −3.943 (1.165) [−6.337, −1.549], 0.00227 | −8.321 (1.410) [−11.220, −5.423], 3.18e-06 |
 | Soil water | −8.248 (2.259) [−12.892, −3.604], 0.00115 | −10.269 (2.806) [−16.036, −4.501], 0.00113 | −13.401 (3.894) [−21.405, −5.397], 0.00197 |
 | Permafrost | 1.512 (0.369) [0.753, 2.271], 0.000367 | 0.726 (0.433) [−0.163, 1.615], 0.105 | −1.795 (0.731) [−3.298, −0.292], 0.0211 |
-| Log regulation | −0.796 (0.260) [−1.330, −0.261], 0.00507 | −0.587 (0.271) [−1.144, −0.030], 0.0397 | −0.058 (0.353) [−0.785, 0.668], 0.87 |
+| log(1 + DOR index) | −0.796 (0.260) [−1.330, −0.261], 0.00507 | −0.587 (0.271) [−1.144, −0.030], 0.0397 | −0.058 (0.353) [−0.785, 0.668], 0.87 |
 
 Europe · Fully adjusted · GMS at α = 0.50. N = 871, blocks = 27, R² = 0.279 / 0.452 / 0.698.
 
@@ -761,11 +822,11 @@ Europe · Fully adjusted · GMS at α = 0.50. N = 871, blocks = 27, R² = 0.279 
 | Rainfall seasonality | 0.770 (0.607) [−0.478, 2.019], 0.216 | 0.847 (0.741) [−0.677, 2.370], 0.264 | 0.887 (1.025) [−1.220, 2.994], 0.395 |
 | Forest cover | −0.601 (0.929) [−2.510, 1.307], 0.523 | −0.139 (1.057) [−2.311, 2.034], 0.897 | 1.255 (1.417) [−1.658, 4.167], 0.384 |
 | Snow fraction | −1.163 (0.759) [−2.724, 0.398], 0.138 | −2.796 (0.824) [−4.490, −1.102], 0.00222 | −5.731 (1.453) [−8.717, −2.745], 0.000539 |
-| Log area | −0.861 (0.405) [−1.695, −0.028], 0.0432 | −0.758 (0.403) [−1.587, 0.071], 0.0713 | −0.631 (0.393) [−1.438, 0.176], 0.12 |
+| log(1 + area) | −0.861 (0.405) [−1.695, −0.028], 0.0432 | −0.758 (0.403) [−1.587, 0.071], 0.0713 | −0.631 (0.393) [−1.438, 0.176], 0.12 |
 | Slope | −1.567 (1.188) [−4.008, 0.874], 0.199 | −3.832 (1.191) [−6.281, −1.383], 0.00346 | −8.292 (1.435) [−11.241, −5.343], 4.36e-06 |
 | Soil water | −8.165 (2.276) [−12.844, −3.487], 0.00136 | −10.185 (2.821) [−15.985, −4.386], 0.00128 | −13.544 (3.976) [−21.716, −5.372], 0.00215 |
 | Permafrost | 1.516 (0.370) [0.756, 2.276], 0.000361 | 0.729 (0.433) [−0.160, 1.619], 0.104 | −1.802 (0.730) [−3.302, −0.303], 0.0204 |
-| Log regulation | −0.798 (0.263) [−1.339, −0.257], 0.00547 | −0.589 (0.274) [−1.152, −0.027], 0.0408 | −0.095 (0.361) [−0.837, 0.647], 0.795 |
+| log(1 + DOR index) | −0.798 (0.263) [−1.339, −0.257], 0.00547 | −0.589 (0.274) [−1.152, −0.027], 0.0408 | −0.095 (0.361) [−0.837, 0.647], 0.795 |
 
 Europe · Fully adjusted · GMS at α = 1.00. N = 871, blocks = 27, R² = 0.274 / 0.449 / 0.697.
 
@@ -776,11 +837,11 @@ Europe · Fully adjusted · GMS at α = 1.00. N = 871, blocks = 27, R² = 0.274 
 | Rainfall seasonality | 0.754 (0.603) [−0.487, 1.994], 0.223 | 0.825 (0.735) [−0.686, 2.336], 0.272 | 0.867 (1.016) [−1.222, 2.955], 0.401 |
 | Forest cover | −0.669 (0.925) [−2.570, 1.232], 0.476 | −0.209 (1.050) [−2.368, 1.950], 0.844 | 1.168 (1.407) [−1.725, 4.061], 0.414 |
 | Snow fraction | −1.178 (0.761) [−2.743, 0.387], 0.134 | −2.811 (0.823) [−4.502, −1.120], 0.00209 | −5.748 (1.449) [−8.726, −2.771], 0.000508 |
-| Log area | −0.870 (0.409) [−1.710, −0.030], 0.0429 | −0.769 (0.406) [−1.604, 0.066], 0.0695 | −0.648 (0.393) [−1.456, 0.160], 0.111 |
+| log(1 + area) | −0.870 (0.409) [−1.710, −0.030], 0.0429 | −0.769 (0.406) [−1.604, 0.066], 0.0695 | −0.648 (0.393) [−1.456, 0.160], 0.111 |
 | Slope | −1.507 (1.195) [−3.962, 0.949], 0.219 | −3.768 (1.200) [−6.234, −1.302], 0.00417 | −8.220 (1.442) [−11.185, −5.255], 5.38e-06 |
 | Soil water | −8.075 (2.254) [−12.708, −3.442], 0.00137 | −10.091 (2.792) [−15.830, −4.352], 0.00127 | −13.424 (3.942) [−21.528, −5.320], 0.00216 |
 | Permafrost | 1.518 (0.366) [0.765, 2.271], 0.000322 | 0.731 (0.427) [−0.147, 1.610], 0.0989 | −1.798 (0.725) [−3.288, −0.308], 0.0199 |
-| Log regulation | −0.806 (0.264) [−1.348, −0.263], 0.00516 | −0.596 (0.274) [−1.159, −0.032], 0.0391 | −0.100 (0.360) [−0.839, 0.640], 0.784 |
+| log(1 + DOR index) | −0.806 (0.264) [−1.348, −0.263], 0.00516 | −0.596 (0.274) [−1.159, −0.032], 0.0391 | −0.100 (0.360) [−0.839, 0.640], 0.784 |
 
 Oceania · Climate-adjusted · Timing gap. N = 148, blocks = 43, R² = 0.533 / 0.489 / 0.192.
 
@@ -840,79 +901,79 @@ Oceania · Fully adjusted · Timing gap. N = 148, blocks = 43, R² = 0.564 / 0.5
 
 | Term | Flat | Seasonal urban | Seasonal irrigation |
 | --- | --- | --- | --- |
-| Intercept | 33.607; — | 35.329; — | 43.865; — |
+| Intercept | 33.607 (—) | 35.329 (—) | 43.865 (—) |
 | Aridity | −0.164 (1.028) [−2.238, 1.911], 0.874 | −0.039 (0.970) [−1.996, 1.918], 0.968 | 0.214 (1.030) [−1.864, 2.293], 0.836 |
 | Rainfall seasonality | 5.307 (1.124) [3.039, 7.575], 2.62e-05 | 4.998 (1.110) [2.759, 7.237], 5.23e-05 | 2.992 (1.102) [0.769, 5.216], 0.00955 |
 | Forest cover | −1.009 (1.817) [−4.675, 2.657], 0.582 | −0.889 (1.910) [−4.743, 2.965], 0.644 | −0.060 (2.187) [−4.474, 4.353], 0.978 |
-| Log area | 1.106 (0.639) [−0.183, 2.395], 0.0908 | 0.977 (0.602) [−0.238, 2.192], 0.112 | 0.609 (0.609) [−0.619, 1.838], 0.323 |
+| log(1 + area) | 1.106 (0.639) [−0.183, 2.395], 0.0908 | 0.977 (0.602) [−0.238, 2.192], 0.112 | 0.609 (0.609) [−0.619, 1.838], 0.323 |
 | Slope | −2.349 (1.334) [−5.041, 0.342], 0.0854 | −2.512 (1.518) [−5.576, 0.552], 0.105 | −2.394 (2.139) [−6.709, 1.922], 0.269 |
 | Soil water | −3.005 (1.768) [−6.572, 0.562], 0.0965 | −2.187 (1.788) [−5.795, 1.421], 0.228 | 0.438 (2.180) [−3.961, 4.837], 0.842 |
-| Log regulation | −0.220; — | −0.127; — | 0.176; — |
+| log(1 + DOR index) | −0.220 (—) | −0.127 (—) | 0.176 (—) |
 
 Oceania · Fully adjusted · GMS at α = 0.05. N = 148, blocks = 43, R² = 0.597 / 0.605 / 0.635.
 
 | Term | Flat | Seasonal urban | Seasonal irrigation |
 | --- | --- | --- | --- |
-| Intercept | 23.365; — | 23.924; — | 27.329; — |
+| Intercept | 23.365 (—) | 23.924 (—) | 27.329 (—) |
 | Aridity | 6.872 (1.739) [3.361, 10.382], 0.000293 | 6.740 (1.722) [3.266, 10.214], 0.000326 | 5.835 (1.658) [2.489, 9.181], 0.00105 |
 | Rainfall seasonality | 0.811 (1.046) [−1.300, 2.922], 0.443 | 0.597 (1.053) [−1.528, 2.723], 0.574 | −0.961 (1.077) [−3.135, 1.214], 0.378 |
 | Forest cover | −2.123 (1.426) [−5.002, 0.755], 0.144 | −2.089 (1.385) [−4.884, 0.707], 0.139 | −1.828 (1.386) [−4.624, 0.968], 0.194 |
-| Log area | 0.490 (0.727) [−0.978, 1.957], 0.504 | 0.364 (0.726) [−1.102, 1.829], 0.619 | −0.024 (0.684) [−1.404, 1.356], 0.972 |
+| log(1 + area) | 0.490 (0.727) [−0.978, 1.957], 0.504 | 0.364 (0.726) [−1.102, 1.829], 0.619 | −0.024 (0.684) [−1.404, 1.356], 0.972 |
 | Slope | −1.406 (1.030) [−3.485, 0.674], 0.18 | −1.533 (0.980) [−3.510, 0.444], 0.125 | −2.149 (0.870) [−3.904, −0.394], 0.0176 |
 | Soil water | 0.644 (2.821) [−5.048, 6.336], 0.82 | 0.505 (2.841) [−5.227, 6.238], 0.86 | −0.646 (2.851) [−6.400, 5.108], 0.822 |
-| Log regulation | −0.903; — | −0.872; — | −0.750; — |
+| log(1 + DOR index) | −0.903 (—) | −0.872 (—) | −0.750 (—) |
 
 Oceania · Fully adjusted · GMS at α = 0.15. N = 148, blocks = 43, R² = 0.663 / 0.650 / 0.597.
 
 | Term | Flat | Seasonal urban | Seasonal irrigation |
 | --- | --- | --- | --- |
-| Intercept | 36.494; — | 37.777; — | 44.174; — |
+| Intercept | 36.494 (—) | 37.777 (—) | 44.174 (—) |
 | Aridity | 4.652 (1.400) [1.827, 7.477], 0.00185 | 4.793 (1.397) [1.974, 7.612], 0.00136 | 4.456 (1.460) [1.509, 7.404], 0.00394 |
 | Rainfall seasonality | 2.287 (1.224) [−0.183, 4.756], 0.0687 | 2.026 (1.229) [−0.453, 4.505], 0.107 | −0.028 (1.227) [−2.504, 2.447], 0.982 |
 | Forest cover | −2.292 (1.684) [−5.690, 1.106], 0.181 | −2.222 (1.676) [−5.605, 1.162], 0.192 | −1.620 (1.774) [−5.199, 1.959], 0.366 |
-| Log area | 0.553 (0.711) [−0.882, 1.988], 0.441 | 0.474 (0.688) [−0.915, 1.862], 0.495 | 0.093 (0.655) [−1.229, 1.414], 0.888 |
+| log(1 + area) | 0.553 (0.711) [−0.882, 1.988], 0.441 | 0.474 (0.688) [−0.915, 1.862], 0.495 | 0.093 (0.655) [−1.229, 1.414], 0.888 |
 | Slope | −1.994 (1.301) [−4.620, 0.631], 0.133 | −2.199 (1.339) [−4.901, 0.504], 0.108 | −2.648 (1.531) [−5.737, 0.441], 0.091 |
 | Soil water | −3.344 (2.220) [−7.825, 1.137], 0.14 | −2.676 (2.329) [−7.376, 2.024], 0.257 | −2.027 (2.641) [−7.357, 3.303], 0.447 |
-| Log regulation | −0.697; — | −0.653; — | −0.499; — |
+| log(1 + DOR index) | −0.697 (—) | −0.653 (—) | −0.499 (—) |
 
 Oceania · Fully adjusted · GMS at α = 0.30. N = 148, blocks = 43, R² = 0.694 / 0.675 / 0.555.
 
 | Term | Flat | Seasonal urban | Seasonal irrigation |
 | --- | --- | --- | --- |
-| Intercept | 42.851; — | 44.566; — | 53.108; — |
+| Intercept | 42.851 (—) | 44.566 (—) | 53.108 (—) |
 | Aridity | 2.761 (1.417) [−0.098, 5.621], 0.058 | 2.853 (1.348) [0.133, 5.574], 0.0403 | 2.876 (1.351) [0.149, 5.603], 0.0392 |
 | Rainfall seasonality | 3.004 (1.385) [0.208, 5.800], 0.0358 | 2.651 (1.389) [−0.152, 5.453], 0.0632 | 0.384 (1.386) [−2.414, 3.182], 0.783 |
 | Forest cover | −2.327 (1.952) [−6.266, 1.611], 0.24 | −2.267 (2.014) [−6.332, 1.798], 0.267 | −1.756 (2.165) [−6.125, 2.614], 0.422 |
-| Log area | 0.667 (0.763) [−0.873, 2.207], 0.387 | 0.513 (0.721) [−0.942, 1.969], 0.48 | 0.100 (0.660) [−1.233, 1.432], 0.881 |
+| log(1 + area) | 0.667 (0.763) [−0.873, 2.207], 0.387 | 0.513 (0.721) [−0.942, 1.969], 0.48 | 0.100 (0.660) [−1.233, 1.432], 0.881 |
 | Slope | −2.669 (1.609) [−5.916, 0.578], 0.105 | −2.879 (1.773) [−6.457, 0.699], 0.112 | −2.851 (2.302) [−7.496, 1.795], 0.222 |
 | Soil water | −6.870 (2.157) [−11.223, −2.517], 0.00273 | −6.091 (2.152) [−10.434, −1.748], 0.0071 | −3.874 (2.408) [−8.733, 0.985], 0.115 |
-| Log regulation | −0.624; — | −0.535; — | −0.286; — |
+| log(1 + DOR index) | −0.624 (—) | −0.535 (—) | −0.286 (—) |
 
 Oceania · Fully adjusted · GMS at α = 0.50. N = 148, blocks = 43, R² = 0.701 / 0.685 / 0.578.
 
 | Term | Flat | Seasonal urban | Seasonal irrigation |
 | --- | --- | --- | --- |
-| Intercept | 45.374; — | 47.136; — | 55.962; — |
+| Intercept | 45.374 (—) | 47.136 (—) | 55.962 (—) |
 | Aridity | 1.921 (1.588) [−1.283, 5.125], 0.233 | 2.005 (1.510) [−1.043, 5.052], 0.192 | 2.026 (1.457) [−0.914, 4.967], 0.172 |
 | Rainfall seasonality | 2.630 (1.435) [−0.265, 5.525], 0.0739 | 2.270 (1.439) [−0.633, 5.173], 0.122 | −0.067 (1.437) [−2.967, 2.832], 0.963 |
 | Forest cover | −2.382 (2.013) [−6.443, 1.680], 0.243 | −2.312 (2.078) [−6.505, 1.882], 0.272 | −1.683 (2.272) [−6.267, 2.901], 0.463 |
-| Log area | 0.606 (0.819) [−1.046, 2.259], 0.463 | 0.469 (0.766) [−1.078, 2.016], 0.544 | 0.066 (0.669) [−1.284, 1.416], 0.922 |
+| log(1 + area) | 0.606 (0.819) [−1.046, 2.259], 0.463 | 0.469 (0.766) [−1.078, 2.016], 0.544 | 0.066 (0.669) [−1.284, 1.416], 0.922 |
 | Slope | −2.730 (1.715) [−6.191, 0.731], 0.119 | −2.938 (1.876) [−6.724, 0.849], 0.125 | −3.072 (2.428) [−7.973, 1.828], 0.213 |
 | Soil water | −8.793 (2.316) [−13.467, −4.119], 0.000466 | −8.021 (2.266) [−12.594, −3.447], 0.000996 | −5.718 (2.387) [−10.535, −0.901], 0.0211 |
-| Log regulation | −0.608; — | −0.528; — | −0.251; — |
+| log(1 + DOR index) | −0.608 (—) | −0.528 (—) | −0.251 (—) |
 
 Oceania · Fully adjusted · GMS at α = 1.00. N = 148, blocks = 43, R² = 0.713 / 0.700 / 0.613.
 
 | Term | Flat | Seasonal urban | Seasonal irrigation |
 | --- | --- | --- | --- |
-| Intercept | 47.525; — | 49.297; — | 58.068; — |
+| Intercept | 47.525 (—) | 49.297 (—) | 58.068 (—) |
 | Aridity | 1.227 (1.710) [−2.224, 4.678], 0.477 | 1.311 (1.626) [−1.970, 4.592], 0.425 | 1.395 (1.535) [−1.704, 4.493], 0.369 |
 | Rainfall seasonality | 2.021 (1.492) [−0.991, 5.032], 0.183 | 1.661 (1.488) [−1.343, 4.665], 0.271 | −0.583 (1.452) [−3.513, 2.347], 0.69 |
 | Forest cover | −2.532 (2.050) [−6.669, 1.605], 0.224 | −2.454 (2.101) [−6.694, 1.787], 0.249 | −1.788 (2.234) [−6.297, 2.721], 0.428 |
-| Log area | 0.657 (0.869) [−1.098, 2.411], 0.454 | 0.520 (0.810) [−1.115, 2.154], 0.525 | 0.129 (0.679) [−1.241, 1.499], 0.85 |
+| log(1 + area) | 0.657 (0.869) [−1.098, 2.411], 0.454 | 0.520 (0.810) [−1.115, 2.154], 0.525 | 0.129 (0.679) [−1.241, 1.499], 0.85 |
 | Slope | −3.122 (1.730) [−6.614, 0.369], 0.0783 | −3.312 (1.869) [−7.084, 0.461], 0.0837 | −3.317 (2.365) [−8.090, 1.457], 0.168 |
 | Soil water | −10.302 (2.478) [−15.303, −5.301], 0.000155 | −9.539 (2.393) [−14.369, −4.709], 0.000263 | −7.155 (2.386) [−11.971, −2.339], 0.00455 |
-| Log regulation | −0.687; — | −0.593; — | −0.287; — |
+| log(1 + DOR index) | −0.687 (—) | −0.593 (—) | −0.287 (—) |
 
 <0.60 · Aridity-stratified · Timing gap. N = 502, blocks = 66, R² = 0.389 / 0.697 / 0.872.
 
@@ -1300,9 +1361,9 @@ Oceania · Fully adjusted · GMS at α = 1.00. N = 148, blocks = 43, R² = 0.713
 
 ## Supplementary Note S5. Hangzhou intake, source territory and value
 
-Two distinct replays apply the reconstructed Hangzhou river arrival series to separate accounting questions: the common-demand replay (u = 0.50) locates Hangzhou inside the global humid aridity–capacity grid, whereas the municipal-demand replay traces actual dated withdrawals through intake and terminal delivery boundaries. Opening reservoir stock (0.541 Gm³) carries no observed prior watershed history, so only the portion subsequently withdrawn at the intake (0.197 Gm³) enters unknown-history intake while downstream exports and closing inventory remain separate entries.
+The common-demand replay fixes u at 0.50. A separate low-pressure L1 scenario follows modeled withdrawals under reanalysis forcing during 2015–2025. Of 0.541 Gm³ in opening inventory, 0.197 Gm³ subsequently reached the intake without a traced source history.
 
-Summing six overlapping supply domains counts shared source land multiple times, whereas partitioning their union into disjoint spatial units enforces single assignment and reveals the 3.30-fold dilution of outside-Zhejiang runoff share during 2021–2025. Utility value added and conditional equal-output cost savings capture distinct economic boundaries, and Table S6 lists their illustrative sequential product solely to show how misaligned accounting definitions compound rather than to estimate a realized financial transfer.
+The 2021–2025 composite weights flow at 46.6%, soil retention at 43.4% and the water-quality proxy at 10.0%. We summed the outside-Zhejiang allocation within each scope and normalized by the corresponding total. The flow-only calculation uses flow_weighted_share in both numerator and denominator. Unresolved units remain in the denominator. These are allocation shares, not measured runoff fractions.
 
 **Supplementary Table S6. Hangzhou water and attribution ledgers.**
 
@@ -1312,16 +1373,22 @@ Summing six overlapping supply domains counts shared source land multiple times,
 | Storage | Operating / design capacity ratios | 0.102 / 0.965 | ratio |
 | Common use | Operating GMS | 14.5 | % |
 | Humid bracket | GMS at α = 0.05 / 0.15 | 12.4 / 17.6 | % |
-| Municipal use | Demand / terminal use | 10.395 / 10.340 | Gm³ |
+| L1 scenario | Demand / terminal use | 10.395 / 10.340 | Gm³ |
 | Reservoir | Opening / closing inventory | 0.541 / 1.081 | Gm³ |
 | Intake | Unknown-history cumulative withdrawal | 0.197 | Gm³ |
 | Intake | First intake with traced history | 10.198 | Gm³ |
-| Timing | Annual / direct delivery | 1.010 | × |
+| Timing | Demand-bounded annual / direct | 1.010 | × |
+| Timing | Gross Fu yield / direct | 11.10 | × |
 | Territory | Disjoint units / union area | 148 / 42,795 | count / km² |
 | Overlap | Six-domain area / blended yield multiples | 3.86 / 3.87 | × |
-| Attribution | Outside Zhejiang, operating / union | 59.2 / 17.9 | % |
-| Attribution | Operating share / union share | 3.30 | × |
-| Valuation | Utility value added / conditional savings | 42.9–58.0 | × |
-| Illustration | Sequential product | 168–227 | × |
+| Composite | Outside Zhejiang, primary / union | 59.21 / 17.92 | % |
+| Flow only | Outside Zhejiang, primary / union | 57.94 / 15.39 | % |
+| Dilution | Composite / flow-only factors | 3.30 / 3.77 | × |
+| Central case | Utility VA / equal-output savings | 42.9–58.0 | × |
+| Sensitivity | Signed ΔIC | −4.13 to +26.11 | million CNY/yr |
+| Breakeven | B* at mid / low exposure | −0.0571 / −0.0285 | CNY/m³ |
+| Cost spread | F10 contribution to span | 63.66 | % |
 
-Flows accumulate over 2015–2025. Inventories refer to the first and last dates. Outside-province attribution uses 2021–2025.
+In PRIMARY60, the 27 combinations use exposure fractions of 0.25, 0.50 and 0.75 for electricity and treatment chemicals, with price multipliers of one and raw-water spreads B of −0.05, 0 and +0.05 CNY per switched m³. At mid-range exposure and B = 0, savings are 10.9913 million CNY/yr. With switched volume V fixed, B* = B − ΔIC/V. Across the broader 750 cases, 77 yield negative and ten yield zero savings. The counts carry no probability weights. Statutory CC remains NOT_ESTIMABLE pending the 2027-01-31 review.
+
+In the companion switching test (ref. 20, v3.3), offsetting branch transfers left monthly net totals unchanged. Monthly detection was 0%, despite 12–120 breach days per year at the 95% delivery floor.
